@@ -339,6 +339,30 @@ def capture_func(text, pos, cap=LINE_CAP + 16):
     return text[ls:nl].strip()[:600]          # imza tek (inline/init-list)
 
 
+def _is_anim_name(fn):
+    """isim GERCEKTEN animasyon mu? — 'release'/'please' gibi 'ease'
+    alt-dizisi tuzaklarini token bazli ayiklar."""
+    toks = re.split(r'_|(?<=[a-z])(?=[A-Z])', fn)
+    for t in toks:
+        tl = t.lower()
+        if tl.startswith(('ease', 'lerp', 'tween', 'anim', 'interp',
+                          'smooth', 'bezier', 'spring', 'fade')):
+            return True
+    return False
+
+
+def _body_is_math(code):
+    """govde matematik animasyon kodu mi? (pow/sin/cos/sqrt/lerp/0..1 karisimi)"""
+    if not code or code.count('\n') < 1:
+        return False
+    if re.search(r'pow\s*\(|sin\s*\(|cos\s*\(|sqrt\s*\(|\bImLerp\s*\(|\bstd::lerp', code):
+        return True
+    if re.search(r'\b1\.0f?\s*[-+*/]|[-+*/]\s*\b0?\.?[0-9]+f?\s*[-+;)\s]', code) and \
+       re.search(r'\breturn\b|\bf\s*=', code):
+        return True
+    return False
+
+
 def _clean(s):
     return R_NOTASCII.sub('?', s)
 
@@ -383,9 +407,10 @@ def analyze_text(text, path, is_lua=False):
     easing = []
     for m in R_EASING_DEF.finditer(text):
         fn = m.group(1)
-        if len(fn) > 3:
-            easing.append({"name": fn, "file": path,
-                           "code": _clean(capture_func(text, m.start(), 40))})
+        if len(fn) > 3 and _is_anim_name(fn):
+            code = _clean(capture_func(text, m.start(), 40))
+            if _body_is_math(code):
+                easing.append({"name": fn, "file": path, "code": code})
         if len(easing) >= 12:
             break
     if easing:
@@ -791,19 +816,21 @@ PRI_WORDS = ("imgui", "im-menu", "immenu", "menu", "cheat", "aimbot",
 
 
 def priority_key(fn, rec):
-    """imgui-etiketli repolar once, sonra cheat-menu sahasi, sonra gerisi."""
+    """imgui-etiketli > cheat-sahasi C/C++ > diger C/C++ > geri kalan evren."""
     t = (fn + ' ' + (rec.get('desc') or '') + ' '
          + ' '.join(rec.get('topics') or [])).lower()
+    lang = rec.get('lang')
+    cpp = lang in ('C++', 'C', 'C#')
     if 'imgui' in t:
         rank = 0
-    elif any(w in t for w in PRI_WORDS[1:6]):
+    elif any(w in t for w in PRI_WORDS[1:6]) and cpp:
         rank = 1
-    elif rec.get('lang') in ('C++', 'C'):
+    elif cpp:
         rank = 2
+    elif any(w in t for w in PRI_WORDS[1:6]):
+        rank = 3
     else:
-        tag = rec.get('via', 'z')
-        rank = {"b": 2, "c1": 2, "c6": 2, "c2": 2, "c3": 3, "c4": 3,
-                "c5": 3, "v": 4, "g": 4, "u": 5}.get(tag, 6)
+        rank = 4
     return (rank, -(rec.get('stars') or 0))
 
 

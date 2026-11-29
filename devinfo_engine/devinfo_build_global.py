@@ -21,7 +21,12 @@ import glob
 import gzip
 import json
 import os
+import re
+import sys
 from collections import Counter, defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from devinfo_extract import _is_anim_name, _body_is_math
 
 INFOS_DIR = "/home/z/my-project/infos"
 DL = "/home/z/my-project/download"
@@ -78,6 +83,10 @@ def main():
                     if len(ev_code[h["widget"]]) < 5:
                         ev_code[h["widget"]].append(h.get("code", ""))
                 for e in info.get("anim_easing") or []:
+                    if not _is_anim_name(e["name"]):
+                        continue
+                    if not _body_is_math(e.get("code", "")):
+                        continue
                     ease_cnt[e["name"]] += 1
                     if len(ease_code[e["name"]]) < 3:
                         ease_code[e["name"]].append(e.get("code", ""))
