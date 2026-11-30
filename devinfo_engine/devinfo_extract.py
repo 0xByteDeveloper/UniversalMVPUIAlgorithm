@@ -1166,6 +1166,14 @@ def shard_repos():
     return out
 
 
+def save_state_atomic(st, path):
+    """v2.1: atomik state kaydi — kill sirasinda dosya asla yarim kalmaz."""
+    tmp = path + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(st, f, ensure_ascii=False)
+    os.replace(tmp, path)
+
+
 class ShardWriter:
     """infos/<prefix>shard_XXXXX.jsonl.gz — 2000 repo/shard, append guvenli."""
 
@@ -1282,20 +1290,81 @@ def main():
               f"v2_shard={st['shard']}#{st['shard_n']}", flush=True)
         return
 
-    corpus = json.load(open(CORPUS_F))["repos"]
+    # v2.1 FORKX: fork madeninden gelen yeni repolar (fork_corpus.json)
+    # NOT: 156MB harvest korpusunu YUKLEMEZ — sadece fork madeni dosyasini okur.
+    if mode == "forkx":
+        corpus = json.load(open(f"{ROOT}/fork_corpus.json"))["repos"]
+    else:
+        corpus = json.load(open(CORPUS_F))["repos"]
     st = load_state()
     done = st["done"]
     writer = ShardWriter(st)
 
     # oncelik sirasi: cheat sahasi + yildiz
     # v1.2 modlar: main=non-fork | forks=sadece fork evreni
+    # v2.1 modlar: forkx=fork madeni (harvest listesinde OLMAYAN yeni repolar)
     if mode == "forks":
         todo = [fn for fn, r in corpus.items()
                 if fn not in done and r.get("fork")]
+    elif mode == "forkx":
+        # v2.1 fork madeni filtresi: HIC DOKUNMAMIS fork'lari atla
+        # (0 yildiz + created->pushed < 7 gun = ebeveyninin kopyasi, sifir yeni bilgi)
+        from datetime import datetime as _dt
+
+        def _touched(fn):
+            r = corpus[fn]
+            if (r.get("stars") or 0) > 0:
+                return True
+            pu, cr = r.get("pushed") or "", r.get("created") or ""
+            if pu and cr:
+                try:
+                    d = (_dt.fromisoformat(pu.replace("Z", "+00:00"))
+                         - _dt.fromisoformat(cr.replace("Z", "+00:00"))).days
+                    return d >= 7
+                except Exception:
+                    return True
+            return True
+
+        todo = [fn for fn, r in corpus.items()
+                if fn not in done and _touched(fn)]
     else:
         todo = [fn for fn, r in corpus.items()
                 if fn not in done and not r.get("fork")]
-    todo.sort(key=lambda fn: priority_key(fn, corpus[fn]))
+    if mode == "forkx":
+        # fork madeni onceligi:
+        #   0 = FULL sinif ebeveynin fork'u (i4MGUI sinifi menuler!)
+        #   1 = STRONG sinif ebeveynin fork'u
+        #   2 = cheat-saha C/C++ fork
+        #   3 = diger C/C++  4 = gerisi  5 = imgui kutuphane fork'u
+        _g = {}
+        if os.path.exists(f"{ROOT}/god_pool.json"):
+            _g = json.load(open(f"{ROOT}/god_pool.json"))
+        _full = set(_g.get("full_god", []))
+        _strong = set(_g.get("strong", []))
+
+        def forkx_key(fn):
+            r = corpus.get(fn) or {}
+            p = r.get("parent") or ""
+            t = (fn + ' ' + (r.get('desc') or '')).lower()
+            lang = r.get('lang')
+            cpp = lang in ('C++', 'C', 'C#')
+            if p in _full:
+                tier = 0
+            elif p in _strong:
+                tier = 1
+            elif p == "ocornut/imgui":
+                tier = 5
+            elif any(w in t for w in PRI_WORDS) and cpp:
+                tier = 2
+            elif cpp:
+                tier = 3
+            else:
+                tier = 4
+            return (tier, -(r.get('stars') or 0))
+
+        todo.sort(key=forkx_key)
+    else:
+        todo.sort(key=lambda fn: priority_key(fn, corpus[fn]))
     print(f"DEVINFO[{mode}]: korpus={len(corpus)} | islenecek={len(todo)} | "
           f"biten={len(done)} (imgui'li {st['with_imgui']}) | "
           f"sure={budget:.0f}s | isci={workers}", flush=True)
@@ -1318,6 +1387,13 @@ def main():
                 print(f"  [{idx[0]}] {fn} -> {info['status']}", flush=True)
             idx[0] += 1
             done[fn] = info["status"]
+            # v2.1: periyodik state kaydi — sandbox kill'e dayanikli
+            # (maksimum kayip 250 repo; ayni repo cift taranmaz)
+            if idx[0] % 250 == 0:
+                try:
+                    save_state_atomic(st, STATE_F)
+                except Exception:
+                    pass
             if info["status"] == "ok":
                 stat["ok"] += 1
                 fails.pop(fn, None)
@@ -1344,7 +1420,7 @@ def main():
                 break
             list(ex.map(work, todo[i0:i0 + CH]))
 
-    json.dump(st, open(STATE_F, "w"), ensure_ascii=False)
+    save_state_atomic(st, STATE_F)
     print(f"DEVINFO DURUM: bu tur {stat['ok']} ok / {stat['err']} atlandi | "
           f"imgui'li {stat['imgui']} | toplam bitti {len(done)} | "
           f"shard={st['shard']}#{st['shard_n']}", flush=True)
