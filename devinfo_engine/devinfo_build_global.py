@@ -39,7 +39,21 @@ def best_code(exemplars, k=2, maxlen=1600):
 
 
 def main():
-    shards = sorted(glob.glob(f"{INFOS_DIR}/shard_*.jsonl.gz"))
+    # v2 shard'lar taze bilgi icerir — ayni repo old shard'dan SKIP edilir
+    v2shards = sorted(glob.glob(f"{INFOS_DIR}/v2_shard_*.jsonl.gz"))
+    oldshards = [f for f in sorted(glob.glob(f"{INFOS_DIR}/shard_*.jsonl.gz"))
+                 if "/v2_shard_" not in f]
+    fresh = set()          # v2'de taze info'su olan repolar
+    for sh in v2shards:
+        with gzip.open(sh, "rt", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    try:
+                        fresh.add(json.loads(line)["repo"])
+                    except (json.JSONDecodeError, KeyError):
+                        pass
+    shards = oldshards + v2shards
     repos = 0
     status_c = Counter()
     wid_cnt, wid_repo = Counter(), Counter()
@@ -57,6 +71,15 @@ def main():
     form_types_c = Counter()
     custom_c, custom_code = Counter(), defaultdict(list)
     preset_c = Counter()
+    # v2.0 — i4MGUILoader deseni evrenleri
+    theme_sys_names = Counter()          # RuneSacred, GalacticNebula...
+    theme_sys_code = defaultdict(list)   # isimli tema + kod
+    btn_theme_c, btn_theme_code = Counter(), defaultdict(list)
+    cw_c, cw_code = Counter(), defaultdict(list)      # custom widget fn
+    comp_c, comp_code = Counter(), defaultdict(list)   # namespace/class bilesen
+    animvar_c = Counter()               # animasyon durum degiskenleri
+    fonEFF_c, fonEFF_code = Counter(), defaultdict(list)
+    seen_repo = set()                   # v2 shard ayni repoyu ezer (taze info kazanir)
 
     for sh in shards:
         with gzip.open(sh, "rt", encoding="utf-8") as f:
@@ -68,8 +91,48 @@ def main():
                     rec = json.loads(line)
                 except json.JSONDecodeError:
                     continue
+                # eski shard'taki bayat kayit — v2 taze info ile eziliyor
+                if sh in oldshards and rec.get("repo") in fresh:
+                    continue
                 repos += 1
                 info = rec.get("info") or {}
+                # ---- v2.0 — i4MGUILoader deseni toplanimi ----
+                for ts in info.get("theme_systems") or []:
+                    if "enum" in ts:
+                        for t in ts.get("themes") or []:
+                            theme_sys_names[t] += 1
+                            if len(theme_sys_code[t]) < 2:
+                                theme_sys_code[t].append(ts.get("code", ""))
+                    elif "function" in ts:
+                        theme_sys_names[ts["function"]] += 1
+                        if len(theme_sys_code[ts["function"]]) < 2:
+                            theme_sys_code[ts["function"]].append(ts.get("code", ""))
+                for bt in info.get("button_themes") or []:
+                    btn_theme_c[bt["name"]] += 1
+                    if len(btn_theme_code[bt["name"]]) < 2:
+                        btn_theme_code[bt["name"]].append(bt.get("code", ""))
+                for cw in info.get("custom_widgets") or []:
+                    cw_c[cw["name"]] += 1
+                    if len(cw_code[cw["name"]]) < 2:
+                        cw_code[cw["name"]].append(cw.get("code", ""))
+                for co in info.get("components") or []:
+                    key = co.get("namespace") or co.get("class")
+                    if not key:
+                        continue
+                    comp_c[key] += 1
+                    if len(comp_code[key]) < 2:
+                        comp_code[key].append(co.get("code", ""))
+                for av in info.get("anim_states") or []:
+                    if "var" in av:
+                        animvar_c[av["var"]] += 1
+                    elif "map" in av:
+                        animvar_c[av["map"]] += 1
+                for fe in info.get("font_effects") or []:
+                    key = fe.get("name") or fe.get("namespace")
+                    if key:
+                        fonEFF_c[key] += 1
+                        if len(fonEFF_code[key]) < 2:
+                            fonEFF_code[key].append(fe.get("code", ""))
                 for w, d in (info.get("widgets") or {}).items():
                     wid_cnt[w] += d["count"]
                     wid_repo[w] += 1
@@ -157,21 +220,49 @@ def main():
     code_custom = {}
     for c, _ in custom_c.most_common(60):
         code_custom[c] = best_code(custom_code[c], 1)
+    # v2.0 evren kurulumlari
+    theme_names_u = {}
+    for t, c in theme_sys_names.most_common(400):
+        theme_names_u[t] = {"count": c,
+                            "code": best_code(theme_sys_code[t], 1)}
+    btn_theme_u = {}
+    for b, c in btn_theme_c.most_common(300):
+        btn_theme_u[b] = {"count": c, "code": best_code(btn_theme_code[b], 1)}
+    cw_u = {}
+    for w, c in cw_c.most_common(500):
+        cw_u[w] = {"count": c, "code": best_code(cw_code[w], 1)}
+    comp_u = {}
+    for k, c in comp_c.most_common(300):
+        comp_u[k] = {"count": c, "code": best_code(comp_code[k], 1)}
+    fonEFF_u = {}
+    for k, c in fonEFF_c.most_common(200):
+        fonEFF_u[k] = {"count": c, "code": best_code(fonEFF_code[k], 1)}
     unk_u = {}
     for w, c in unk_cnt.most_common(200):
         unk_u[w] = {"count": c, "repos": unk_repo[w],
                     "code": unk_code[w][:2]}
 
     g = {
-        "version": "GlobalInfos v1.0 — DEV INFO evreni",
+        "version": "GlobalInfos v2.0 — i4MGUILoader deseni dahil DEV INFO evreni",
         "repos_analyzed": repos,
         "probability_universe": {
             "widgets": widgets_u,
             "events": events_u,
             "form_types": dict(form_types_c.most_common()),
             "theme_presets": dict(preset_c.most_common()),
+            "named_themes": dict(theme_sys_names.most_common(200)),
+            "button_themes": dict(btn_theme_c.most_common(200)),
+            "custom_widgets": dict(cw_c.most_common(300)),
+            "components": dict(comp_c.most_common(200)),
+            "anim_state_vars": dict(animvar_c.most_common(200)),
+            "font_effects": dict(fonEFF_c.most_common(150)),
         },
         "theme_universe": theme_u,
+        "theme_name_universe": theme_names_u,
+        "button_theme_universe": btn_theme_u,
+        "custom_widget_universe": cw_u,
+        "component_universe": comp_u,
+        "font_effect_universe": fonEFF_u,
         "code_library": {
             "widgets": code_widgets,
             "easing": code_easing,
@@ -237,6 +328,38 @@ def main():
     r.append("")
     r.append(f"- Sürücü istatistikleri: {dict(drv_tot)}")
     r.append("")
+    r.append("## İsimli tema sistemleri (i4 deseni — nebula/rune/galaxy...)")
+    r.append("")
+    r.append("| Tema adı | Kullanım | Örnek kod |")
+    r.append("|---|---:|---|")
+    for t, c in theme_sys_names.most_common(40):
+        r.append(f"| `{t}` | {c} | {'var' if theme_sys_code[t] else '-'} |")
+    r.append("")
+    r.append("## İsimli buton temaları")
+    r.append("")
+    for b, c in btn_theme_c.most_common(40):
+        r.append(f"- `{b}` ×{c}")
+    r.append("")
+    r.append("## Custom widget evreni (ImDrawList ile çizen fonksiyonlar)")
+    r.append("")
+    for w, c in cw_c.most_common(50):
+        r.append(f"- `{w}` ×{c}")
+    r.append("")
+    r.append("## Bileşen evreni (namespace/class)")
+    r.append("")
+    for k, c in comp_c.most_common(40):
+        r.append(f"- `{k}` ×{c}")
+    r.append("")
+    r.append("## Animasyon durum değişkenleri")
+    r.append("")
+    for v, c in animvar_c.most_common(30):
+        r.append(f"- `{v}` ×{c}")
+    r.append("")
+    r.append("## Font efekti evreni")
+    r.append("")
+    for k, c in fonEFF_c.most_common(20):
+        r.append(f"- `{k}` ×{c}")
+    r.append("")
     r.append("## Backend / hook / lisans matrisi")
     r.append("")
     r.append("| Kategori | En sık |")
@@ -256,9 +379,11 @@ def main():
     with open(f"{DL}/DevInfos_Report.md", "w", encoding="utf-8") as f:
         f.write("\n".join(r))
 
-    print(f"GlobalInfos: {repos} repo | {len(wid_cnt)} widget tipi | "
+    print(f"GlobalInfos: {repos} repo | {len(wid_cnt)} widget | "
           f"{len(unk_cnt)} unknown | {len(ease_cnt)} easing | "
-          f"{len(slot_colors)} tema slotu | {sz/1024:.0f} KB")
+          f"{len(theme_sys_names)} isimli tema | {len(btn_theme_c)} buton temasi | "
+          f"{len(cw_c)} custom widget | {len(comp_c)} bilesen | "
+          f"{len(fonEFF_c)} font efekti | {sz/1024:.0f} KB")
 
 
 if __name__ == "__main__":

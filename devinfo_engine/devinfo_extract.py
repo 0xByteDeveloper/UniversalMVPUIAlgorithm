@@ -53,7 +53,7 @@ UA = {"User-Agent": "mvp-god-devinfo-engine-v1"}
 SHARD_REPOS = 2000          # shard basina repo
 MAX_TARBALL = 45 * 1024 * 1024   # daha buyuk repo: API agaciyla dosya sec
 MAX_FILE = 400 * 1024       # dosya basina analiz usti
-MAX_FILES = 16              # repo basina en fazla dosya
+MAX_FILES = 32              # repo basina en fazla dosya (v2: bilesen + baslik)
 LINE_CAP = 64               # kod parcasi ust siniri (satir)
 
 # ------------------------------------------------------------------ #
@@ -230,6 +230,54 @@ R_SUB = re.compile(r'^```|^\s*//|^\s*\*|^/\*')
 R_NOTASCII = re.compile(r'[^\x09\x0a\x0d\x20-\x7e]')
 R_LUA_MENU = re.compile(r'(?:imgui\.on_|imgui\.begin|imgui\.button|render\.|menu\.|ui\.|libs\.imgui|require\s*[\'"].*imgui)', re.I)
 
+# ------------------------------------------------------------------ #
+#  v2.0 — i4MGUILoader DESENI (kullanici referansi):
+#  isimli tema sistemleri, custom widget'lar, sidebar/ring gibi bilesenler,
+#  animasyon durumlari, font temalari — HEPSI GERCEK KOD ILE
+# ------------------------------------------------------------------ #
+# isimli TEMA ENUM'lari: enum class ThemeType { RuneSacred, StarFieldDeep, GalacticNebula }
+R_THEME_ENUM = re.compile(
+    r'enum\s+(?:class\s+|struct\s+)?(\w*(?:Theme|Skin|Preset|Palette|Look)\w*)\s*(?::\s*\w+\s*)?\{([^}]*)\}')
+# tema yoneticisi fonksiyonlar: SetTheme/CycleTheme/ApplyStyle/SetupTheme...
+R_THEME_FN = re.compile(
+    r'(?m)^[ \t]*(?:inline\s+|static\s+|virtual\s+)?(?:void|bool|int|auto)\s+'
+    r'((?:set|Set|apply|Apply|cycle|Cycle|switch|Switch|setup|Setup|use|Use|load|Load|next|Next)?'
+    r'\w*(?:[Tt]heme|[Ss]kin|[Ss]tyle|[Pp]alette)\w*)\s*\(')
+# isimli BUTON TEMALARI: bool DragonButton/CyberButton/NeonGlowButton/... (label, size)
+R_BTN_THEME = re.compile(
+    r'(?m)^[ \t]*(?:inline\s+|static\s+)?bool\s+(\w*(?:[Bb]utton|[Bb]tn)\w*)\s*\(\s*(?:const\s+)?char\s*\*')
+# ImDrawList ile cizen CUSTOM WIDGET'lar: void/bool/float X(ImDrawList* dl, ...)
+R_DRAW_WIDGET = re.compile(
+    r'(?m)^[ \t]*(?:inline\s+|static\s+|virtual\s+)?(?:bool|void|float|int|ImU32|ImVec2|ImVec4)\s+'
+    r'(\w+)\s*\(\s*(?:ImDrawList|ImDrawList\s*\*|ImDrawList\*)')
+# namespace bilesenleri: namespace Sidebar { ... }  (UI mimari katmani)
+R_NAMESPACE = re.compile(r'\bnamespace\s+(\w+)\s*\{')
+# animasyon DURUM degiskenleri: float navSelectAnims[10], hoverAnim, alpha...
+R_ANIM_STATE = re.compile(
+    r'\b(?:float|double)\s+(&?\w*(?:[Aa]nim|[Aa]lpha|[Gg]low|[Pp]ulse|[Ff]ade|[Bb]reath|'
+    r'[Pp]rogress|[Ss]lide|[Oo]ffset)\w*)\s*(?:\[(\d+)\])?\s*[;=]')
+# animasyon durum haritalari: std::map<std::string, float> g_HoverAnims
+R_ANIM_MAP = re.compile(r'std::map\s*<\s*std::string\s*,\s*float\s*>\s+(\w+)')
+# Anim:: yardimci cagrileri (damping/ease kullanimi)
+R_ANIM_HELPER = re.compile(
+    r'\b(\w+)::(Damp\w*|Ease\w+|Smooth\w+|Lerp\w*|Tween\w*|Fade\w*|Animate\w*)\s*\(')
+# FONT EFEKTLERI: Render*Text(..., float time) + Fonts namespace
+R_FONT_EFFECT = re.compile(
+    r'(?m)^[ \t]*(?:inline\s+|static\s+)?(?:void|ImVec2)\s+((?:Render|Draw|Paint)\w*Text\w*)\s*\(')
+R_FONT_NS = re.compile(r'namespace\s+(Fonts?|FontThemes?|Typography)\s*\{')
+# bilesen siniflari: class/struct X { ... Draw()/Render() metodu ... }
+R_COMPONENT = re.compile(
+    r'(?m)^[ \t]*(?:class|struct)\s+(\w+)\s*(?::\s*[^{]+)?\{')
+# bilesen anahtar kelimeleri — isimden tani
+COMPONENT_WORDS = re.compile(
+    r'(sidebar|Sidebar|topbar|TopBar|titlebar|TitleBar|navbar|Navbar|nav|Nav|header|Header|footer|Footer|'
+    r'tabbar|TabBar|gamecard|GameCard|card|Card|list|List|panel|Panel|avatar|Avatar|ring|Ring|'
+    r'profile|Profile|user|User|login|Login|dashboard|Dashboard|notification|Notification|'
+    r'search|Search|modal|Modal|popup|Popup|toast|Toast|tooltip|Tooltip|badge|Badge|'
+    r'spinner|Spinner|progress|Progress|slider|Slider|switch|Switch|toggle|Toggle|'
+    r'keypad|Keypad|carousel|Carousel|banner|Banner|menu|Menu|toolbar|Toolbar)', )
+
+
 SRC_EXT = {".cpp", ".cc", ".cxx", ".c", ".h", ".hpp", ".hh", ".hxx", ".inl", ".lua"}
 VENDOR_SKIP = re.compile(
     r'(^|/)(imgui|imgui-docking|imgui-master|imgui_bundle|deps|vendor|vcpkg|third[_-]?party|'
@@ -252,7 +300,13 @@ IMGUI_LIB_FILES = {
 NAME_PRI = re.compile(
     r'(menu|ui|gui|cheat|hack|hack_menu|aimbot|esp|overlay|window|form|page|tab|render|'
     r'draw|theme|style|anim|widget|panel|main|dll|hook|inject|keyauth|loader|license|'
-    r'hwid|auth|window|tabs|features|config|settings)', re.I)
+    r'hwid|auth|window|tabs|features|config|settings|'
+    # v2.0 — i4MGUILoader bilesen dosyalari
+    r'sidebar|topbar|titlebar|navbar|nav_|avatar|ring|font|icon|button|btn|'
+    r'effect|particle|background|login|dashboard|card|popup|badge|spinner|'
+    r'banner|toast|tooltip|carousel|switch|toggle|notification|profile|'
+    r'header|footer|search|textbox|combobox|checkbox|slider|keypad|yazi|'
+    r'list|game|card)', re.I)
 BAD_EXT = re.compile(r'\.(exe|dll|lib|a|so|dylib|bin|zip|png|jpg|jpeg|gif|bmp|ico|ttf|otf|'
                      r'wav|mp3|pdf|md|txt|json|xml|yml|yaml|bat|ps1|sh|py|cs|res|rc|manifest|'
                      r'sln|vcxproj|filters|props|o|obj|pdb|gch|pch|ilk)$', re.I)
@@ -529,6 +583,173 @@ def analyze_text(text, path, is_lua=False):
     if customs:
         info["custom_objects"] = customs
 
+    # ================================================================== #
+    #  v2.0 — i4MGUILoader DESENI: isimli temalar, custom widget'lar,
+    #  bilesenler, animasyon durumlari, font efektleri (HEPSI GERCEK KOD)
+    # ================================================================== #
+
+    # --- ISIMLI TEMA SISTEMLERI: enum ThemeType { RuneSacred, ... } -------
+    theme_systems = []
+    for m in R_THEME_ENUM.finditer(text):
+        ename, body = m.group(1), m.group(2)
+        # enum degervenleri = TEMA ISIMLERI (nebula, rune, galaxy...)
+        variants = [v.strip().split('=')[0].strip()
+                    for v in body.split(',') if v.strip()]
+        variants = [v for v in variants if re.match(r'^[A-Za-z_]\w*$', v)
+                    and v not in ('Count', 'None', 'MAX', 'NUM', 'SIZE',
+                                  'Invalid', 'First', 'Last')]
+        if not variants:
+            continue
+        code = _clean(text[_line_start(text, m.start()):
+                          text.find('\n', m.end())][:400])
+        theme_systems.append({"enum": ename, "themes": variants,
+                              "file": path, "code": code})
+        if len(theme_systems) >= 8:
+            break
+    # tema yonetici fonksiyonlari (SetTheme/CycleTheme/ApplyStyle) + kod
+    for m in R_THEME_FN.finditer(text):
+        fn = m.group(1)
+        if fn in ("StyleColorsDark", "StyleColorsLight", "StyleColorsClassic",
+                  "StyleColorsAuto") or len(fn) < 6:
+            continue
+        if any(ts.get("enum") == fn or fn in ts.get("themes", [])
+               for ts in theme_systems):
+            continue
+        code = _clean(capture_func(text, m.start(), 36))
+        if len(code) > 60:
+            theme_systems.append({"function": fn, "file": path, "code": code})
+        if len(theme_systems) >= 12:
+            break
+    if theme_systems:
+        info["theme_systems"] = theme_systems
+
+    # --- ISIMLI BUTON TEMALARI: DragonButton/CyberButton/NeonGlowButton ---
+    button_themes = []
+    seen_btn = set()
+    for m in R_BTN_THEME.finditer(text):
+        fn = m.group(1)
+        if fn in ("Button", "ImGuiButton", "MenuButton") or len(fn) < 6:
+            continue
+        if fn in seen_btn:
+            continue
+        seen_btn.add(fn)
+        code = _clean(capture_func(text, m.start(), 40))
+        button_themes.append({"name": fn, "file": path, "code": code})
+        if len(button_themes) >= 14:
+            break
+    if button_themes:
+        info["button_themes"] = button_themes
+
+    # --- CUSTOM WIDGET'LAR: ImDrawList* ile cizen her fonksiyon ----------
+    custom_widgets = []
+    for m in R_DRAW_WIDGET.finditer(text):
+        fn = m.group(1)
+        if len(fn) < 4 or fn.startswith("ImGui"):
+            continue
+        code = _clean(capture_func(text, m.start(), 40))
+        # imza satiri + govde — widget'in tam kopyalanabilir kolu
+        sig_line = text[m.start():text.find('\n', m.start())][:200]
+        custom_widgets.append({"name": fn, "signature": _clean(sig_line),
+                               "file": path, "code": code})
+        if len(custom_widgets) >= 14:
+            break
+    if custom_widgets:
+        info["custom_widgets"] = custom_widgets
+
+    # --- BILESENLER: namespace Sidebar { ... } mimari katmani ------------
+    components = []
+    for m in R_NAMESPACE.finditer(text):
+        ns = m.group(1)
+        if ns in ("std", "ImGui", "imnodes", "ImPlot", "stdx", "detail",
+                  "bits", "boost", "glm", "nlohmann", "literal", "chrono",
+                  "filesystem", "this_thread", "experimental") or len(ns) < 3:
+            continue
+        block = capture_stmt(text, m.start(), 30)      # namespace ilk blogu
+        # icindeki fonksiyon isimleri → bilesen API envanteri
+        fns = list(dict.fromkeys(
+            re.findall(r'\b(?:void|bool|float|int|ImU32|ImVec2|ImVec4)\s+'
+                       r'(\w+)\s*\([^)]*\)\s*(?:const\s*)?\{', block)))[:12]
+        has_ui = bool(fns or re.search(
+            r'ImGui|ImDrawList|ImVec|PushStyle|Begin\(|Button', block))
+        if has_ui:
+            components.append({"namespace": ns, "functions": fns,
+                               "file": path, "code": _clean(block[:2200])})
+        if len(components) >= 10:
+            break
+    # sinif bilesenleri: struct/class + Draw/Render metodu + bilesen kelimesi
+    for m in R_COMPONENT.finditer(text):
+        cn = m.group(1)
+        if len(cn) < 4 or cn.startswith("Im"):
+            continue
+        cls = capture_func(text, m.start(), 50)
+        if not (re.search(r'\b(?:Draw|Render|Paint|OnFrame|Present)\w*\s*\(', cls)
+                and COMPONENT_WORDS.search(cn)):
+            continue
+        methods = list(dict.fromkeys(re.findall(
+            r'\b(?:void|bool|float|static\s+void|inline\s+void)\s+'
+            r'(\w+)\s*\(', cls)))[:10]
+        components.append({"class": cn, "methods": methods,
+                           "file": path, "code": _clean(cls)})
+        if len(components) >= 16:
+            break
+    if components:
+        info["components"] = components
+
+    # --- ANIMASYON DURUMLARI: navSelectAnims[10], hoverAnim, g_HoverAnims -
+    anim_states = []
+    seen_st = set()
+    for m in R_ANIM_STATE.finditer(text):
+        var = m.group(1).lstrip('&')
+        if var in seen_st or len(var) < 4:
+            continue
+        seen_st.add(var)
+        line = text[_line_start(text, m.start()):
+                    text.find('\n', m.end())][:160]
+        anim_states.append({"var": var, "array": int(m.group(2) or 0),
+                            "file": path, "code": _clean(line)})
+        if len(anim_states) >= 16:
+            break
+    for m in R_ANIM_MAP.finditer(text):
+        anim_states.append({"map": m.group(1), "file": path,
+                            "code": _clean(text[_line_start(text, m.start()):
+                                               text.find('\n', m.end())][:200])})
+        if len(anim_states) >= 20:
+            break
+    # Anim::Damp / Anim::Lerp kullanimlari — damping'li animasyon kanitlari
+    helpers = {}
+    for m in R_ANIM_HELPER.finditer(text):
+        ns, fn = m.group(1), m.group(2)
+        helpers.setdefault(f"{ns}::{fn}", 0)
+        helpers[f"{ns}::{fn}"] += 1
+    if helpers:
+        top = sorted(helpers.items(), key=lambda x: -x[1])[:8]
+        hcode = _clean(capture_stmt(
+            text, text.find(list(helpers.keys())[0].split('::')[0]), 8))
+        anim_states.append({"helper_calls": dict(top), "file": path,
+                            "code": hcode})
+    if anim_states:
+        info["anim_states"] = anim_states
+
+    # --- FONT EFEKTLERI: RenderMysticRuneText + Fonts namespace -----------
+    font_effects = []
+    for m in R_FONT_EFFECT.finditer(text):
+        fn = m.group(1)
+        code = _clean(capture_func(text, m.start(), 36))
+        font_effects.append({"name": fn, "file": path, "code": code})
+        if len(font_effects) >= 8:
+            break
+    for m in R_FONT_NS.finditer(text):
+        block = capture_stmt(text, m.start(), 16)
+        fonts_decl = re.findall(r'ImFont\s*\*\s*(\w+)', block)
+        if fonts_decl or 'AddFont' in block:
+            font_effects.append({"namespace": m.group(1),
+                                 "fonts": fonts_decl[:12],
+                                 "file": path, "code": _clean(block[:1500])})
+        if len(font_effects) >= 10:
+            break
+    if font_effects:
+        info["font_effects"] = font_effects
+
     # --- form yapisi ---------------------------------------------------------
     w = widgets or {}
     info["form"] = {
@@ -588,24 +809,75 @@ def score_member(name, size):
 SRC_EXT = tuple(SRC_EXT)   # tekrar tanimla (yukaridaki satir duzeltmesi)
 
 
-def pick_files(tar):
-    """tarball uyeleri icinden en degerli MAX_FILES dosya."""
-    scored = []
-    has_lib = set()
-    for m in tar:
-        if not m.isfile():
-            continue
-        name = m.name
-        base = name.lower().rsplit('/', 1)[-1]
+def _stem_key(name):
+    """dosya YOLUndan kopya-vari anti stem — ayni dizindeki kopyalar birlesir,
+    .h/.cpp ve farkli dizinler AYRI kalir (enum/bilesen basliklari kaybolmaz)."""
+    low = name.lower()
+    low = re.sub(r'\s*-\s*copy\s*(?:\(\d+\))?', '', low)   # ' - Copy (4)'
+    low = re.sub(r'\(\d+\)', '', low)                    # '(5)'
+    low = re.sub(r'\s*copy\s*\d*', '', low)               # 'copy 2'
+    return re.sub(r'[^a-z0-9.]+', '', low)                # nokta korunur (.h != .cpp)
+
+
+def pick_from_pairs(pairs):
+    """[(name, size)] -> (secilen_dosyalar, backend_kutuphaneleri).
+
+    v2.0 kurallari:
+      * 'UI - Copy (5)x.cpp' kopya varyantlari TEK stem'e iner (en buyugu alinir)
+      * skor esitliginde BUYUK dosya kazanir (icerik zengini)
+      * .h/.cpp ve farkli dizinler AYRI stem (basliklar kaybolmaz)
+      * secilen govde dosyasinin BASLIK kardesi otomatik eklenir
+        (MenuTheme.h gibi — enum/namespace mimarisi basliktada yas
+      * dosya basina ust sinir MAX_FILES + 12 baslik kardesi
+    """
+    scored, has_lib = [], set()
+    for name, size in pairs:
+        base = name.lower().rsplit('/', 1)[-1].rsplit('\\', 1)[-1]
         if base in IMGUI_LIB_FILES:
             has_lib.add(base.rsplit('.', 1)[0].replace('imgui_impl_', ''))
             continue
         if name.endswith('.lua') or name.endswith(SRC_EXT):
-            s = score_member(name, m.size)
+            s = score_member(name, size)
             if s > 0:
-                scored.append((s, m.size, name))
-    scored.sort(key=lambda x: (-x[0], x[1]))
-    return [x[2] for x in scored[:MAX_FILES]], has_lib
+                scored.append((s, size, name))
+    groups = {}
+    for s, sz, name in scored:
+        stem = _stem_key(name)
+        if stem not in groups or sz > groups[stem][1]:
+            groups[stem] = (s, sz, name)
+    uniq = sorted(groups.values(), key=lambda x: (-x[0], -x[1]))
+    picked = [x[2] for x in uniq[:MAX_FILES]]
+    # v2.0 — baslik kardesleri: govdenin .h/.hpp ikizisi mimari tasir
+    all_names = {x[2] for x in uniq}
+    picked_set = set(picked)
+    for name in list(picked):
+        if not name.lower().endswith(('.cpp', '.cc', '.cxx', '.c')):
+            continue
+        root = name.rsplit('.', 1)[0]
+        for ext in ('.h', '.hpp'):
+            partner = root + ext
+            if partner in all_names and partner not in picked_set \
+               and len(picked) < MAX_FILES + 12:
+                picked.append(partner)
+                picked_set.add(partner)
+    # v2.0 — TEMA REZERV SLOTU: theme/button/skin/palette/font kutuphaneleri
+    # skor kesmeseler bile mutlaka secilir (CustomButtons.h, yazitipleri.h...)
+    theme_file = re.compile(
+        r'(theme|button|btn|skin|palette|preset|style|font|yazi)', re.I)
+    reserved = [x for x in uniq
+                if x[2] not in picked_set
+                and theme_file.search(x[2].rsplit('/', 1)[-1])]
+    reserved.sort(key=lambda x: -x[1])          # en buyuk (en zengin) once
+    for x in reserved[:4]:
+        if len(picked) < MAX_FILES + 16:
+            picked.append(x[2])
+            picked_set.add(x[2])
+    return picked, has_lib
+
+
+def pick_files(tar):
+    """tarball uyeleri icinden en degerli dosyalar (pick_from_pairs uzerinden)."""
+    return pick_from_pairs((m.name, m.size) for m in tar if m.isfile())
 
 
 # ------------------------------------------------------------------ #
@@ -685,7 +957,10 @@ def fetch_repo(full, timeout=28):
             continue
         if finfo.get("widgets") or finfo.get("anim_easing") or \
            finfo.get("anim_drivers") or finfo.get("theme") or \
-           finfo.get("custom_objects") or finfo.get("event_handlers"):
+           finfo.get("custom_objects") or finfo.get("event_handlers") or \
+           finfo.get("theme_systems") or finfo.get("button_themes") or \
+           finfo.get("custom_widgets") or finfo.get("components") or \
+           finfo.get("anim_states") or finfo.get("font_effects"):
             base["analyzed_files"].append(finfo)
     if not base["analyzed_files"]:
         base["status"] = "no_imgui"
@@ -702,7 +977,10 @@ def compact(info):
         agg = {"widgets": {}, "unknown_objects": {}, "event_handlers": [],
                "anim_easing": [], "anim_drivers": [], "animated_objects": [],
                "theme": None, "fonts": [], "backends": [], "hook": [],
-               "license": [], "custom_objects": []}
+               "license": [], "custom_objects": [],
+               # v2.0 — i4MGUILoader deseni
+               "theme_systems": [], "button_themes": [], "custom_widgets": [],
+               "components": [], "anim_states": [], "font_effects": []}
         form = {"windows": 0, "child_windows": 0, "tab_bars": 0, "tab_items": 0,
                 "popups": 0, "menus": 0, "tables": 0, "listboxes": 0}
         for finfo in info["analyzed_files"]:
@@ -715,7 +993,9 @@ def compact(info):
                     else:
                         e["count"] += d["count"]
             for k in ("event_handlers", "anim_easing", "animated_objects",
-                      "custom_objects"):
+                      "custom_objects", "theme_systems", "button_themes",
+                      "custom_widgets", "components", "anim_states",
+                      "font_effects"):
                 agg[k] += finfo.get(k) or []
             d = finfo.get("anim_drivers")
             if d:
@@ -753,6 +1033,73 @@ def compact(info):
         agg["anim_easing"] = agg["anim_easing"][:8]
         agg["animated_objects"] = agg["animated_objects"][:4]
         agg["custom_objects"] = agg["custom_objects"][:6]
+        # v2.0 kirpmalar — ENUM ONCELIKLI (isimli temalar asla ezilmez)
+        if agg["theme_systems"]:
+            enums = [t for t in agg["theme_systems"] if "enum" in t]
+            funcs = [t for t in agg["theme_systems"] if "enum" not in t]
+            agg["theme_systems"] = (enums[:8] + funcs[:4])[:10]
+        # buton temalari isme gore tekillestir
+        if agg["button_themes"]:
+            seen_bt = {}
+            for bt in agg["button_themes"]:
+                seen_bt.setdefault(bt["name"], bt)
+            agg["button_themes"] = list(seen_bt.values())[:10]
+        # bilesenler: isme gore tekillestir + MIMARI bilesen oncelikli
+        # (Sidebar/MenuThemes/HybridButton gibi katman adlari Style'den once gelir)
+        if agg["components"]:
+            seen_comp = {}
+            for co in agg["components"]:
+                key = co.get("namespace") or co.get("class")
+                prev = seen_comp.get(key)
+                if prev is None or len(co.get("code", "")) > len(prev.get("code", "")):
+                    seen_comp[key] = co
+            comps = list(seen_comp.values())
+
+            def _crank(c):
+                k = (c.get("namespace") or c.get("class") or "").lower()
+                if COMPONENT_WORDS.search(k):
+                    return 0        # mimari bilesen (sidebar/menu/font/icon...)
+                return 1
+            comps.sort(key=lambda c: (_crank(c), -len(c.get("code", ""))))
+            agg["components"] = comps[:10]
+        # custom widget'lar: isme gore tekillestir + bilesen adi tasiyanlar once
+        # (DrawNavItem/DrawSmoothAstralRing/DrawAvatar... particle efektlerinden once)
+        if agg["custom_widgets"]:
+            seen_cw = {}
+            for cw in agg["custom_widgets"]:
+                prev = seen_cw.get(cw["name"])
+                if prev is None or len(cw.get("code", "")) > len(prev.get("code", "")):
+                    seen_cw[cw["name"]] = cw
+            cws = list(seen_cw.values())
+
+            def _wrank(c):
+                if COMPONENT_WORDS.search(c["name"]):
+                    return 0        # bilesen widget'i (nav/ring/avatar/search...)
+                return 1
+            cws.sort(key=lambda c: (_wrank(c), -len(c.get("code", ""))))
+            agg["custom_widgets"] = cws[:14]
+        # animasyon durumlari: navSelectAnims/hoverAnim gibi ADI anim tasiyanlar
+        # ve DIZI olanlar once (generic alpha/glow'dan onde)
+        if agg["anim_states"]:
+            avs = []
+            seen_av = set()
+            for av in agg["anim_states"]:
+                key = av.get("var") or av.get("map") or ""
+                if key and key not in seen_av:
+                    seen_av.add(key)
+                    avs.append(av)
+
+            def _arank(a):
+                k = (a.get("var") or a.get("map") or "").lower()
+                r = 1
+                if "anim" in k:
+                    r = 0            # navSelectAnims, hoverAnim...
+                if a.get("array"):
+                    r -= 0.5         # dizi = coklu bilesen durumu
+                return r
+            avs.sort(key=lambda a: (_arank(a)))
+            agg["anim_states"] = avs[:16]
+        agg["font_effects"] = agg["font_effects"][:6]
         if agg["theme"]:
             agg["theme"]["palette"] = agg["theme"]["palette"][:24]
             agg["theme"]["push_style"] = agg["theme"]["push_style"][:16]
@@ -791,13 +1138,42 @@ def load_state():
             "with_imgui": 0}
 
 
-class ShardWriter:
-    """infos/shard_XXXXX.jsonl.gz — 2000 repo/shard, append guvenli."""
+STATE_V2_F = f"{ROOT}/devinfo_state_v2.json"
 
-    def __init__(self, state):
+
+def load_state_v2():
+    """v2 rescan durumu — eski shard'taki repolarin v2 info gecmisi."""
+    if os.path.exists(STATE_V2_F):
+        return json.load(open(STATE_V2_F))
+    return {"done": {}, "shard": 0, "shard_n": 0, "ok": 0, "with_imgui": 0}
+
+
+def shard_repos():
+    """eski shard serisinde info uretilmis repo listesi (rescan hedefi)."""
+    import glob as _g
+    out = []
+    for p in sorted(_g.glob(f"{INFOS_DIR}/shard_*.jsonl.gz")):
+        if "/v2_shard_" in p:
+            continue
+        with gzip.open(p, "rt", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if line:
+                    try:
+                        out.append(json.loads(line)["repo"])
+                    except (json.JSONDecodeError, KeyError):
+                        pass
+    return out
+
+
+class ShardWriter:
+    """infos/<prefix>shard_XXXXX.jsonl.gz — 2000 repo/shard, append guvenli."""
+
+    def __init__(self, state, prefix="shard_"):
         os.makedirs(INFOS_DIR, exist_ok=True)
         self.state = state
-        self.path = f"{INFOS_DIR}/shard_{state['shard']:05d}.jsonl.gz"
+        self.prefix = prefix
+        self.path = f"{INFOS_DIR}/{prefix}{state['shard']:05d}.jsonl.gz"
         self.n = state["shard_n"]
         self.lock = threading.Lock()
 
@@ -810,7 +1186,8 @@ class ShardWriter:
             if self.n >= SHARD_REPOS:
                 self.state["shard"] += 1
                 self.state["shard_n"] = 0
-                self.path = f"{INFOS_DIR}/shard_{self.state['shard']:05d}.jsonl.gz"
+                self.path = (f"{INFOS_DIR}/{self.prefix}"
+                             f"{self.state['shard']:05d}.jsonl.gz")
                 self.n = 0
 
 
@@ -843,6 +1220,68 @@ def main():
     workers = int(sys.argv[2]) if len(sys.argv) > 2 else 10
     mode = sys.argv[3] if len(sys.argv) > 3 else "main"
     deadline = time.time() + budget
+
+    # ---- v2.0 RESCAN: eski shard'taki imgui'li repolar yeni motorla -------
+    if mode == "rescan":
+        st = load_state_v2()
+        done = st["done"]
+        targets = shard_repos()
+        todo = [fn for fn in targets if fn not in done]
+        # oncelik: once zengin gorenler — corpus yildiz sirasi
+        corpus = json.load(open(CORPUS_F))["repos"]
+        todo.sort(key=lambda fn: -((corpus.get(fn) or {}).get("stars") or 0))
+        writer = ShardWriter(st, prefix="v2_shard_")
+        print(f"DEVINFO[rescan-v2]: hedef={len(targets)} | islenecek={len(todo)} | "
+              f"biten={len(done)} (imgui'li {st['with_imgui']}) | "
+              f"sure={budget:.0f}s | isci={workers}", flush=True)
+        stat = {"ok": 0, "err": 0, "imgui": 0}
+        lock = threading.Lock()
+        idx = [0]
+        fails = st.setdefault("fails", {})
+
+        def work2(fn):
+            if time.time() > deadline:
+                return
+            try:
+                info = fetch_repo(fn)
+            except Exception:
+                info = {"repo": fn, "status": "panic"}
+            with lock:
+                if idx[0] % 200 == 0:
+                    print(f"  [{idx[0]}] {fn} -> {info['status']}", flush=True)
+                idx[0] += 1
+                done[fn] = info["status"]
+                if info["status"] == "ok":
+                    stat["ok"] += 1
+                    fails.pop(fn, None)
+                    if info.get("analyzed_files"):
+                        stat["imgui"] += 1
+                        writer.write(compact(info))
+                    st["ok"] = st.get("ok", 0) + 1
+                    if info.get("analyzed_files"):
+                        st["with_imgui"] = st.get("with_imgui", 0) + 1
+                elif info["status"] in ("rate", "net_error", "panic"):
+                    stat["err"] += 1
+                    done.pop(fn)
+                    fails[fn] = fails.get(fn, 0) + 1
+                    if fails[fn] >= 3:
+                        done[fn] = info["status"] + "_dead"
+                        fails.pop(fn, None)
+                else:
+                    stat["err"] += 1
+
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            CH = max(workers * 4, 24)
+            for i0 in range(0, len(todo), CH):
+                if time.time() > deadline:
+                    break
+                list(ex.map(work2, todo[i0:i0 + CH]))
+        json.dump(st, open(STATE_V2_F, "w"), ensure_ascii=False)
+        print(f"RESCAN DURUM: bu tur {stat['ok']} ok / {stat['err']} atlandi | "
+              f"imgui'li {stat['imgui']} | toplam bitti {len(done)} | "
+              f"v2_shard={st['shard']}#{st['shard_n']}", flush=True)
+        return
+
     corpus = json.load(open(CORPUS_F))["repos"]
     st = load_state()
     done = st["done"]
