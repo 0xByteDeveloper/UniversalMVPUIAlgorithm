@@ -641,11 +641,15 @@ def fetch_repo(full, timeout=28):
         return {"repo": full, "status": "too_big", "size": clen}
     buf = io.BytesIO()
     total = 0
-    for chunk in r.iter_content(chunk_size=1 << 18):
-        buf.write(chunk)
-        total += len(chunk)
-        if total > MAX_TARBALL:
-            return {"repo": full, "status": "too_big", "size": total}
+    try:
+        for chunk in r.iter_content(chunk_size=1 << 18):
+            buf.write(chunk)
+            total += len(chunk)
+            if total > MAX_TARBALL:
+                return {"repo": full, "status": "too_big", "size": total}
+    except (requests.RequestException, IOError):
+        # v1.1: akis sirasinda kopma — is parcacigini OLDURME, atla
+        return {"repo": full, "status": "net_error"}
     buf.seek(0)
     try:
         tar = tarfile.open(fileobj=buf, mode="r:gz")
@@ -854,11 +858,16 @@ def main():
     stat = {"ok": 0, "err": 0, "imgui": 0}
     lock = threading.Lock()
     idx = [0]
+    fails = st.setdefault("fails", {})
 
     def work(fn):
         if time.time() > deadline:
             return
-        info = fetch_repo(fn)
+        try:
+            info = fetch_repo(fn)
+        except Exception:
+            # v1.1: hangi hata olursa olsun is parcacigi asla olmesin
+            info = {"repo": fn, "status": "panic"}
         with lock:
             if idx[0] % 500 == 0:
                 print(f"  [{idx[0]}] {fn} -> {info['status']}", flush=True)
@@ -866,15 +875,20 @@ def main():
             done[fn] = info["status"]
             if info["status"] == "ok":
                 stat["ok"] += 1
+                fails.pop(fn, None)
                 if info.get("analyzed_files"):
                     stat["imgui"] += 1
                     writer.write(compact(info))
                 st["ok"] = st.get("ok", 0) + 1
                 if info.get("analyzed_files"):
                     st["with_imgui"] = st.get("with_imgui", 0) + 1
-            elif info["status"] == "rate":
+            elif info["status"] in ("rate", "net_error", "panic"):
                 stat["err"] += 1
-                done.pop(fn)          # rate: sonraki turda tekrar denenir
+                done.pop(fn)          # gecici hata: sonraki turda tekrar dene
+                fails[fn] = fails.get(fn, 0) + 1
+                if fails[fn] >= 3:    # 3 kez dustu -> zehirli, kalici atla
+                    done[fn] = info["status"] + "_dead"
+                    fails.pop(fn, None)
             else:
                 stat["err"] += 1
 
