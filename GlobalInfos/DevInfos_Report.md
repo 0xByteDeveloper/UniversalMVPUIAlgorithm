@@ -1,6 +1,6 @@
 # DEV INFO — GlobalInfos Raporu
 
-**Analiz edilen repo: 42,632** · shard: 44 · GlobalInfos.json: 1865 KB
+**Analiz edilen repo: 42,632** · shard: 44 · GlobalInfos.json: 2900 KB
 
 > Amaç: `UniversalMVPUIAlgorithm` (tespit edici) ve `MVP_GOD_SSS_TIER_IMGUI_UI_EDITOR` (menü yapıcı) artık bu evrenle besleniyor — ImGui ile ilgili her şey tespit edilebilir durumda, GERÇEK KAYNAK KOD dahil.
 
@@ -128,52 +128,50 @@
 
 | Tema adı | Kullanım | Örnek kod |
 |---|---:|---|
-| `stbi__expand_png_palette` | 1514 | var |
-| `PushStyleColor` | 671 | var |
-| `SetFileStyle` | 375 | var |
-| `Default` | 290 | var |
-| `ShowStyleEditor` | 283 | var |
-| `Background` | 274 | var |
-| `String` | 273 | var |
-| `LineNumber` | 273 | var |
-| `Keyword` | 272 | var |
-| `Number` | 272 | var |
-| `Identifier` | 272 | var |
-| `Comment` | 272 | var |
-| `Max` | 271 | var |
-| `Cursor` | 266 | var |
-| `Selection` | 266 | var |
-| `CharLiteral` | 265 | var |
-| `Punctuation` | 265 | var |
-| `Preprocessor` | 265 | var |
-| `PreprocIdentifier` | 265 | var |
-| `MultiLineComment` | 265 | var |
-| `KnownIdentifier` | 264 | var |
-| `Breakpoint` | 264 | var |
-| `CurrentLineFill` | 264 | var |
-| `CurrentLineFillInactive` | 264 | var |
-| `CurrentLineEdge` | 264 | var |
-| `ErrorMarker` | 263 | var |
-| `TokenizeCStyleString` | 238 | var |
-| `TokenizeCStyleCharacterLiteral` | 237 | var |
-| `TokenizeCStyleIdentifier` | 229 | var |
-| `TokenizeCStyleNumber` | 217 | var |
 | `ApplyTweakedTheme` | 213 | var |
 | `ApplyTheme` | 184 | var |
 | `renderSkinChangerWindow` | 176 | var |
-| `PushStyleVar` | 171 | var |
 | `ImGuiTheme_ImGuiColorsClassic` | 168 | var |
 | `ImGuiTheme_ImGuiColorsDark` | 168 | var |
 | `ImGuiTheme_ImGuiColorsLight` | 168 | var |
 | `ImGuiTheme_MaterialFlat` | 168 | var |
 | `ImGuiTheme_PhotoshopStyle` | 168 | var |
 | `ImGuiTheme_GrayVariations` | 168 | var |
+| `ImGuiTheme_GrayVariations_Darker` | 168 | var |
+| `ImGuiTheme_MicrosoftStyle` | 168 | var |
+| `ImGuiTheme_Cherry` | 168 | var |
+| `ImGuiTheme_LightRounded` | 168 | var |
+| `ImGuiTheme_SoDark_AccentBlue` | 168 | var |
+| `ImGuiTheme_SoDark_AccentYellow` | 168 | var |
+| `ImGuiTheme_SoDark_AccentRed` | 168 | var |
+| `ImGuiTheme_BlackIsBlack` | 168 | var |
+| `ImGuiTheme_WhiteIsWhite` | 168 | var |
+| `ImGuiTheme_Count` | 168 | var |
+| `ImGuiTheme_Darcula` | 167 | var |
+| `ImGuiTheme_DarculaDarker` | 167 | var |
+| `ApplyStyle` | 130 | var |
+| `updateWindowStyles` | 125 | var |
+| `SetupImGuiStyle` | 125 | var |
+| `py_init_module_imgui_command_palette` | 108 | var |
+| `PushTweakedTheme` | 105 | var |
+| `SetupDefaultImGuiStyle` | 104 | var |
+| `Dark` | 100 | var |
+| `Light` | 94 | var |
+| `UnionPalette` | 84 | var |
+| `BlendPalettes` | 84 | var |
+| `demo_themes` | 83 | var |
+| `applyTheme` | 78 | var |
+| `NeedsSoftwareSkinning` | 76 | var |
+| `FillFileStyle` | 71 | var |
+| `ImThreadSetCurrentThreadDescriptionWin32OldStyle` | 65 | var |
+| `LoadStyle` | 65 | var |
+| `apply_theme` | 64 | var |
+| `applyStyle` | 64 | var |
+| `w_GetStyleColCount` | 61 | var |
 
 ## İsimli buton temaları
 
 - `ToggleButton` ×251
-- `ImageButton` ×239
-- `button` ×163
 - `inToggleButton` ×153
 - `inRadioButton` ×152
 - `ColorButton` ×151
@@ -211,6 +209,8 @@
 - `FavoriteButton` ×22
 - `DrawAnimatedButton` ×22
 - `primaryButton` ×22
+- `WindowButton` ×20
+- `ThemeButton` ×19
 
 ## Custom widget evreni (ImDrawList ile çizen fonksiyonlar)
 

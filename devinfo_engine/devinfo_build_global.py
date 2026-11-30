@@ -38,6 +38,22 @@ def best_code(exemplars, k=2, maxlen=1600):
     return [c[:maxlen] for c in sorted(good, key=len, reverse=True)[:k]]
 
 
+def _reference_section(rec):
+    """LOCAL/ referans projesi (i4MGUILoader) — evrenin kanonik deseni."""
+    if not rec:
+        return None
+    info = rec.get("info") or {}
+    out = {"repo": rec.get("repo"),
+           "note": "i4MGUILoader — kullanicin referans projesi; "
+                   "isimli tema/buton/sidebar/ring/font desenlerinin kaynagi"}
+    for k in ("theme_systems", "button_themes", "custom_widgets",
+              "components", "anim_states", "font_effects"):
+        v = info.get(k) or []
+        if v:
+            out[k] = v
+    return out
+
+
 def main():
     # v2 shard'lar taze bilgi icerir — ayni repo old shard'dan SKIP edilir
     v2shards = sorted(glob.glob(f"{INFOS_DIR}/v2_shard_*.jsonl.gz"))
@@ -79,7 +95,21 @@ def main():
     comp_c, comp_code = Counter(), defaultdict(list)   # namespace/class bilesen
     animvar_c = Counter()               # animasyon durum degiskenleri
     fonEFF_c, fonEFF_code = Counter(), defaultdict(list)
-    seen_repo = set()                   # v2 shard ayni repoyu ezer (taze info kazanir)
+    # tema sistemi ENUM'lari ayri izlenir (ThemeType, PaletteIndex, ThemeColor...)
+    enum_sys_c = Counter()
+    enum_sys_vars = defaultdict(set)
+    enum_sys_code = defaultdict(list)
+    # guclu UI-tema enum'i: adi Theme/Skin/Look icerir AMA syntax/palette degil
+    STRONG_THEME = re.compile(r'(Theme|Skin|Look)')
+    WEAK_THEME = re.compile(r'(Palette|Color|Colour|Index|Highlight|Syntax|Token|Segment)', re.I)
+    # tema adi stop-list: junk token'lar (syntax enum degerleri, API cagrilari)
+    THEME_STOP = {"Default", "None", "Count", "MAX", "NUM", "SIZE", "Invalid",
+                  "First", "Last", "Unknown", "Type", "Mode", "Min", "Max",
+                  "PushStyleColor", "PopStyleColor", "SetFileStyle", "GetStyle",
+                  "ShowStyleEditor", "ShowStyleSelector", "StyleColorsDark",
+                  "StyleColorsLight", "StyleColorsClassic", "StyleColorsAuto",
+                  "GetStyleColorName", "SetWindowStyle", "GetWindowStyle"}
+    ref_rec = None                       # LOCAL/ referans kaydi (i4 deseni)
 
     for sh in shards:
         with gzip.open(sh, "rt", encoding="utf-8") as f:
@@ -97,20 +127,44 @@ def main():
                 repos += 1
                 info = rec.get("info") or {}
                 # ---- v2.0 — i4MGUILoader deseni toplanimi ----
+                if str(rec.get("repo", "")).startswith("LOCAL/"):
+                    ref_rec = rec          # referans proje kaydini sakla
                 for ts in info.get("theme_systems") or []:
                     if "enum" in ts:
-                        for t in ts.get("themes") or []:
-                            theme_sys_names[t] += 1
-                            if len(theme_sys_code[t]) < 2:
-                                theme_sys_code[t].append(ts.get("code", ""))
+                        ename = ts["enum"]
+                        enum_sys_c[ename] += 1
+                        enum_sys_vars[ename].update(ts.get("themes") or [])
+                        if len(enum_sys_code[ename]) < 1:
+                            enum_sys_code[ename].append(ts.get("code", ""))
+                        # sadece GUCU tema enum'lari isim evrenine degverleriyle girer
+                        # (ThemeType{RuneSacred,...} EVET; PaletteIndex{String,...} HAYIR)
+                        if STRONG_THEME.search(ename) and not WEAK_THEME.search(ename):
+                            for t in ts.get("themes") or []:
+                                if t in THEME_STOP or t.startswith("stb"):
+                                    continue
+                                theme_sys_names[t] += 1
+                                if len(theme_sys_code[t]) < 2:
+                                    theme_sys_code[t].append(ts.get("code", ""))
                     elif "function" in ts:
-                        theme_sys_names[ts["function"]] += 1
-                        if len(theme_sys_code[ts["function"]]) < 2:
-                            theme_sys_code[ts["function"]].append(ts.get("code", ""))
+                        fn = ts["function"]
+                        if fn in THEME_STOP or fn.startswith("stb"):
+                            continue
+                        # lexer/API fonksiyon junk'i: TokenizeCStyleString, PushStyleVar...
+                        if re.search(r'(Tokenize|Lexer|Push|Pop|Convert|Format|'
+                                     r'^Get|^Set[A-Z_]|^Show|^Render\w*Text)', fn) \
+                           and not re.search(r'(Theme|Skin)', fn):
+                            continue
+                        theme_sys_names[fn] += 1
+                        if len(theme_sys_code[fn]) < 2:
+                            theme_sys_code[fn].append(ts.get("code", ""))
                 for bt in info.get("button_themes") or []:
-                    btn_theme_c[bt["name"]] += 1
-                    if len(btn_theme_code[bt["name"]]) < 2:
-                        btn_theme_code[bt["name"]].append(bt.get("code", ""))
+                    bname = bt["name"]
+                    if bname.lower() in ("button", "btn", "toggle", "checkbox",
+                                         "imguibutton", "imagebutton"):
+                        continue          # generic/lua junionu atla
+                    btn_theme_c[bname] += 1
+                    if len(btn_theme_code[bname]) < 2:
+                        btn_theme_code[bname].append(bt.get("code", ""))
                 for cw in info.get("custom_widgets") or []:
                     cw_c[cw["name"]] += 1
                     if len(cw_code[cw["name"]]) < 2:
@@ -222,9 +276,15 @@ def main():
         code_custom[c] = best_code(custom_code[c], 1)
     # v2.0 evren kurulumlari
     theme_names_u = {}
-    for t, c in theme_sys_names.most_common(400):
+    for t, c in theme_sys_names.most_common(1500):
         theme_names_u[t] = {"count": c,
                             "code": best_code(theme_sys_code[t], 1)}
+    # tema sistemi ENUM evreni: ThemeType{RuneSacred,...}, PaletteIndex{...}, ...
+    enum_sys_u = {}
+    for e, c in enum_sys_c.most_common(400):
+        enum_sys_u[e] = {"count": c,
+                         "themes": sorted(enum_sys_vars[e])[:40],
+                         "code": best_code(enum_sys_code[e], 1)}
     btn_theme_u = {}
     for b, c in btn_theme_c.most_common(300):
         btn_theme_u[b] = {"count": c, "code": best_code(btn_theme_code[b], 1)}
@@ -259,10 +319,13 @@ def main():
         },
         "theme_universe": theme_u,
         "theme_name_universe": theme_names_u,
+        "theme_system_enum_universe": enum_sys_u,
         "button_theme_universe": btn_theme_u,
         "custom_widget_universe": cw_u,
         "component_universe": comp_u,
         "font_effect_universe": fonEFF_u,
+        # i4MGUILoader referansi — tespit sisteminin kanonik deseni
+        "reference_project": _reference_section(ref_rec),
         "code_library": {
             "widgets": code_widgets,
             "easing": code_easing,
