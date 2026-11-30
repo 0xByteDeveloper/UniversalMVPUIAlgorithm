@@ -841,6 +841,7 @@ def priority_key(fn, rec):
 def main():
     budget = float(sys.argv[1]) if len(sys.argv) > 1 else 545
     workers = int(sys.argv[2]) if len(sys.argv) > 2 else 10
+    mode = sys.argv[3] if len(sys.argv) > 3 else "main"
     deadline = time.time() + budget
     corpus = json.load(open(CORPUS_F))["repos"]
     st = load_state()
@@ -848,10 +849,15 @@ def main():
     writer = ShardWriter(st)
 
     # oncelik sirasi: cheat sahasi + yildiz
-    todo = [fn for fn, r in corpus.items()
-            if fn not in done and not r.get("fork")]
+    # v1.2 modlar: main=non-fork | forks=sadece fork evreni
+    if mode == "forks":
+        todo = [fn for fn, r in corpus.items()
+                if fn not in done and r.get("fork")]
+    else:
+        todo = [fn for fn, r in corpus.items()
+                if fn not in done and not r.get("fork")]
     todo.sort(key=lambda fn: priority_key(fn, corpus[fn]))
-    print(f"DEVINFO: korpus={len(corpus)} | islenecek={len(todo)} | "
+    print(f"DEVINFO[{mode}]: korpus={len(corpus)} | islenecek={len(todo)} | "
           f"biten={len(done)} (imgui'li {st['with_imgui']}) | "
           f"sure={budget:.0f}s | isci={workers}", flush=True)
 

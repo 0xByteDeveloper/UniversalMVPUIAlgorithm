@@ -1,6 +1,6 @@
 # DEV INFO — GlobalInfos Raporu
 
-**Analiz edilen repo: 22,516** · shard: 12 · GlobalInfos.json: 532 KB
+**Analiz edilen repo: 42,866** · shard: 22 · GlobalInfos.json: 529 KB
 
 > Amaç: `UniversalMVPUIAlgorithm` (tespit edici) ve `MVP_GOD_SSS_TIER_IMGUI_UI_EDITOR` (menü yapıcı) artık bu evrenle besleniyor — ImGui ile ilgili her şey tespit edilebilir durumda, GERÇEK KAYNAK KOD dahil.
 
@@ -8,198 +8,198 @@
 
 | Widget | Kullanım | Repo | Olasılık |
 |---|---:|---:|---:|
-| `Text` | 203,319 | 12,483 | 8.20% |
-| `GetIO` | 138,807 | 16,070 | 5.60% |
-| `SameLine` | 125,791 | 10,739 | 5.07% |
-| `Checkbox` | 116,688 | 9,591 | 4.71% |
-| `Button` | 111,915 | 11,784 | 4.51% |
-| `End` | 75,205 | 14,537 | 3.03% |
-| `Begin` | 72,338 | 14,595 | 2.92% |
-| `SliderFloat` | 50,254 | 7,932 | 2.03% |
-| `ShowDemoWindow` | 45,877 | 4,949 | 1.85% |
-| `PushStyleColor` | 44,005 | 5,227 | 1.77% |
-| `Render` | 39,101 | 14,476 | 1.58% |
-| `NewFrame` | 37,799 | 14,426 | 1.52% |
-| `Separator` | 37,792 | 6,715 | 1.52% |
-| `CreateContext` | 36,671 | 14,080 | 1.48% |
-| `GetDrawData` | 35,187 | 13,749 | 1.42% |
-| `GetStyle` | 34,345 | 9,044 | 1.38% |
-| `Spacing` | 33,843 | 3,789 | 1.36% |
-| `DestroyContext` | 33,814 | 11,815 | 1.36% |
-| `PushFont` | 30,874 | 5,448 | 1.24% |
-| `StyleColorsDark` | 29,023 | 9,320 | 1.17% |
-| `TextColored` | 28,453 | 3,553 | 1.15% |
-| `IsItemHovered` | 28,131 | 3,933 | 1.13% |
-| `PopStyleColor` | 25,520 | 5,144 | 1.03% |
-| `ColorEdit3` | 25,446 | 4,402 | 1.03% |
-| `MenuItem` | 23,468 | 2,636 | 0.95% |
-| `PushStyleVar` | 22,192 | 4,872 | 0.89% |
-| `GetColorU32` | 21,964 | 2,437 | 0.89% |
-| `EndChild` | 20,714 | 4,918 | 0.84% |
-| `GetWindowDrawList` | 20,577 | 4,624 | 0.83% |
-| `CalcTextSize` | 20,399 | 4,380 | 0.82% |
-| `BeginChild` | 20,330 | 4,898 | 0.82% |
-| `TextDisabled` | 20,239 | 2,654 | 0.82% |
-| `TextUnformatted` | 19,894 | 3,701 | 0.80% |
-| `SetTooltip` | 19,759 | 1,810 | 0.80% |
-| `GetContentRegionAvail` | 17,057 | 3,888 | 0.69% |
-| `SetNextItemWidth` | 17,039 | 2,831 | 0.69% |
-| `StyleColorsLight` | 16,870 | 3,362 | 0.68% |
-| `PopID` | 16,835 | 3,782 | 0.68% |
-| `SetNextWindowSize` | 16,806 | 8,074 | 0.68% |
-| `PushID` | 16,791 | 3,808 | 0.68% |
+| `Text` | 892,998 | 29,825 | 10.69% |
+| `GetIO` | 738,020 | 35,570 | 8.83% |
+| `Checkbox` | 464,728 | 25,142 | 5.56% |
+| `Button` | 450,888 | 28,699 | 5.40% |
+| `End` | 409,683 | 32,287 | 4.90% |
+| `Begin` | 406,395 | 32,498 | 4.86% |
+| `ShowDemoWindow` | 357,895 | 18,652 | 4.28% |
+| `SameLine` | 345,240 | 26,791 | 4.13% |
+| `SliderFloat` | 235,534 | 23,829 | 2.82% |
+| `Render` | 230,026 | 32,472 | 2.75% |
+| `NewFrame` | 208,746 | 32,463 | 2.50% |
+| `CreateContext` | 203,406 | 30,493 | 2.43% |
+| `GetDrawData` | 196,748 | 31,446 | 2.35% |
+| `DestroyContext` | 188,781 | 26,619 | 2.26% |
+| `PushFont` | 183,976 | 19,011 | 2.20% |
+| `ColorEdit3` | 183,200 | 18,274 | 2.19% |
+| `StyleColorsDark` | 181,721 | 23,330 | 2.18% |
+| `StyleColorsLight` | 105,656 | 11,516 | 1.26% |
+| `GetStyle` | 82,481 | 16,507 | 0.99% |
+| `StyleColorsClassic` | 70,565 | 13,971 | 0.84% |
+| `PushStyleColor` | 61,410 | 9,114 | 0.74% |
+| `Separator` | 50,713 | 10,296 | 0.61% |
+| `GetWindowDrawList` | 43,716 | 8,543 | 0.52% |
+| `PushID` | 42,410 | 7,410 | 0.51% |
+| `SetNextWindowSize` | 40,889 | 12,944 | 0.49% |
+| `PopID` | 39,837 | 7,211 | 0.48% |
+| `Spacing` | 38,420 | 4,953 | 0.46% |
+| `SetNextWindowPos` | 38,393 | 11,309 | 0.46% |
+| `PopStyleColor` | 37,310 | 8,825 | 0.45% |
+| `IsKeyPressed` | 36,948 | 9,204 | 0.44% |
+| `IsItemHovered` | 36,613 | 7,279 | 0.44% |
+| `GetColorU32` | 36,222 | 4,796 | 0.43% |
+| `PushStyleVar` | 36,084 | 8,531 | 0.43% |
+| `MenuItem` | 35,437 | 4,684 | 0.42% |
+| `RadioButton` | 32,689 | 3,777 | 0.39% |
+| `Combo` | 30,613 | 5,365 | 0.37% |
+| `TextColored` | 30,449 | 4,410 | 0.36% |
+| `CalcTextSize` | 29,951 | 7,180 | 0.36% |
+| `TextUnformatted` | 29,659 | 6,069 | 0.36% |
+| `BeginChild` | 27,919 | 8,020 | 0.33% |
 
 ## Form tipi dağılımı
 
-- **multi_window**: 8371 repo
-- **popup**: 2858 repo
-- **child_tree**: 2292 repo
-- **menubar**: 2114 repo
-- **table**: 2098 repo
-- **tabbed**: 1653 repo
-- **listbox**: 498 repo
+- **multi_window**: 24228 repo
+- **popup**: 5994 repo
+- **menubar**: 3805 repo
+- **child_tree**: 3348 repo
+- **table**: 2900 repo
+- **tabbed**: 2581 repo
+- **listbox**: 1085 repo
 
 ## Tema evreni (en sık RGB değerleri)
 
 | ImGuiCol slotu | En sık değerler (RGB × repo sayısı) |
 |---|---|
-| `WindowBg` | (0.0,0.0,0.0)×318, (0.06,0.06,0.06)×244, (0.06,0.05,0.07)×229 |
-| `FrameBg` | (0.1,0.09,0.12)×219, (0.05,0.05,0.05)×87, (0.0,0.0,0.0)×78 |
-| `Border` | (0.0,0.0,0.0)×318, (0.8,0.8,0.83)×208, (0.43,0.43,0.5)×183 |
-| `Text` | (1.0,1.0,1.0)×756, (0.8,0.8,0.83)×257, (255.0,255.0,255.0)×146 |
-| `FrameBgHovered` | (0.24,0.23,0.29)×239, (0.19,0.19,0.19)×101, (0.26,0.59,0.98)×91 |
-| `FrameBgActive` | (0.56,0.56,0.58)×239, (0.2,0.22,0.23)×97, (0.26,0.59,0.98)×96 |
-| `TitleBgActive` | (0.07,0.07,0.09)×234, (0.0,0.0,0.0)×129, (0.06,0.06,0.06)×93 |
-| `TitleBg` | (0.1,0.09,0.12)×215, (0.0,0.0,0.0)×214, (0.04,0.04,0.04)×145 |
-| `ChildBg` | (0.0,0.0,0.0)×695, (1.0,1.0,1.0)×88, (49.0,49.0,49.0)×59 |
-| `CheckMark` | (0.8,0.8,0.83)×204, (1.0,1.0,1.0)×130, (0.26,0.59,0.98)×101 |
-| `PopupBg` | (0.08,0.08,0.08)×377, (0.07,0.07,0.09)×260, (0.19,0.19,0.19)×93 |
-| `BorderShadow` | (0.0,0.0,0.0)×1348, (0.92,0.91,0.88)×284, (1.0,1.0,1.0)×75 |
-| `TextDisabled` | (0.5,0.5,0.5)×467, (0.24,0.23,0.29)×312, (0.6,0.6,0.6)×197 |
-| `TitleBgCollapsed` | (0.0,0.0,0.0)×596, (1.0,0.98,0.95)×270, (1.0,1.0,1.0)×44 |
-| `ScrollbarBg` | (0.02,0.02,0.02)×362, (0.1,0.09,0.12)×269, (0.0,0.0,0.0)×166 |
-| `SliderGrab` | (0.8,0.8,0.83)×195, (0.34,0.34,0.34)×106, (0.24,0.52,0.88)×79 |
-| `ScrollbarGrab` | (0.8,0.8,0.83)×289, (0.31,0.31,0.31)×281, (0.34,0.34,0.34)×93 |
-| `ScrollbarGrabHovered` | (0.56,0.56,0.58)×286, (0.41,0.41,0.41)×259, (0.4,0.4,0.4)×114 |
-| `MenuBarBg` | (0.14,0.14,0.14)×328, (0.1,0.09,0.12)×244, (0.0,0.0,0.0)×70 |
-| `ScrollbarGrabActive` | (0.51,0.51,0.51)×286, (0.06,0.05,0.07)×285, (0.56,0.56,0.56)×114 |
-| `Button` | (0.26,0.59,0.98)×59, (0.0,0.0,0.0)×58, (0.2,0.2,0.2)×43 |
-| `ButtonHovered` | (0.26,0.59,0.98)×29, (25.0,30.0,34.0)×29, (0.0,0.0,0.0)×27 |
-| `ButtonActive` | (0.0,0.0,0.0)×37, (0.06,0.53,0.98)×32, (0.06,0.416,0.98)×20 |
-| `Header` | (0.0,0.0,0.0)×69, (0.26,0.59,0.98)×65, (0.2,0.2,0.2)×30 |
+| `WindowBg` | (0.0,0.0,0.0)×409, (0.06,0.06,0.06)×294, (0.1,0.1,0.1)×290 |
+| `FrameBg` | (0.1,0.09,0.12)×269, (0.16,0.29,0.48)×119, (0.2,0.22,0.27)×110 |
+| `Border` | (0.0,0.0,0.0)×386, (0.43,0.43,0.5)×281, (0.8,0.8,0.83)×261 |
+| `Text` | (1.0,1.0,1.0)×915, (0.8,0.8,0.83)×311, (0.9,0.9,0.9)×175 |
+| `FrameBgHovered` | (0.24,0.23,0.29)×291, (0.26,0.59,0.98)×194, (0.19,0.19,0.19)×112 |
+| `FrameBgActive` | (0.56,0.56,0.58)×291, (0.26,0.59,0.98)×199, (0.2,0.22,0.23)×107 |
+| `TitleBgActive` | (0.07,0.07,0.09)×287, (0.0,0.0,0.0)×167, (0.16,0.29,0.48)×116 |
+| `TitleBg` | (0.1,0.09,0.12)×267, (0.0,0.0,0.0)×262, (0.04,0.04,0.04)×262 |
+| `ChildBg` | (0.0,0.0,0.0)×828, (1.0,1.0,1.0)×173, (0.07,0.07,0.09)×76 |
+| `CheckMark` | (0.8,0.8,0.83)×251, (0.26,0.59,0.98)×198, (1.0,1.0,1.0)×141 |
+| `BorderShadow` | (0.0,0.0,0.0)×1737, (0.92,0.91,0.88)×337, (1.0,1.0,1.0)×117 |
+| `TextDisabled` | (0.5,0.5,0.5)×601, (0.24,0.23,0.29)×366, (0.6,0.6,0.6)×269 |
+| `PopupBg` | (0.08,0.08,0.08)×507, (0.07,0.07,0.09)×310, (0.19,0.19,0.19)×103 |
+| `TitleBgCollapsed` | (0.0,0.0,0.0)×856, (1.0,0.98,0.95)×322, (0.2,0.22,0.27)×120 |
+| `ScrollbarBg` | (0.02,0.02,0.02)×496, (0.1,0.09,0.12)×321, (0.0,0.0,0.0)×175 |
+| `SliderGrab` | (0.8,0.8,0.83)×237, (0.24,0.52,0.88)×169, (0.47,0.77,0.83)×127 |
+| `ScrollbarGrab` | (0.31,0.31,0.31)×344, (0.8,0.8,0.83)×341, (0.09,0.15,0.16)×129 |
+| `ScrollbarGrabHovered` | (0.41,0.41,0.41)×366, (0.56,0.56,0.58)×338, (0.4,0.4,0.4)×125 |
+| `MenuBarBg` | (0.14,0.14,0.14)×372, (0.1,0.09,0.12)×299, (0.2,0.22,0.27)×113 |
+| `ScrollbarGrabActive` | (0.51,0.51,0.51)×393, (0.06,0.05,0.07)×337, (0.56,0.56,0.56)×157 |
+| `Button` | (31.0,30.0,31.0)×124, (0.47,0.77,0.83)×103, (0.26,0.59,0.98)×69 |
+| `ButtonHovered` | (41.0,40.0,41.0)×53, (0.26,0.59,0.98)×32, (0.0,0.0,0.0)×30 |
+| `ButtonActive` | (31.0,30.0,31.0)×74, (0.0,0.0,0.0)×41, (0.06,0.53,0.98)×34 |
+| `Header` | (0.0,0.0,0.0)×116, (0.26,0.59,0.98)×82, (0.2,0.2,0.2)×32 |
 
 ## Animasyon kütüphanesi
 
-- Easing fonksiyonu tanımı: **565 benzersiz isim**, 1,227 kez
-- `FastColorLerp` ×99
+- Easing fonksiyonu tanımı: **592 benzersiz isim**, 1,684 kez
+- `FastColorLerp` ×106
+- `AnimateLogo` ×103
+- `LerpTable` ×98
+- `ImLerpU32` ×94
 - `CL_LerpPoint` ×72
-- `LerpTable` ×49
-- `ImLerpU32` ×46
+- `stbtt__ray_intersect_bezier` ×69
+- `LerpColormap` ×61
 - `ImLerp` ×30
-- `EaseOutCubic` ×18
-- `lerp` ×18
-- `stbtt__ray_intersect_bezier` ×17
+- `EaseOutCubic` ×21
+- `lerp` ×21
+- `ImProjectOnCubicBezier` ×18
+- `ImCubicBezierLineIntersect` ×18
+- `ImCubicBezierFixedStep` ×18
 - `Ease` ×16
 - `animate` ×15
 - `EaseOutBack` ×13
 - `EaseInOutCubic` ×13
+- `nvgLerpRGBA` ×11
+- `Animate` ×10
+- `Lerp` ×10
 - `EaseOut` ×9
-- `Animate` ×9
 - `ease` ×9
 - `bezier` ×8
 - `ease_out` ×8
 - `interpolate` ×8
 - `Smooth` ×8
-- `Lerp` ×8
 - `SetAnimationProperties` ×8
+- `CubicBezierEase` ×7
+- `Interpolate` ×7
 - `ease_out_cubic` ×7
-- `luauF_lerp` ×7
-- `easeOutCubic` ×6
-- `Anim` ×6
-- `smooth` ×6
-- `InterpolateRotation` ×6
-- `SmoothAim` ×6
-- `AnimDecoderTest` ×6
-- `InterpolatePosition` ×5
 
-- Sürücü istatistikleri: {'lerp': 7229, 'time': 9493, 'pulse': 649, 'val_anim': 267}
+- Sürücü istatistikleri: {'lerp': 8438, 'time': 12173, 'pulse': 687, 'val_anim': 289}
 
 ## Backend / hook / lisans matrisi
 
 | Kategori | En sık |
 |---|---|
-| backend | `imgui_impl_opengl3` ×6263 |
-| backend | `imgui_impl_win32` ×5177 |
-| backend | `imgui_impl_glfw` ×4797 |
-| backend | `imgui_impl_dx11` ×3394 |
-| backend | `imgui_impl_allegro5` ×2406 |
-| backend | `imgui_impl_opengl2` ×2245 |
-| backend | `imgui_impl_dx9` ×2213 |
-| backend | `imgui_impl_sdl2` ×1847 |
-| backend | `imgui_impl_sdl3` ×1651 |
-| backend | `imgui_impl_sdl` ×854 |
-| hook | `ID3D11Device` ×4565 |
-| hook | `IDXGISwapChain` ×4244 |
-| hook | `WndProc(` ×3994 |
-| hook | `d3d11` ×3290 |
-| hook | `d3d9` ×2228 |
-| hook | `WS_EX_LAYERED` ×1437 |
-| hook | `WS_EX_TRANSPARENT` ×1222 |
-| hook | `IDirect3DDevice9` ×742 |
-| hook | `swapChain` ×725 |
-| hook | `d3d12` ×602 |
-| hook | `MH_CreateHook` ×478 |
-| hook | `kiero` ×462 |
-| lisans/loader | `KeyAuth` ×120 |
-| lisans/loader | `hwid` ×110 |
-| lisans/loader | `HWID` ×94 |
-| lisans/loader | `keyauth` ×91 |
-| lisans/loader | `license key` ×38 |
-| lisans/loader | `authenticate` ×23 |
+| backend | `imgui_impl_opengl3` ×18928 |
+| backend | `imgui_impl_glfw` ×17720 |
+| backend | `imgui_impl_win32` ×17292 |
+| backend | `imgui_impl_dx11` ×15690 |
+| backend | `imgui_impl_dx9` ×14801 |
+| backend | `imgui_impl_allegro5` ×13589 |
+| backend | `imgui_impl_opengl2` ×13494 |
+| backend | `imgui_impl_dx10` ×11193 |
+| backend | `imgui_impl_sdl` ×7766 |
+| backend | `imgui_impl_sdl2` ×7456 |
+| hook | `WndProc(` ×17620 |
+| hook | `ID3D11Device` ×17014 |
+| hook | `IDXGISwapChain` ×16755 |
+| hook | `d3d11` ×15707 |
+| hook | `d3d9` ×14292 |
+| hook | `d3d12` ×1596 |
+| hook | `WS_EX_LAYERED` ×1562 |
+| hook | `IDirect3DDevice9` ×1318 |
+| hook | `WS_EX_TRANSPARENT` ×1299 |
+| hook | `swapChain` ×836 |
+| hook | `SwapChain` ×773 |
+| hook | `kiero` ×562 |
+| lisans/loader | `KeyAuth` ×134 |
+| lisans/loader | `hwid` ×114 |
+| lisans/loader | `keyauth` ×102 |
+| lisans/loader | `HWID` ×101 |
+| lisans/loader | `license key` ×40 |
+| lisans/loader | `authenticate` ×24 |
 | lisans/loader | `GetHwid` ×6 |
 | lisans/loader | `KEYAUTH` ×5 |
-| lisans/loader | `Lisans` ×3 |
-| lisans/loader | `lisans` ×3 |
+| lisans/loader | `Lisans` ×4 |
+| lisans/loader | `lisans` ×4 |
 
 ## unknown_object evreni (yeni öğrenilecek yüzey, kod dahil)
 
-- `SetCursorPosX` ×12109 (2797 repo)
-- `PushItemWidth` ×9452 (2358 repo)
+- `PushItemWidth` ×22891 (5492 repo)
+- `ShowTestWindow` ×16791 (1440 repo)
+- `PopItemWidth` ×16169 (5052 repo)
+- `SetCursorPosX` ×14487 (4071 repo)
+- `NextColumn` ×11996 (2624 repo)
+- `GetCurrentWindow` ×11829 (3701 repo)
+- `NewLine` ×9111 (2464 repo)
+- `CaptureMouseFromApp` ×8779 (1535 repo)
+- `SetCursorPosY` ×8561 (3057 repo)
+- `Spring` ×8123 (463 repo)
 - `MainSliderFloat` ×8101 (10 repo)
-- `NextColumn` ×7897 (1285 repo)
-- `PopItemWidth` ×7626 (2069 repo)
-- `GetOverlayDrawList` ×7270 (356 repo)
-- `SetCursorPosY` ×6818 (2037 repo)
-- `GetCurrentWindow` ×6492 (1726 repo)
-- `NewLine` ×4821 (1198 repo)
-- `GetFrameHeight` ×4006 (1510 repo)
-- `GetTextLineHeight` ×3259 (1260 repo)
-- `AlignTextToFramePadding` ×2960 (1046 repo)
-- `SetMouseCursor` ×2452 (830 repo)
-- `ItemSize` ×2348 (872 repo)
-- `ItemAdd` ×2242 (856 repo)
-- `GetTextLineHeightWithSpacing` ×1971 (970 repo)
+- `GetOverlayDrawList` ×7562 (452 repo)
+- `GetMouseCursor` ×6986 (5597 repo)
+- `GetFrameHeight` ×6480 (2732 repo)
+- `GetTextLineHeight` ×5810 (2451 repo)
+- `SetMouseCursor` ×5682 (2090 repo)
+- `SetNextFrameWantCaptureMouse` ×5395 (973 repo)
+- `AlignTextToFramePadding` ×4126 (1837 repo)
+- `Value` ×3874 (745 repo)
+- `GetTextLineHeightWithSpacing` ×3751 (2073 repo)
+- `ItemSize` ×3586 (1419 repo)
+- `ItemAdd` ×3508 (1416 repo)
+- `TreeNodeV` ×3370 (615 repo)
+- `TreeNodeExV` ×3339 (597 repo)
+- `GetScrollY` ×3137 (2019 repo)
+- `ColorButton` ×3098 (1805 repo)
+- `ButtonBehavior` ×2785 (974 repo)
+- `GetFrameHeightWithSpacing` ×2781 (1551 repo)
+- `GetScrollMaxY` ×2604 (1733 repo)
+- `BeginHorizontal` ×2317 (465 repo)
+- `EndHorizontal` ×2305 (465 repo)
+- `TreePush` ×2210 (841 repo)
+- `MemAlloc` ×2174 (1296 repo)
+- `BeginVertical` ×2023 (453 repo)
+- `EndVertical` ×2010 (453 repo)
 - `ComboBox` ×1905 (10 repo)
-- `ButtonBehavior` ×1881 (604 repo)
-- `GetMouseCursor` ×1747 (1347 repo)
-- `GetScrollY` ×1479 (1012 repo)
-- `DockBuilderDockWindow` ×1392 (333 repo)
-- `GetFrameHeightWithSpacing` ×1324 (805 repo)
-- `GetScrollMaxY` ×1257 (935 repo)
-- `ColorButton` ×1249 (598 repo)
-- `CaptureMouseFromApp` ×1040 (203 repo)
-- `ClearActiveID` ×1027 (455 repo)
-- `ShowTestWindow` ×969 (158 repo)
-- `CalcItemSize` ×863 (423 repo)
-- `DockBuilderSplitNode` ×859 (320 repo)
-- `Tab` ×847 (114 repo)
-- `GetStateStorage` ×832 (360 repo)
-- `SeparatorEx` ×778 (329 repo)
-- `RenderText` ×769 (430 repo)
-- `SetNextFrameWantCaptureMouse` ×759 (206 repo)
-- `FindRenderedTextEnd` ×746 (273 repo)
-- `Hotkey` ×708 (164 repo)
-- `MemAlloc` ×668 (262 repo)
-- `FindWindowByName` ×666 (389 repo)
-- `RenderFrame` ×645 (330 repo)
-- `InsertNotification` ×630 (374 repo)
+- `TextV` ×1780 (675 repo)
+- `GetScrollX` ×1748 (1085 repo)
+- `GetStateStorage` ×1740 (875 repo)
+- `ListBoxHeader` ×1736 (764 repo)
