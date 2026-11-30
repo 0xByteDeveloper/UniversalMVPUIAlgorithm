@@ -20,6 +20,8 @@ for REPO in MVP_GOD_SSS_TIER_IMGUI_UI_EDITOR UniversalMVPUIAlgorithm; do
   cp "$DL/GlobalInfos.json" GlobalInfos/ 2>/dev/null
   cp "$DL/DevInfos_Report.md" GlobalInfos/ 2>/dev/null
   cp /home/z/my-project/infos/shard_*.jsonl.gz GlobalInfos/shards/ 2>/dev/null
+  mkdir -p GlobalInfos/shards_v2
+  cp /home/z/my-project/infos/v2_shard_*.jsonl.gz GlobalInfos/shards_v2/ 2>/dev/null
   cp "$S/devinfo_extract.py" "$S/devinfo_big.py" "$S/devinfo_build_global.py" "$S/devinfo_cycle.sh" "$S/devinfo_push.sh" devinfo_engine/ 2>/dev/null
   N=$(python3 -c "import json;print(json.load(open('GlobalInfos/GlobalInfos.json'))['repos_analyzed'])" 2>/dev/null || echo 0)
   git add -A

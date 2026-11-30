@@ -135,7 +135,17 @@ def load_big_state():
 def main():
     budget = float(sys.argv[1]) if len(sys.argv) > 1 else 545
     workers = int(sys.argv[2]) if len(sys.argv) > 2 else 8
+    mode = sys.argv[3] if len(sys.argv) > 3 else "main"
     deadline = time.time() + budget
+
+    if mode == "rescan":
+        # v2 rescan'in too_big dustugu repolar — ag yoluyla v2 shard'a
+        v2st = E.load_state_v2()
+        big = {fn for fn, s in v2st["done"].items() if s == "too_big"}
+        print(f"DEVINFO-BIG[rescan]: too_big={len(big)}", flush=True)
+        writer = E.ShardWriter(v2st, prefix="v2_shard_")
+        _run_batch(sorted(big), writer, v2st, budget, workers, is_v2=True)
+        return
 
     mst = E.load_state()                     # ana durum -> too_big listesi
     big = {fn for fn, s in mst["done"].items() if s == "too_big"}
@@ -150,7 +160,12 @@ def main():
     st["shard"] = mst["shard"]
     st["shard_n"] = mst["shard_n"]
     writer = E.ShardWriter(st)
+    _run_batch(todo, writer, st, budget, workers, is_v2=False, mst=mst)
 
+
+def _run_batch(todo, writer, st, budget, workers, is_v2, mst=None):
+    deadline = time.time() + budget
+    done = st["done"]
     stat = {"ok": 0, "err": 0, "imgui": 0}
     lock = threading.Lock()
     idx = [0]
@@ -178,7 +193,8 @@ def main():
                 st["ok"] = st.get("ok", 0) + 1
                 if info.get("analyzed_files"):
                     st["with_imgui"] = st.get("with_imgui", 0) + 1
-                mst["done"][fn] = "ok_big"    # ana durumda da isaretle
+                if mst is not None:
+                    mst["done"][fn] = "ok_big"    # ana durumda da isaretle
             elif info["status"] in ("rate", "net_error", "panic"):
                 stat["err"] += 1
                 done.pop(fn)
@@ -188,9 +204,10 @@ def main():
                     fails.pop(fn, None)
             else:
                 stat["err"] += 1
-                if info["status"] in ("gone", "no_src", "no_imgui",
-                                      "tar_error") or \
-                   str(info["status"]).startswith("http_"):
+                if mst is not None and (
+                        info["status"] in ("gone", "no_src", "no_imgui",
+                                           "tar_error") or
+                        str(info["status"]).startswith("http_")):
                     mst["done"][fn] = info["status"] + "_big"
 
     with ThreadPoolExecutor(max_workers=workers) as ex:
@@ -200,11 +217,14 @@ def main():
                 break
             list(ex.map(work, todo[i0:i0 + CH]))
 
-    # ana duruma shard imlecini geri yaz
-    mst["shard"] = st["shard"]
-    mst["shard_n"] = st["shard_n"]
-    json.dump(mst, open(E.STATE_F, "w"), ensure_ascii=False)
-    json.dump(st, open(BIG_STATE_F, "w"), ensure_ascii=False)
+    # durumlari kaydet (moduna gore hedef dosya)
+    if mst is not None:
+        mst["shard"] = st["shard"]
+        mst["shard_n"] = st["shard_n"]
+        json.dump(mst, open(E.STATE_F, "w"), ensure_ascii=False)
+        json.dump(st, open(BIG_STATE_F, "w"), ensure_ascii=False)
+    else:
+        json.dump(st, open(E.STATE_V2_F, "w"), ensure_ascii=False)
     print(f"DEVINFO-BIG DURUM: bu tur {stat['ok']} ok / {stat['err']} hata | "
           f"imgui'li {stat['imgui']} | toplam bitti {len(done)} | "
           f"shard={st['shard']}#{st['shard_n']} | "
