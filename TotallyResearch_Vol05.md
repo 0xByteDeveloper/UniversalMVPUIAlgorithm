@@ -8,14 +8,14 @@
 
 ## Sayaçlar
 
-- Ebeveyn taranan (ImGui INFO'lu repo): **14619** / 42.630
-- Görülen fork toplamı: **31,784**
-- Bulunan YENİ repo (listede olmayan): **29,174**
-- Bunun dokunulmamış kopya (0 yıldız, <7 gün aktivite, atlandı): **24,038**
-- Dokunulmuş/aktif fork (taramaya değer): **5,136**
-- Dokunulmuş fork'tan INFO çıkarılan: **1,915**
-- i4MGUI-sınıfı FULL evren: 228 repo (**+136** fork madeninden)
-- STRONG evren: 742 repo
+- Ebeveyn taranan (ImGui INFO'lu repo): **19727** / 42.630
+- Görülen fork toplamı: **42,050**
+- Bulunan YENİ repo (listede olmayan): **38,563**
+- Bunun dokunulmamış kopya (0 yıldız, <7 gün aktivite, atlandı): **31,834**
+- Dokunulmuş/aktif fork (taramaya değer): **6,729**
+- Dokunulmuş fork'tan INFO çıkarılan: **4,217**
+- i4MGUI-sınıfı FULL evren: 238 repo (**+146** fork madeninden)
+- STRONG evren: 755 repo
 - GlobalInfos beslemesi: 44.518 repo INFO
 
 ## Fork Madeninden Çıkan YENİ i4MGUI-Sınıfı FULL Menüler
@@ -51,14 +51,18 @@
 - [rtomasa/flycast](https://github.com/rtomasa/flycast) — ⭐1 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [sysfce2/libretro-flycast](https://github.com/sysfce2/libretro-flycast) — ⭐1 · C++ · fork of `flyinghead/flycast` · Sega Dreamcast core (PKGBUILD: https://archlinux.org/packages/extra/x86_64/libretro-flycast • https://aur.arch
 - [terry6020/flycast](https://github.com/terry6020/flycast) — ⭐1 · ? · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
+- [tetsuki02/Shipwright-ReDemake-backup](https://github.com/tetsuki02/Shipwright-ReDemake-backup) — ⭐1 · ? · fork of `BluetufieBugado/Shipwright-ReDemake` · A personal fork that seeks to bring features from the remake to the native PC version of OOT. (Using Vibe Codi
 - [thecrixux/FLYCAST-Nightly-](https://github.com/thecrixux/FLYCAST-Nightly-) — ⭐1 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [98bcobra/macroquest](https://github.com/98bcobra/macroquest) — ⭐0 · C++ · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
 - [AlgarDude/macroquest](https://github.com/AlgarDude/macroquest) — ⭐0 · ? · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
 - [AltoRetrato/flycast](https://github.com/AltoRetrato/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [AmmolitePreservation/macroquest](https://github.com/AmmolitePreservation/macroquest) — ⭐0 · ? · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
+- [ArcReactorKC/openvanilla](https://github.com/ArcReactorKC/openvanilla) — ⭐0 · C++ · fork of `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
+- [Beliveforever/tico-flycast](https://github.com/Beliveforever/tico-flycast) — ⭐0 · C++ · fork of `ticohq/tico-flycast` · tico fork of flycast
 - [Bruceleeto/flycast](https://github.com/Bruceleeto/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [ChellCodes/Renderer](https://github.com/ChellCodes/Renderer) — ⭐0 · C++ · fork of `AllenDang/cimgui-go` · Built On https://github.com/AllenDang/cimgui-go
 - [CodeCompiler/macroquest](https://github.com/CodeCompiler/macroquest) — ⭐0 · ? · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
+- [Cytherion/openvanilla](https://github.com/Cytherion/openvanilla) — ⭐0 · C++ · fork of `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
 - [Daiuno/flycast](https://github.com/Daiuno/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [Daniel-Oberlin/flycast](https://github.com/Daniel-Oberlin/flycast) — ⭐0 · ? · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [Davey-Hughes/flycast](https://github.com/Davey-Hughes/flycast) — ⭐0 · ? · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
@@ -66,12 +70,15 @@
 - [Debauche87/macroquest](https://github.com/Debauche87/macroquest) — ⭐0 · C++ · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
 - [DerpleDude/macroquest](https://github.com/DerpleDude/macroquest) — ⭐0 · C++ · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
 - [FelisMalum/macroquest](https://github.com/FelisMalum/macroquest) — ⭐0 · C++ · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
+- [FlopEQ/MQ2](https://github.com/FlopEQ/MQ2) — ⭐0 · C++ · fork of `RedGuides/openvanilla` · 
 - [Florin9doi/flycast](https://github.com/Florin9doi/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
+- [Gdpro835/Shipwright](https://github.com/Gdpro835/Shipwright) — ⭐0 · C · fork of `HarbourMasters/Shipwright` · 
 - [GeneralAtrox/flycast_Redux](https://github.com/GeneralAtrox/flycast_Redux) — ⭐0 · C++ · fork of `flyinghead/flycast` · A debugger Flycast build to aid reverse engineering
 - [HamzaDevz/flycast](https://github.com/HamzaDevz/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [Indigenous-Healthcare-Advancements/flycast](https://github.com/Indigenous-Healthcare-Advancements/flycast) — ⭐0 · ? · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [IronWolf65/cimgui-go](https://github.com/IronWolf65/cimgui-go) — ⭐0 · C++ · fork of `AllenDang/cimgui-go` · Auto generated Go wrapper for Dear ImGui via cimgui
 - [JC306010/flycast](https://github.com/JC306010/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
+- [JohnArlen/openvanilla](https://github.com/JohnArlen/openvanilla) — ⭐0 · C++ · fork of `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
 - [KiltedKernel/COGBox](https://github.com/KiltedKernel/COGBox) — ⭐0 · ? · fork of `Shagg88/COGBox` · This is an open source, all-in-one, static recompilation project that I built from the ground up for the Xbox 
 - [Knightly1/macroquest](https://github.com/Knightly1/macroquest) — ⭐0 · ? · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
 - [LuismaSP89/Flycast](https://github.com/LuismaSP89/Flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast version restoring the option of Xbrz filter without the need of opening the config file
@@ -101,10 +108,12 @@
 - [appsbymmahingu/COGBox](https://github.com/appsbymmahingu/COGBox) — ⭐0 · C++ · fork of `Shagg88/COGBox` · This is an open source all-in-one launcher for the amazing series on Xbox 360: "Gears of War" franchise. 75% o
 - [aquietone/macroquest](https://github.com/aquietone/macroquest) — ⭐0 · C++ · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
 - [atrolle224/flycast](https://github.com/atrolle224/flycast) — ⭐0 · ? · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
+- [awcook97/openvanilla](https://github.com/awcook97/openvanilla) — ⭐0 · C++ · fork of `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
 - [awest813/AuraCast](https://github.com/awest813/AuraCast) — ⭐0 · C++ · fork of `flyinghead/flycast` · AuraCast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [bigbang240/edgedepth-terminal](https://github.com/bigbang240/edgedepth-terminal) — ⭐0 · C++ · fork of `edgedepthhq/edgedepth-terminal` · Open-source C++20/WebAssembly orderflow terminal: DOM, tape, heatmaps, footprint, deterministic replay, and a 
 - [bsdcode/flycast](https://github.com/bsdcode/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [bytebite01/macroquest](https://github.com/bytebite01/macroquest) — ⭐0 · C++ · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
+- [cannonballdex/openvanilla](https://github.com/cannonballdex/openvanilla) — ⭐0 · C++ · fork of `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
 - [chasseyblue/flycast](https://github.com/chasseyblue/flycast) — ⭐0 · ? · fork of `flyinghead/flycast` · Flycast Sega Dreamcast, 16 MB VRAM
 - [craigshaw/flycast](https://github.com/craigshaw/flycast) — ⭐0 · ? · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [crashGG/flycast](https://github.com/crashGG/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
@@ -155,6 +164,7 @@
 - [sandbox-open-tools/flycast](https://github.com/sandbox-open-tools/flycast) — ⭐0 · C++ · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [sidien-mq2/macroquest](https://github.com/sidien-mq2/macroquest) — ⭐0 · C++ · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
 - [similienandrew-svg/Echo-Revolutionized](https://github.com/similienandrew-svg/Echo-Revolutionized) — ⭐0 · C++ · fork of `lcm7341/Echo` · Best Free Geometry Dash Bot is back
+- [skfrancis/openvanilla](https://github.com/skfrancis/openvanilla) — ⭐0 · C++ · fork of `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
 - [sunlollyking/flycast](https://github.com/sunlollyking/flycast) — ⭐0 · ? · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [unjordi/flycast](https://github.com/unjordi/flycast) — ⭐0 · ? · fork of `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - [zippzipp/macroquest](https://github.com/zippzipp/macroquest) — ⭐0 · ? · fork of `macroquest/macroquest` · Scripting and plugin platform for EverQuest
@@ -206,7 +216,7 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [DirtyRiva/flycast](https://github.com/DirtyRiva/flycast) — ⭐1 · ? · ← `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - 🆕 [cepawiel/flycast](https://github.com/cepawiel/flycast) — ⭐1 · ? · ← `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - 🆕 [vizPilot/flycast-rt](https://github.com/vizPilot/flycast-rt) — ⭐1 · ? · ← `flyinghead/flycast` · Flycast for Windows RT devices (like Surface RT)
-- · [tetsuki02/Shipwright-ReDemake-backup](https://github.com/tetsuki02/Shipwright-ReDemake-backup) — ⭐1 · ? · ← `BluetufieBugado/Shipwright-ReDemake` · A personal fork that seeks to bring features from the remake to the native PC version of OOT. (Using
+- 🆕 [tetsuki02/Shipwright-ReDemake-backup](https://github.com/tetsuki02/Shipwright-ReDemake-backup) — ⭐1 · ? · ← `BluetufieBugado/Shipwright-ReDemake` · A personal fork that seeks to bring features from the remake to the native PC version of OOT. (Using
 - · [raming69/fn-external](https://github.com/raming69/fn-external) — ⭐1 · ? · ← `PSWalloz/Popstar-External` · Fortnite External with no spread, no recoil, ray casting, perfect bullet tracers, e.g..
 - 🆕 [sysfce2/FocalEngineEditor](https://github.com/sysfce2/FocalEngineEditor) — ⭐0 · C++ · ← `Azzinoth/FocalEngineEditor` · Editor for Focal Engine
 - 🆕 [RankFTW/HSF](https://github.com/RankFTW/HSF) — ⭐0 · C++ · ← `Capt-Hunter/HSF` · ReShade add-on that brings NVIDIA DLSS Frame Generation (up to 6x) to DX9, DX11, DX12 and Vulkan gam
@@ -347,13 +357,14 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [AltoRetrato/flycast](https://github.com/AltoRetrato/flycast) — ⭐0 · C++ · ← `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - 🆕 [emuall/flycast](https://github.com/emuall/flycast) — ⭐0 · C++ · ← `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - 🆕 [MichaelTheriot/flycast](https://github.com/MichaelTheriot/flycast) — ⭐0 · C++ · ← `flyinghead/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
-- · [ArcReactorKC/openvanilla](https://github.com/ArcReactorKC/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
-- · [cannonballdex/openvanilla](https://github.com/cannonballdex/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
-- · [FlopEQ/MQ2](https://github.com/FlopEQ/MQ2) — ⭐0 · C++ · ← `RedGuides/openvanilla` · 
-- · [skfrancis/openvanilla](https://github.com/skfrancis/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
-- · [awcook97/openvanilla](https://github.com/awcook97/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
-- · [Cytherion/openvanilla](https://github.com/Cytherion/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
-- · [JohnArlen/openvanilla](https://github.com/JohnArlen/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
+- 🆕 [ArcReactorKC/openvanilla](https://github.com/ArcReactorKC/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
+- 🆕 [cannonballdex/openvanilla](https://github.com/cannonballdex/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
+- 🆕 [FlopEQ/MQ2](https://github.com/FlopEQ/MQ2) — ⭐0 · C++ · ← `RedGuides/openvanilla` · 
+- 🆕 [skfrancis/openvanilla](https://github.com/skfrancis/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
+- 🆕 [awcook97/openvanilla](https://github.com/awcook97/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
+- 🆕 [Cytherion/openvanilla](https://github.com/Cytherion/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
+- 🆕 [JohnArlen/openvanilla](https://github.com/JohnArlen/openvanilla) — ⭐0 · C++ · ← `RedGuides/openvanilla` · Open Vanilla is a flavor of MacroQuest with features and automation for EverQuest multiboxers
+- 🆕 [Beliveforever/tico-flycast](https://github.com/Beliveforever/tico-flycast) — ⭐0 · C++ · ← `ticohq/tico-flycast` · tico fork of flycast
 - 🆕 [axylpup/shadPS4](https://github.com/axylpup/shadPS4) — ⭐279 · C++ · ← `shadps4-emu/shadPS4` · inFAMOUS Second Son on PC: a shadPS4 build tuned for one game - high FPS, DLSS, mouse aiming. Bring 
 - 🆕 [rayhlancaner-png/shadPS4-Infamous-FixBuild](https://github.com/rayhlancaner-png/shadPS4-Infamous-FixBuild) — ⭐96 · C++ · ← `shadps4-emu/shadPS4` · PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++
 - 🆕 [weshayoub92/shadPS4-AYOUB1080p](https://github.com/weshayoub92/shadPS4-AYOUB1080p) — ⭐86 · C++ · ← `shadps4-emu/shadPS4` · Unofficial shadPS4 fork tuned for inFAMOUS Second Son. Independent project, not affiliated with or e
@@ -619,7 +630,15 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [lucienlmy/shadPS4](https://github.com/lucienlmy/shadPS4) — ⭐0 · C++ · ← `shadps4-emu/shadPS4` · PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++
 - 🆕 [xop01/shadPS4](https://github.com/xop01/shadPS4) — ⭐0 · ? · ← `shadps4-emu/shadPS4` · PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++
 - 🆕 [betamoojw/shadPS4](https://github.com/betamoojw/shadPS4) — ⭐0 · C++ · ← `shadps4-emu/shadPS4` · PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++
+- 🆕 [hytiek/unezquake](https://github.com/hytiek/unezquake) — ⭐0 · C · ← `dusty-qw/unezquake` · official unezQuake source code
+- 🆕 [lndpj/unezquake](https://github.com/lndpj/unezquake) — ⭐0 · C · ← `dusty-qw/unezquake` · official unezQuake source code
+- 🆕 [joneqdaniel/unezquake](https://github.com/joneqdaniel/unezquake) — ⭐0 · C · ← `dusty-qw/unezquake` · official unezQuake source code
+- 🆕 [lancebord/unezquake](https://github.com/lancebord/unezquake) — ⭐0 · C · ← `dusty-qw/unezquake` · official unezQuake source code
+- 🆕 [jopadan/unezquake](https://github.com/jopadan/unezquake) — ⭐0 · C · ← `dusty-qw/unezquake` · official unezQuake source code
+- 🆕 [b1az3/unezquake](https://github.com/b1az3/unezquake) — ⭐0 · C · ← `dusty-qw/unezquake` · official unezQuake source code
+- 🆕 [hollowsunhc/geogram](https://github.com/hollowsunhc/geogram) — ⭐0 · ? · ← `polyfem/geogram` · Git mirror of the geogram library by INRIA
 - 🆕 [hydy100/R3nzSkin](https://github.com/hydy100/R3nzSkin) — ⭐1977 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- · [KEV0143/cs2-dumper](https://github.com/KEV0143/cs2-dumper) — ⭐981 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
 - 🆕 [Ryu7w7/OCTR-NitroFueled-PC](https://github.com/Ryu7w7/OCTR-NitroFueled-PC) — ⭐822 · C++ · ← `GetLostIn/CTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
 - 🆕 [LWSS/Fuzion](https://github.com/LWSS/Fuzion) — ⭐338 · C · ← `AimTuxOfficial/AimTux` · Fuzion is a free-as-in-freedom CSGO cheat for linux
 - 🆕 [marconvcm/sony-device-center](https://github.com/marconvcm/sony-device-center) — ⭐317 · C++ · ← `AmitRajput-Dev/SonyBridge` · Control your Sony headphones — Noise Cancelling, Ambient Sound, EQ, DSEE & battery — from Linux. Ope
@@ -637,12 +656,17 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [marcussacana/FAR](https://github.com/marcussacana/FAR) — ⭐77 · C++ · ← `Kaldaien/FAR` · Fix (NieR) Automata Resolution
 - 🆕 [surepy/tf2_bot_detector](https://github.com/surepy/tf2_bot_detector) — ⭐73 · C++ · ← `PazerOP/tf2_bot_detector` · A handy little tool to gather, keep track and automatically votekick bots and bad actors in Team For
 - · [Robbbbbbbbb/OpenEFT](https://github.com/Robbbbbbbbb/OpenEFT) — ⭐64 · HTML · ← `NoahGWood/OpenEFT` · Open-source EFT Fingerprint Software
+- 🆕 [rafidwayne/speedbreaker-windows-unofficial](https://github.com/rafidwayne/speedbreaker-windows-unofficial) — ⭐54 · C++ · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
 - 🆕 [izzy2lost/Ghostship](https://github.com/izzy2lost/Ghostship) — ⭐49 · C · ← `HarbourMasters/Ghostship` · Ghostship android port
 - · [ImbaMDT/LViewPlus64](https://github.com/ImbaMDT/LViewPlus64) — ⭐49 · Python · ← `Raxirex/LViewPlus` · 64-bit (x64) port of LViewLoL, originally developed by CNLouisLiu.
 - 🆕 [trybuchet/smash-soda](https://github.com/trybuchet/smash-soda) — ⭐47 · C++ · ← `FlavioFS/ParsecSoda` · Parsec Soda with some extra bells and whistles.
 - 🆕 [acuifex/acuion](https://github.com/acuifex/acuion) — ⭐46 · C · ← `LWSS/Fuzion` · Fuzion is a free-as-in-freedom CSGO cheat
 - 🆕 [patrickksmdev/EoWRecomp](https://github.com/patrickksmdev/EoWRecomp) — ⭐44 · C · ← `Nycolazs/EoWRecomp` · Static recompilation of The Legend of Zelda: Echoes of Wisdom (Switch) to native PC - work in progre
+- · [MOS-ink/ghostty-blackhole-main](https://github.com/MOS-ink/ghostty-blackhole-main) — ⭐44 · C++ · ← `XboxNahida/ghostty-blackhole-main` · 适用于Windows环境的黑洞屏保
 - · [JohnUzoka/skate-3-rust-engine-nx](https://github.com/JohnUzoka/skate-3-rust-engine-nx) — ⭐43 · Rust · ← `SK8-ENGINE/skate-3-rust-engine` · Rust and Bevy skating project based on Skate 3 reverse-engineering research ported to Switch, using 
+- · [GwenMaki16/Overwatch2aimbothack](https://github.com/GwenMaki16/Overwatch2aimbothack) — ⭐43 · C++ · ← `TalkItNextTime/Imperial-Overwatch-aimbot` · Basic Overwatch aimbot using interception. Overwatch 2 cheat. Overwatch 2 cheats. Overwatch 2 aim. O
+- 🆕 [Metick/UEDumper](https://github.com/Metick/UEDumper) — ⭐42 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.2 But then using DMA 
+- 🆕 [ssice-a/EFF](https://github.com/ssice-a/EFF) — ⭐40 · C++ · ← `Sasye/EIEM` · Endfield Framework: in-game resource replacement for Arknights: Endfield.
 - 🆕 [Whitebrim/HuntDMA](https://github.com/Whitebrim/HuntDMA) — ⭐38 · C++ · ← `IntelSDM/HuntDMA` · Free DMA Cheat For Hunt: Showdown 1896. ESP & Chams
 - 🆕 [Solybum/psobbaddonplugin](https://github.com/Solybum/psobbaddonplugin) — ⭐37 · C++ · ← `HybridEidolon/psobbaddonplugin` · Phantasy Star Online Blue Burst Addon Plugin
 - 🆕 [fengjixuchui/ProcessHacker-2](https://github.com/fengjixuchui/ProcessHacker-2) — ⭐37 · C · ← `PKRoma/ProcessHacker` · A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and det
@@ -650,6 +674,7 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [RemixProjGroup/dxvk-remix](https://github.com/RemixProjGroup/dxvk-remix) — ⭐36 · C++ · ← `Kim2091/dxvk-remix` · 
 - · [izzy2lost/Lighthouse](https://github.com/izzy2lost/Lighthouse) — ⭐35 · ? · ← `HarbourMasters/Lighthouse` · 
 - 🆕 [dusty-qw/unezquake](https://github.com/dusty-qw/unezquake) — ⭐35 · C · ← `QW-Group/ezquake-source` · official unezQuake source code
+- 🆕 [WangChuDi/advancedfx](https://github.com/WangChuDi/advancedfx) — ⭐34 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
 - 🆕 [Rinnegatamante/Ghostship](https://github.com/Rinnegatamante/Ghostship) — ⭐32 · C++ · ← `HarbourMasters/Ghostship` · 
 - · [azraelrabbit/NSudo-1](https://github.com/azraelrabbit/NSudo-1) — ⭐32 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
 - · [Realm667/Reticulating-Splines](https://github.com/Realm667/Reticulating-Splines) — ⭐32 · GDScript · ← `OpenSC2K/OpenSC2K` · Reticulating Splines is developed by Daniel Gimmer (Realm667), based on OpenSC2K by Nicholas Ochoa, 
@@ -657,10 +682,15 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [knoxfighter/GW2-ArcDPS-Mechanics-Log](https://github.com/knoxfighter/GW2-ArcDPS-Mechanics-Log) — ⭐30 · C++ · ← `MarsEdge/GW2-ArcDPS-Mechanics-Log` · 
 - · [kazumasa200/rtx-remix-minecraft-26-3](https://github.com/kazumasa200/rtx-remix-minecraft-26-3) — ⭐28 · Java · ← `NVIDIAGameWorks/rtx-remix-minecraft` · Path-traced Minecraft Java 26.3 through NVIDIA RTX Remix: a Fabric mod (beta)
 - 🆕 [hovg-N8/CoD3Recomp](https://github.com/hovg-N8/CoD3Recomp) — ⭐25 · C++ · ← `FrankHUN88453/CoD3Recomp` · *v0.6.4 is HERE!NEWEST RELEASE WORKING CO-OP & MP* Call of Duty 3 PC port built with XenonRecomp. Fe
+- 🆕 [syoyo/Vulkan-glTF-USDZ-PBR](https://github.com/syoyo/Vulkan-glTF-USDZ-PBR) — ⭐25 · C · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
 - 🆕 [lucasliet/BattleShip-remix](https://github.com/lucasliet/BattleShip-remix) — ⭐24 · C · ← `JRickey/BattleShip` · A smashin' remixed port for PC, Mac, Linux, Nintendo Switch and PS5!
 - · [rei-kes/Fedoraware](https://github.com/rei-kes/Fedoraware) — ⭐23 · C++ · ← `Fedoraware/Fedoraware` · this project has been superseded by https://github.com/rei-kes/Amalgam
+- · [wzwz5200/UEDumper_SVM_rw](https://github.com/wzwz5200/UEDumper_SVM_rw) — ⭐23 · ? · ← `Spuckwaffel/UEDumper` · The most powerful Dumper and Editor for UE 4.19 - 5.3, now integrated with AMD SVM-based memory read
 - 🆕 [wonderfulnx/Shipwright-CN](https://github.com/wonderfulnx/Shipwright-CN) — ⭐22 · C · ← `HarbourMasters/Shipwright` · Fork of the official Ship of Harkinian (Shipwright) that adds Simplified Chinese support.
+- 🆕 [VandalsEmpire/lain-psx-decompiled-android](https://github.com/VandalsEmpire/lain-psx-decompiled-android) — ⭐22 · C · ← `Y0oshi/lain-psx-decompiled` · Decompilation of Serial Experiments Lain (PlayStation) and a native Windows, macOS and Linux client
 - · [bibanon/matterbridge](https://github.com/bibanon/matterbridge) — ⭐21 · Go · ← `42wim/matterbridge` · bridge between mattermost, IRC, gitter, xmpp, slack, discord, telegram, rocketchat, twitch, ssh-chat
+- 🆕 [mogeldev/SCDA-XBERecomp-android](https://github.com/mogeldev/SCDA-XBERecomp-android) — ⭐21 · C++ · ← `TGP482/SCDA-XBERecomp` · Unofficial Android ARM64 port of the original Xbox Splinter Cell: Double Agent via static recompilat
+- 🆕 [sergiofrias/ms2000r-emu](https://github.com/sergiofrias/ms2000r-emu) — ⭐21 · C++ · ← `Tuth/ms2000r-emu` · KORG MS2000R hardware emulator (H8S/2350 + DSP56362): standalone and VST3. Bring your own firmware.
 - 🆕 [mscv/ErectusExperimental](https://github.com/mscv/ErectusExperimental) — ⭐20 · C++ · ← `ErectusTestus/ErectusExperimental` · Erectus V8 finalized.
 - 🆕 [Rinnegatamante/Lighthouse](https://github.com/Rinnegatamante/Lighthouse) — ⭐20 · C · ← `HarbourMasters/Lighthouse` · 
 - 🆕 [chris43123/PaperBoat](https://github.com/chris43123/PaperBoat) — ⭐19 · C · ← `HarbourMasters/PaperBoat` · 
@@ -675,16 +705,23 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [Eeman1113/FakeR36S-OS](https://github.com/Eeman1113/FakeR36S-OS) — ⭐16 · C++ · ← `CodeZombie/goodluckOS` · Custom firmware for fake / clone R36S handhelds (GA36-MB, Allwinner A23 & A33). Fast, clean, ArkOS-s
 - · [UberGuidoZ/flipper-arf](https://github.com/UberGuidoZ/flipper-arf) — ⭐16 · ? · ← `D4C1-Labs/Flipper-ARF` · Flipper-ARF – A research-focused firmware project for automotive systems.
 - 🆕 [PalindromicBreadLoaf/Docklight](https://github.com/PalindromicBreadLoaf/Docklight) — ⭐16 · C · ← `HarbourMasters/Lighthouse` · A Switch port of the Lighthouse Banjo Kazooie decomp PC Port
+- · [DevZer0D4Y/TheSimpsonsGame-iOS](https://github.com/DevZer0D4Y/TheSimpsonsGame-iOS) — ⭐16 · C++ · ← `YesterMester/TheSimpsonsGameRecomp` · A recomp of the The Simpsons Game (2007) from the Xbox 360 using RexGlue for iOS
 - 🆕 [xNightJade/ToT-Hook](https://github.com/xNightJade/ToT-Hook) — ⭐15 · C++ · ← `1hAck-0/UE4-Cheat-Source-Code` · Outlast Trials C++ cheat, feel free to contribute <3
 - · [Oxygen1a1/Game-Cheating-Tutorial](https://github.com/Oxygen1a1/Game-Cheating-Tutorial) — ⭐15 · ? · ← `BeneficialCode/Game-Cheating-Tutorial` · 热门网络游戏辅助开发教程
 - · [CleverWild/WildSkin](https://github.com/CleverWild/WildSkin) — ⭐15 · Rust · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [datfooldive/BLACK-XBERecomp-Linux](https://github.com/datfooldive/BLACK-XBERecomp-Linux) — ⭐15 · C++ · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.
+- 🆕 [Subnautica2Modding/Subnautica2-UE4SS](https://github.com/Subnautica2Modding/Subnautica2-UE4SS) — ⭐15 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [Enoouo/cs2-dumper](https://github.com/Enoouo/cs2-dumper) — ⭐15 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
 - · [jamincollins/CrealityPrint](https://github.com/jamincollins/CrealityPrint) — ⭐14 · C++ · ← `CrealityOfficial/CrealityPrint` · 
 - · [mahmedqasim/D3D11-Wallhack](https://github.com/mahmedqasim/D3D11-Wallhack) — ⭐14 · C++ · ← `DrNseven/D3D11-Wallhack` · wondershare pro
 - 🆕 [solsticegamestudios/gmod-html](https://github.com/solsticegamestudios/gmod-html) — ⭐14 · C++ · ← `Facepunch/gmod-html` · GMod's HTML interface and implementations
+- · [JellyBitStudios/JellyBitEngine](https://github.com/JellyBitStudios/JellyBitEngine) — ⭐14 · C++ · ← `WickedNekomata/NekoEngine` · A 3D game engine.
 - · [hilals/nhl24pc](https://github.com/hilals/nhl24pc) — ⭐13 · C++ · ← `HajDEO/nhl24pc` · NHL 24 (PS4) on Windows via a shadPS4-based emulator: NVIDIA DLSS (SR + DLAA), up to 144 FPS cap, ex
 - 🆕 [Rinnegatamante/PaperBoat](https://github.com/Rinnegatamante/PaperBoat) — ⭐13 · C · ← `HarbourMasters/PaperBoat` · 
 - 🆕 [lukegrahamSydney/ShipwrightOnline](https://github.com/lukegrahamSydney/ShipwrightOnline) — ⭐13 · C · ← `HarbourMasters/Shipwright` · 
 - 🆕 [SaeruHikari/LuisaCompute](https://github.com/SaeruHikari/LuisaCompute) — ⭐13 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [baakhoff/BiD](https://github.com/baakhoff/BiD) — ⭐13 · C++ · ← `TheOnlyJoey/MixiD` · Audient iD mixer software for Linux — unofficial control panel for the iD4, iD14, iD22, iD24, iD44 a
+- 🆕 [mSparks43/XTLua](https://github.com/mSparks43/XTLua) — ⭐13 · C++ · ← `X-Plane/XLua` · Ultra-Minimal Lua Plugin for X-Plane with multithreading support
 - · [pwnmy/mw2-p2w](https://github.com/pwnmy/mw2-p2w) — ⭐12 · C · ← `Aholicknight/mw2-p2w` · Modern Warfare 2 / Warzone 2 POC Cheat
 - · [zaayaz/AimTux](https://github.com/zaayaz/AimTux) — ⭐12 · ? · ← `AimTuxOfficial/AimTux` · A large Linux csgo cheat/hack
 - 🆕 [crinkelitehttps/frontier-elite-vibes](https://github.com/crinkelitehttps/frontier-elite-vibes) — ⭐12 · C · ← `BrettWilsonDev/glfrontier-extended` · GLFrontier-Extended is a modified version of Tom Morton's Frontier Elite 2 (GLFrontier) that adds mu
@@ -693,6 +730,9 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [vicr123/PvZ-Stable-Decompile-AP](https://github.com/vicr123/PvZ-Stable-Decompile-AP) — ⭐12 · C · ← `InLiothixi/stabledecompile` · 
 - 🆕 [sambow23/dxvk-remix-gmod](https://github.com/sambow23/dxvk-remix-gmod) — ⭐12 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · Garry's Mod x64 specific changes for RTX Remix
 - 🆕 [SaschaWillems/vkQuake](https://github.com/SaschaWillems/vkQuake) — ⭐12 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
+- · [jakeajames/Dune](https://github.com/jakeajames/Dune) — ⭐12 · Logos · ← `Skittyblock/Dune` · A free, open-source, macOS Mojave-like dark mode for iOS
+- 🆕 [hzqst/CS2_External](https://github.com/hzqst/CS2_External) — ⭐12 · C++ · ← `TKazer/CS2_External` · educational CS2 external cheat.
+- 🆕 [PalindromicBreadLoaf/NX-Diffuser](https://github.com/PalindromicBreadLoaf/NX-Diffuser) — ⭐12 · C · ← `Zorkats/G-Diffuser` · Unofficial Nintendo Switch port of G-Diffuser, the unofficial PC port of the F-Zero X Decomp
 - · [esx-community/fivem-speedometer](https://github.com/esx-community/fivem-speedometer) — ⭐11 · Lua · ← `Blumlaut/SexySpeedometer-FiveM` · Speedometer for FiveM
 - · [Risaro/cataclysm-3d](https://github.com/Risaro/cataclysm-3d) — ⭐11 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - 🆕 [ViktorSMI/boiii-redacted](https://github.com/ViktorSMI/boiii-redacted) — ⭐11 · C++ · ← `Ezz-lol/boiii-free` · 
@@ -700,6 +740,7 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [NightSightProductions/RTX-Remix-Community-Edition](https://github.com/NightSightProductions/RTX-Remix-Community-Edition) — ⭐11 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · The GitHub Repository for RTX Remix: Community Edition
 - 🆕 [f1ames0ff/QuakeRay](https://github.com/f1ames0ff/QuakeRay) — ⭐11 · C · ← `Novum/vkQuake` · Ray-Traced Quake engine with multithreading
 - 🆕 [80007940/R3nzSkin](https://github.com/80007940/R3nzSkin) — ⭐11 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [KintaroModding/ue4ss](https://github.com/KintaroModding/ue4ss) — ⭐11 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
 - · [AdminHcat/Game-Cheating-Tutorial](https://github.com/AdminHcat/Game-Cheating-Tutorial) — ⭐10 · ? · ← `245950258/How-to-create-a-csgo-cheating-program` · 热门网络游戏辅助开发教程
 - · [fractal-puppy/Engine](https://github.com/fractal-puppy/Engine) — ⭐10 · C++ · ← `AlbertVVila/Engine` · 
 - 🆕 [oscar7070/RTLScript](https://github.com/oscar7070/RTLScript) — ⭐10 · C++ · ← `AmyrAhmady/FarsiType` · RTLScript - type in Arabic, Hebrew, Farsi, and Urdu in C++ programs and get a fixed version of it!(f
@@ -707,6 +748,8 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [SULSTERMINATOR/BotW-BetterVR](https://github.com/SULSTERMINATOR/BotW-BetterVR) — ⭐10 · C++ · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator on Steam Frame
 - 🆕 [albatror/adkv](https://github.com/albatror/adkv) — ⭐10 · C++ · ← `MisterY52/apex_dma_kvm_pub` · Apex Legends QEMU/KVM hack Memflow-kvm
 - · [70805/R3nzSkin](https://github.com/70805/R3nzSkin) — ⭐10 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [bystritskiy/speedbreaker-ps5](https://github.com/bystritskiy/speedbreaker-ps5) — ⭐10 · C++ · ← `SpeedBreakerProject/speedbreaker` · Need for Speed: Most Wanted (2005, Xbox 360), statically recompiled for PS5. Bring your own game.
+- · [Denisdrk6/Dune-Fremen-s-Rising](https://github.com/Denisdrk6/Dune-Fremen-s-Rising) — ⭐10 · C++ · ← `UriKurae/Ragnar-Engine` · Dune game with Commandos-like gameplay made for Project III subject at CITM university
 - · [DarthMDev/hl360-forza4](https://github.com/DarthMDev/hl360-forza4) — ⭐9 · ? · ← `0herculabs/hl360-forza4` · Forza Motorsport 4 native on PC
 - · [satyaloka93/CheekyFoveatedDLSS](https://github.com/satyaloka93/CheekyFoveatedDLSS) — ⭐9 · ? · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · Foveated DLSS-SR and experimental DLSS-NR for Standalone and UEVR. No ReShade required. Start with t
 - 🆕 [proverbiallemon/pyrite64-mac](https://github.com/proverbiallemon/pyrite64-mac) — ⭐9 · C++ · ← `HailToDodongo/pyrite64` · Pyrite64 - macOS (Apple Silicon) edition. N64 game-engine and editor using Libdragon and tiny3d.
@@ -719,6 +762,9 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [avaidyam/CGSInternal](https://github.com/avaidyam/CGSInternal) — ⭐9 · C++ · ← `NUIKit/CGSInternal` · A collection of private CoreGraphics and SkyLight routines.
 - 🆕 [xoxor4d/dxvk-remix](https://github.com/xoxor4d/dxvk-remix) — ⭐9 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
 - · [riggs9162/helix-riggs](https://github.com/riggs9162/helix-riggs) — ⭐9 · Lua · ← `NebulousCloud/helix` · A Garry's Mod roleplaying framework developed by nebulous for the people. Helix IS open-source - the
+- 🆕 [LocalBBQ/Pokee-MHFU_Recomp](https://github.com/LocalBBQ/Pokee-MHFU_Recomp) — ⭐9 · C++ · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- · [chester26/ESP-HACK-ssd1306](https://github.com/chester26/ESP-HACK-ssd1306) — ⭐9 · C++ · ← `Teapot174/ESP-HACK` · ESP32 Firmware for Pentesting. Ported to ssd1306 
+- 🆕 [Batman123n/cs2-skin-changer](https://github.com/Batman123n/cs2-skin-changer) — ⭐9 · C++ · ← `ValorantTracker/cs2-skin-changer` · Functional and educational skinchanger for CS2. 
 - · [antiwar3/Game-Cheating-Tutorial](https://github.com/antiwar3/Game-Cheating-Tutorial) — ⭐8 · ? · ← `245950258/How-to-create-a-csgo-cheating-program` · 热门网络游戏辅助开发教程
 - · [icls1337/Game-Cheating-Tutorial](https://github.com/icls1337/Game-Cheating-Tutorial) — ⭐8 · ? · ← `245950258/How-to-create-a-csgo-cheating-program` · 热门网络游戏辅助开发教程
 - 🆕 [simplePsyduck/SuperMarioAllStars-NX](https://github.com/simplePsyduck/SuperMarioAllStars-NX) — ⭐8 · C++ · ← `Darhkfox/SuperMarioAllStars` · Nintendo Switch port of Super Mario All-Stars (SNES) with true widescreen up to 21:9, simultaneous t
@@ -731,6 +777,7 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [Rinnegatamante/NBlood](https://github.com/Rinnegatamante/NBlood) — ⭐8 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
 - 🆕 [meag/ezquake-source](https://github.com/meag/ezquake-source) — ⭐8 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - 🆕 [martijnhe/OCTR-NitroFueled-PC-EU](https://github.com/martijnhe/OCTR-NitroFueled-PC-EU) — ⭐8 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
+- 🆕 [Rev-OG-UwU/SB-UE4SS](https://github.com/Rev-OG-UwU/SB-UE4SS) — ⭐8 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
 - 🆕 [VelocityCL/ecm](https://github.com/VelocityCL/ecm) — ⭐7 · C++ · ← `BttrDrgn/radio.garten` · ECM is a custom song loader for NFS games
 - · [Hiyajomaho-num9/Luma-Framework](https://github.com/Hiyajomaho-num9/Luma-Framework) — ⭐7 · C · ← `Filoppi/Luma-Framework` · Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently 
 - 🆕 [thegh0sts/NHL-19-PS4-PORT-WINDOWS](https://github.com/thegh0sts/NHL-19-PS4-PORT-WINDOWS) — ⭐7 · C++ · ← `GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS` · EA SPORTS NHL 19 (PS4) native port for Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan 
@@ -744,6 +791,8 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [bradenleague/vkQuake-RmlUi](https://github.com/bradenleague/vkQuake-RmlUi) — ⭐7 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [vsonnier/vkQuake-vso](https://github.com/vsonnier/vkQuake-vso) — ⭐7 · C · ← `Novum/vkQuake` · My own personnal fork of vkQuake.
 - 🆕 [pasical/SonyHeadphonesClient-For-WH-XM5](https://github.com/pasical/SonyHeadphonesClient-For-WH-XM5) — ⭐7 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A client recreating the functionality of the Sony Headphones app for wh-1000-xm5
+- 🆕 [Wasted-Audio/wstd-3q](https://github.com/Wasted-Audio/wstd-3q) — ⭐7 · C++ · ← `Wasted-Audio/wstd-eq` · WSTD EQ but with separate outputs
+- · [wizenx/cs2-dumper](https://github.com/wizenx/cs2-dumper) — ⭐7 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
 - · [paintdotnet/pdn-webp](https://github.com/paintdotnet/pdn-webp) — ⭐6 · ? · ← `0xC0000054/pdn-webp` · A Paint.NET filetype plugin that loads and saves WebP images.
 - · [Broken-Gem-Studio/Broken-Engine](https://github.com/Broken-Gem-Studio/Broken-Engine) — ⭐6 · C++ · ← `AitorSimona/CENTRAL-3D` · CITM - UPC - Design and Development of Videogames Degree Project 3 Subject
 - · [Kermalis/HybridRenderingEngine](https://github.com/Kermalis/HybridRenderingEngine) — ⭐6 · C++ · ← `Angelo1211/HybridRenderingEngine` · Clustered Forward/Deferred renderer with Physically Based Shading, Image Based Lighting and a whole 
@@ -759,6 +808,15 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [jminor/raven](https://github.com/jminor/raven) — ⭐6 · C++ · ← `OpenTimelineIO/raven` · Raven - Experimental OpenTimelineIO Viewer
 - 🆕 [patchulidev/ModExplorerMenu-oldfork](https://github.com/patchulidev/ModExplorerMenu-oldfork) — ⭐6 · C++ · ← `Patchu1i/ModExplorerMenu` · A CommonLibSSE-NG plugin that offers utilities to Skyrim SE/AE modders.
 - · [batuufx/SOZ-FiveM-Server](https://github.com/batuufx/SOZ-FiveM-Server) — ⭐6 · ? · ← `SOZ-Faut-etre-Sub/SOZ-FiveM-Server` · SOZ Fivem Server Source Code
+- 🆕 [Lurk-r/NZmod](https://github.com/Lurk-r/NZmod) — ⭐6 · C++ · ← `SotoSapi2/germanymod-pc` · Pixel Gun 3D pasteware debloated & renamed
+- 🆕 [SoVRHere/TheForceEngineVR](https://github.com/SoVRHere/TheForceEngineVR) — ⭐6 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [BSzili/TheForceEngine](https://github.com/BSzili/TheForceEngine) — ⭐6 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [Ghezra/Multivoid](https://github.com/Ghezra/Multivoid) — ⭐6 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [DameDamez/HuntDMAtest](https://github.com/DameDamez/HuntDMAtest) — ⭐6 · C++ · ← `Whitebrim/HuntDMA` · Free DMA Cheat For Hunt: Showdown 1896. ESP & Chams
+- 🆕 [Mspy1/Terminus](https://github.com/Mspy1/Terminus) — ⭐6 · C++ · ← `YimMenu/HorseMenu` · Terminus (formerly HorseMenu), a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, 
+- 🆕 [ra1nyxin/YimMenuV2](https://github.com/ra1nyxin/YimMenuV2) — ⭐6 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Cheat-Collective/acuion](https://github.com/Cheat-Collective/acuion) — ⭐6 · C · ← `acuifex/acuion` · Fuzion is a free-as-in-freedom CSGO cheat
+- 🆕 [papesgit/advancedfx](https://github.com/papesgit/advancedfx) — ⭐6 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
 - · [1018728015/Game-Cheating-Tutorial](https://github.com/1018728015/Game-Cheating-Tutorial) — ⭐5 · ? · ← `245950258/How-to-create-a-csgo-cheating-program` · 热门网络游戏辅助开发教程
 - 🆕 [ppiecuch/smallimgui](https://github.com/ppiecuch/smallimgui) — ⭐5 · C · ← `AdrienHerubel/imgui` · A small multiplatform immediate mode graphical user interface with OpenGL3.2 backend (with Qt backen
 - 🆕 [Johnny456654z/DragonBurn-but-better](https://github.com/Johnny456654z/DragonBurn-but-better) — ⭐5 · C++ · ← `ByteCorum/DragonBurn` · DragonBurn is one of the best CS2 kernel mode read only external cheats. It has ton of features, ful
@@ -782,6 +840,14 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [FlagWite666/InfiniteGUIInjector](https://github.com/FlagWite666/InfiniteGUIInjector) — ⭐5 · C · ← `QCMaxcer/InfiniteGUI-Minecraft-DLL` · A dynamic-link library for injecting HUD overlays into Java Edition Minecraft
 - 🆕 [Iceman12k/ezquake-source](https://github.com/Iceman12k/ezquake-source) — ⭐5 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - 🆕 [zhaodice/Akebi-PacketSniffer](https://github.com/zhaodice/Akebi-PacketSniffer) — ⭐5 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [silentninjabee/UEDumper-iOS](https://github.com/silentninjabee/UEDumper-iOS) — ⭐5 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.2
+- · [Daza0166/BLACK-XBERecomp](https://github.com/Daza0166/BLACK-XBERecomp) — ⭐5 · ? · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.
+- 🆕 [dmillerzx/DKR-R](https://github.com/dmillerzx/DKR-R) — ⭐5 · C++ · ← `ThatGuyMcd/DKR-R` · Diddy Kong Racing Recompiled — Community Android & Handheld Port (Fork of ThatGuyMcd/DKR-R)
+- · [Milxnor/Uranium-1](https://github.com/Milxnor/Uranium-1) — ⭐5 · ? · ← `TheBobster1234/Uranium` · 
+- 🆕 [rotntake/IHHook-Legacy](https://github.com/rotntake/IHHook-Legacy) — ⭐5 · C++ · ← `TinManTex/IHHook` · Fork of IHHook edited exclusively to work for MGSV v1.0.15.0 (incompatible with later/previous build
+- 🆕 [kapuragu/IHHook](https://github.com/kapuragu/IHHook) — ⭐5 · C++ · ← `TinManTex/IHHook` · 
+- · [Liren66/OmniCore-SDR-OnAir](https://github.com/Liren66/OmniCore-SDR-OnAir) — ⭐5 · C++ · ← `adswill/OnAir` · OnAir fork for OmniCore-SDR / AD9361: native RX, TX, full duplex and RSSI through OmniCore Host.
+- · [plumbwick3d/Terminus](https://github.com/plumbwick3d/Terminus) — ⭐5 · ? · ← `Mspy1/Terminus` · Terminus (formerly HorseMenu), a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, 
 - · [okandok/Game-Cheating-Tutorial](https://github.com/okandok/Game-Cheating-Tutorial) — ⭐4 · ? · ← `245950258/How-to-create-a-csgo-cheating-program` · 热门网络游戏辅助开发教程
 - · [ccdescipline/Game-Cheating-Tutorial](https://github.com/ccdescipline/Game-Cheating-Tutorial) — ⭐4 · ? · ← `245950258/How-to-create-a-csgo-cheating-program` · 热门网络游戏辅助开发教程
 - · [freeNuomi/Game-Cheating-Tutorial](https://github.com/freeNuomi/Game-Cheating-Tutorial) — ⭐4 · ? · ← `245950258/How-to-create-a-csgo-cheating-program` · 热门网络游戏辅助开发教程
@@ -823,6 +889,21 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [Classic-Fortress/client](https://github.com/Classic-Fortress/client) — ⭐4 · C · ← `QW-Group/ezquake-source` · !!EXPERIMENTAL - Forced pushes to cfortress will happen!! The Classic Fortress QuakeWorld client. Ba
 - 🆕 [xypft/R3nzSkin](https://github.com/xypft/R3nzSkin) — ⭐4 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
 - · [Hailey-Ross/rusty-trucks](https://github.com/Hailey-Ross/rusty-trucks) — ⭐4 · Rust · ← `SK8-ENGINE/skate-3-rust-engine` · Rust and Bevy skating project based on Skate 3 reverse-engineering research. Game assets not include
+- · [wodxgod/skidmenu](https://github.com/wodxgod/skidmenu) — ⭐4 · ? · ← `Saudx1/skidmenu` · Skidmenu is a free, open-source lua menu for FiveM.
+- 🆕 [Nyabsi/ProtonSDK](https://github.com/Nyabsi/ProtonSDK) — ⭐4 · C++ · ← `SethRobinson/proton` · My personal ProtonSDK fork with support for stuff IE. Playstation Vita.
+- · [jammees/Iris-plugin](https://github.com/jammees/Iris-plugin) — ⭐4 · Lua · ← `SirMallard/Iris` · Modification to Iris to work with plugins
+- 🆕 [alex47exe/SpecialK](https://github.com/alex47exe/SpecialK) — ⭐4 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [Noust/UEDumper](https://github.com/Noust/UEDumper) — ⭐4 · C++ · ← `Spuckwaffel/UEDumper` · UEDumper fork with MCP integration — lets GitHub Copilot browse UE structures, read/write live memor
+- · [Kumawatlalit912/using-hazel-game-engine](https://github.com/Kumawatlalit912/using-hazel-game-engine) — ⭐4 · ? · ← `TheCherno/Hazel1HourGame` · flappy bird game
+- 🆕 [Paulie68000/8BitAnalysers](https://github.com/Paulie68000/8BitAnalysers) — ⭐4 · C++ · ← `TheGoodDoktor/8BitAnalysers` · Fork of 8BitAnalysers
+- 🆕 [GalacticSage/TheForceEngine-VITA](https://github.com/GalacticSage/TheForceEngine-VITA) — ⭐4 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [xxAROX/Client-Base](https://github.com/xxAROX/Client-Base) — ⭐4 · ? · ← `Tmzkelly/Client-Base` · A Client Base for Minecraft Bedrock Edition (Windows 10)
+- 🆕 [Yoshino-Loli/RE-UE4SS-SNOWBREAK](https://github.com/Yoshino-Loli/RE-UE4SS-SNOWBREAK) — ⭐4 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [ALEHACKsp/P2C-Client](https://github.com/ALEHACKsp/P2C-Client) — ⭐4 · ? · ← `UntitledEntity/P2C-Client` · A simple, P2C Client made in C++
+- · [Cleanwn/HorseMenu](https://github.com/Cleanwn/HorseMenu) — ⭐4 · ? · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [SavageBullCrucible/YimMenuV2](https://github.com/SavageBullCrucible/YimMenuV2) — ⭐4 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Barrieroacapture/YimMenuV2](https://github.com/Barrieroacapture/YimMenuV2) — ⭐4 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [DaimyoSheikh/YimMenuV2](https://github.com/DaimyoSheikh/YimMenuV2) — ⭐4 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
 - · [AndnixSH/CriticalOps-Aimbot-Esp-Triggerbot-](https://github.com/AndnixSH/CriticalOps-Aimbot-Esp-Triggerbot-) — ⭐3 · ? · ← `0xa455/CriticalOps-Aimbot-Esp-Triggerbot-` · A source for aimbot esp and triggerbot for Critical Ops version 1.38.0f2184
 - · [ALEHACKsp/bigbasev2-fix](https://github.com/ALEHACKsp/bigbasev2-fix) — ⭐3 · ? · ← `1337Nexo/simple-recovery` · 
 - · [26597925/Game-Cheating-Tutorial](https://github.com/26597925/Game-Cheating-Tutorial) — ⭐3 · ? · ← `245950258/How-to-create-a-csgo-cheating-program` · 热门网络游戏辅助开发教程
@@ -890,6 +971,33 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [pixenth/SLMP](https://github.com/pixenth/SLMP) — ⭐3 · ? · ← `SLMP-Team/SLMP` · OpenSource GTA: San Andreas Multiplayer based on Lua Language
 - · [laaledesiempre/skate-3-rust-engine](https://github.com/laaledesiempre/skate-3-rust-engine) — ⭐3 · Rust · ← `SK8-ENGINE/skate-3-rust-engine` · Rust and Bevy skating project based on Skate 3 reverse-engineering research. Game assets not include
 - · [andrewnakas/skate-3-rust-engine](https://github.com/andrewnakas/skate-3-rust-engine) — ⭐3 · Rust · ← `SK8-ENGINE/skate-3-rust-engine` · Rust and Bevy skating project based on Skate 3 reverse-engineering research. Game assets not include
+- · [IOwnSpaceX/SEM_InteractionMenu-ox](https://github.com/IOwnSpaceX/SEM_InteractionMenu-ox) — ⭐3 · Lua · ← `Sc0ttM/SEM_InteractionMenu` · Multi Purpose FiveM Interaction Menu
+- · [GTA5dump/Spooky.Best-Initial-Source-Leak](https://github.com/GTA5dump/Spooky.Best-Initial-Source-Leak) — ⭐3 · ? · ← `Seanghost117/Spooky.Best-Initial-Source-Leak` · Initial Source for the Spooky.Best mod menu. Leaked to clear space off my PC. Edited with the contro
+- · [Thomasdev18/scully_emotemenu](https://github.com/Thomasdev18/scully_emotemenu) — ⭐3 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [CowboyBingus/HellForge](https://github.com/CowboyBingus/HellForge) — ⭐3 · ? · ← `SkyeShade/HellForge` · Offline HELLDIVERS 2 with a modding SDK
+- 🆕 [danielkrupinski/ROP-COMPILER](https://github.com/danielkrupinski/ROP-COMPILER) — ⭐3 · C++ · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- 🆕 [iamnoccor/UEDumper](https://github.com/iamnoccor/UEDumper) — ⭐3 · C++ · ← `Metick/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.2 But then using DMA 
+- 🆕 [guilhermehanti/BLACK-XBERecomp-HD-Textures](https://github.com/guilhermehanti/BLACK-XBERecomp-HD-Textures) — ⭐3 · C++ · ← `TGP482/BLACK-XBERecomp` · Modified fork of TGP482/BLACK-XBERecomp adding automated BLACK HD Reimagined texture pack support (a
+- 🆕 [soldieg/BLACK-XBERecomp](https://github.com/soldieg/BLACK-XBERecomp) — ⭐3 · C++ · ← `TGP482/BLACK-XBERecomp` · An unofficial Original Xbox version PC port of BLACK (2006) via static recompilation.
+- 🆕 [gilmorem560/TheForceEngine](https://github.com/gilmorem560/TheForceEngine) — ⭐3 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, Outlaws and the mods.
+- · [nas927/ModMenuPs3](https://github.com/nas927/ModMenuPs3) — ⭐3 · ? · ← `TheRouletteBoi/RouLetteVshMenu` ·  Playstation 3 VSH Menu, SPRX Loader, Mod Menu Loader, Payload injector, RPC Calls, CEX/DEX/HEN
+- 🆕 [paulhuman/ms2000r-emu](https://github.com/paulhuman/ms2000r-emu) — ⭐3 · C++ · ← `Tuth/ms2000r-emu` · KORG MS2000R hardware emulator (H8S/2350 + DSP56362): standalone and VST3. Bring your own firmware.
+- 🆕 [atafra/ChameleonRT](https://github.com/atafra/ChameleonRT) — ⭐3 · C++ · ← `Twinklebear/ChameleonRT` · An example path tracer that runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan/Metal/OSP
+- 🆕 [VardoKen/RE-UE4SS](https://github.com/VardoKen/RE-UE4SS) — ⭐3 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [serioux1337/G1R-RE-UE4SS](https://github.com/serioux1337/G1R-RE-UE4SS) — ⭐3 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [CookiePLMonster/RE-UE4SS](https://github.com/CookiePLMonster/RE-UE4SS) — ⭐3 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [ElvardFIC/WatchersOfTheVoid](https://github.com/ElvardFIC/WatchersOfTheVoid) — ⭐3 · C++ · ← `VOTV-MP/Multivoid` · Watchers of the Void by ElvardFIC and AquaFishhh. Co-op for VotV 0.9.0n: 2-32 players, shared-world 
+- 🆕 [RCompanyX/ecm-R](https://github.com/RCompanyX/ecm-R) — ⭐3 · C++ · ← `VelocityCL/ecm` · ECM-R is a custom song loader for Need for Speed: Underground 2, based on the original ECM project b
+- · [crescent/mk8del](https://github.com/crescent/mk8del) — ⭐3 · Python · ← `Vnnc1/MK8-online` · Fork with Nintendo Switch style UI, better English, save importing, better control configuration
+- 🆕 [asdat3/Huntwithaim](https://github.com/asdat3/Huntwithaim) — ⭐3 · C++ · ← `Whitebrim/HuntDMA` · 
+- 🆕 [ReXooGen/Trinity](https://github.com/ReXooGen/Trinity) — ⭐3 · C++ · ← `XeTrinityz/Trinity` · An internal DirectX 12 mod menu for Crimson Desert (TU 1.17+) with memory fixes, multi-storage inven
+- · [Viablecobra/Xelo-Client](https://github.com/Viablecobra/Xelo-Client) — ⭐3 · Java · ← `Xelo-Client/Xelo-Client` · Template
+- 🆕 [pcileech/DMAByDaylight](https://github.com/pcileech/DMAByDaylight) — ⭐3 · C++ · ← `YokiZheng/DMAByDaylight` · DMA Dead By Daylight ESP
+- · [Mr-X-GTA/HorseMenu](https://github.com/Mr-X-GTA/HorseMenu) — ⭐3 · ? · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [Rxann/HorseMenu](https://github.com/Rxann/HorseMenu) — ⭐3 · C++ · ← `YimMenu/HorseMenu` · PRE-ALPHA Shaping up, star trek aint got nothing on this
+- 🆕 [izzy2lost/G-Diffuser](https://github.com/izzy2lost/G-Diffuser) — ⭐3 · C · ← `Zorkats/G-Diffuser` · Android port of G-Diffuser
+- · [Z3phyr1s/cs2-dumper](https://github.com/Z3phyr1s/cs2-dumper) — ⭐3 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- 🆕 [Nacharuvsko/acuion](https://github.com/Nacharuvsko/acuion) — ⭐3 · C · ← `Cheat-Collective/acuion` · Fuzion is a free-as-in-freedom CSGO cheat
 - 🆕 [howyay/pCheepHook](https://github.com/howyay/pCheepHook) — ⭐2 · C++ · ← `000x0/aristois-legit` · Full project files for aristois, Counter-Strike: Global Offensive cheat.
 - 🆕 [seksea/Seaside](https://github.com/seksea/Seaside) — ⭐2 · C++ · ← `0TheSpy/Seaside` · CS:GO visual cheat
 - · [s-a-ng/Thrixmin](https://github.com/s-a-ng/Thrixmin) — ⭐2 · ? · ← `0zBug/Thrixmin` · Open Sourced Admin
@@ -1067,6 +1175,62 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Ethantestinglimits/SOZ-FiveM-Server](https://github.com/Ethantestinglimits/SOZ-FiveM-Server) — ⭐2 · TypeScript · ← `SOZ-Faut-etre-Sub/SOZ-FiveM-Server` · SOZ Fivem Server Source Code
 - 🆕 [4baz/Chode-Base](https://github.com/4baz/Chode-Base) — ⭐2 · C++ · ← `Salfex/BigBase-V1` · Like Penis base, but fat and wide, like most yanks -1.61
 - 🆕 [saroca-f/Cube3D](https://github.com/saroca-f/Cube3D) — ⭐2 · C · ← `SalvadorChamizo/Cube3D` · 3D game in C, using the MLX42
+- 🆕 [351papapa/dxvk-remix](https://github.com/351papapa/dxvk-remix) — ⭐2 · C++ · ← `RemixProjGroup/dxvk-remix` · 
+- · [ALEHACKsp/spankerfield](https://github.com/ALEHACKsp/spankerfield) — ⭐2 · ? · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- 🆕 [Totterynine/ScratchPad3DViewer](https://github.com/Totterynine/ScratchPad3DViewer) — ⭐2 · C++ · ← `Source-SDK-Resources/Source-2013-Example-ImGui-App` · Source Engine utility app for viewing ScratchPad3D files
+- 🆕 [gpalm/SpecialK](https://github.com/gpalm/SpecialK) — ⭐2 · C++ · ← `SpecialKO/SpecialK` · 
+- · [0takusensei/FiveM-Lore-Friendly-Car-Pack](https://github.com/0takusensei/FiveM-Lore-Friendly-Car-Pack) — ⭐2 · Lua · ← `SpiritsCreations/FiveM-Lore-Friendly-Pack` · A Lore-Friendly Car Pack For FiveM.
+- · [olso/ROP-COMPILER](https://github.com/olso/ROP-COMPILER) — ⭐2 · ? · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- · [rzr-h/Valorant-External-Source](https://github.com/rzr-h/Valorant-External-Source) — ⭐2 · ? · ← `SrSeanMC/Valorant-External-Source` · The valorant source half the p2c community is using <3 boss
+- · [AndnixSH/CheatUnityGames](https://github.com/AndnixSH/CheatUnityGames) — ⭐2 · ? · ← `SsageParuders/CheatUnityGames` · How to Cheat Android Games And How to Anti-Cheat
+- 🆕 [zbx911/CheatUnityGames](https://github.com/zbx911/CheatUnityGames) — ⭐2 · C · ← `SsageParuders/CheatUnityGames` · How to Cheat Android Games And How to Anti-Cheat
+- · [PShocker/CheatUnityGames](https://github.com/PShocker/CheatUnityGames) — ⭐2 · ? · ← `SsageParuders/CheatUnityGames` · How to Cheat Android Games And How to Anti-Cheat
+- 🆕 [mahyarkoy/SteerLite](https://github.com/mahyarkoy/SteerLite) — ⭐2 · C++ · ← `SteerSuite/Release` · Release branch for the SteerSuite crowd simulation project.
+- · [MikaCybertron/UEDumper](https://github.com/MikaCybertron/UEDumper) — ⭐2 · ? · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [clauadv/UEDumper](https://github.com/clauadv/UEDumper) — ⭐2 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- · [Splitx12/UEDumper](https://github.com/Splitx12/UEDumper) — ⭐2 · ? · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- · [ALEHACKsp/ImGui-Loader-Base-With-Animation](https://github.com/ALEHACKsp/ImGui-Loader-Base-With-Animation) — ⭐2 · ? · ← `SuckaSkidding/ImGui-Loader-Base-With-Animation` · This is a ImGui Loader base !
+- · [rizwan3d/icarus](https://github.com/rizwan3d/icarus) — ⭐2 · ? · ← `SunkenInTime/icarus` · Valorant Strategy Creator
+- 🆕 [Peterson047/BLACK-XBERecomp-Linux](https://github.com/Peterson047/BLACK-XBERecomp-Linux) — ⭐2 · C++ · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version Linux port of BLACK (2006) via static recompilation.
+- 🆕 [Dickybulin26/BLACK-XBERecomp-for-linux](https://github.com/Dickybulin26/BLACK-XBERecomp-for-linux) — ⭐2 · C++ · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.
+- · [SyntaxKavindu/PUBG_DMA](https://github.com/SyntaxKavindu/PUBG_DMA) — ⭐2 · ? · ← `TTLH20220429/PUBG_DMA` · PUBG DMA esp cheat source code
+- · [shuimu5418/CS2_External](https://github.com/shuimu5418/CS2_External) — ⭐2 · ? · ← `TKazer/CS2_External` · CS2 external cheat.
+- · [FreeSoTForALL/Sea-of-Cheaters](https://github.com/FreeSoTForALL/Sea-of-Cheaters) — ⭐2 · ? · ← `TempAccountNull/Sea-of-Cheaters` · xD
+- · [UnknownCr1ppl3/TempleWare-External](https://github.com/UnknownCr1ppl3/TempleWare-External) — ⭐2 · ? · ← `TempleDevelopment/TempleWare-External` · TempleWare-External is a open-source CS2 External Cheat written in C++.
+- 🆕 [MacSourcePorts/TheForceEngine](https://github.com/MacSourcePorts/TheForceEngine) — ⭐2 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [Owl66/Physics3D](https://github.com/Owl66/Physics3D) — ⭐2 · C++ · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- 🆕 [0x-FADED/IHHook](https://github.com/0x-FADED/IHHook) — ⭐2 · C++ · ← `TinManTex/IHHook` · 
+- · [ZipfsLaw/IHHook](https://github.com/ZipfsLaw/IHHook) — ⭐2 · ? · ← `TinManTex/IHHook` · 
+- · [Juice-loot-is-pog/mew-client](https://github.com/Juice-loot-is-pog/mew-client) — ⭐2 · ? · ← `Tmzkelly/Client-Base` · A Client Base for Minecraft Bedrock Edition (Windows 10)
+- · [usr2r00t/Red-Rabbit](https://github.com/usr2r00t/Red-Rabbit) — ⭐2 · ? · ← `TotallyNotAHaxxer/Red-Rabbit` · The Red Rabbit project is just what a hacker needs for everyday automation. Red Rabbit unlike most f
+- 🆕 [yeataro/TouchEngineExampleWindows](https://github.com/yeataro/TouchEngineExampleWindows) — ⭐2 · C · ← `TouchDesigner/TouchEngine-Windows` · 
+- 🆕 [krishnancr/ChameleonRT](https://github.com/krishnancr/ChameleonRT) — ⭐2 · C++ · ← `Twinklebear/ChameleonRT` · An example path tracer that runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan/Metal/OSP
+- 🆕 [Loomirr/LOTDK-UE4SS](https://github.com/Loomirr/LOTDK-UE4SS) — ⭐2 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [KeyAuth-Archive/P2C-Client](https://github.com/KeyAuth-Archive/P2C-Client) — ⭐2 · ? · ← `UntitledEntity/P2C-Client` · A simple, P2C Client made in C++
+- 🆕 [Maksym203/PrimalEngine](https://github.com/Maksym203/PrimalEngine) — ⭐2 · C++ · ← `Urii98/SheeeshEngine` · 
+- · [andyvand/dlss-nr-on-vulkan](https://github.com/andyvand/dlss-nr-on-vulkan) — ⭐2 · C · ← `Uzbekunknown/dlss-nr-on-intel` · DLSS 5 Neural Rendering on macOS, Windows, Android and Linux
+- 🆕 [sstokic-tgm/CSGOSimple](https://github.com/sstokic-tgm/CSGOSimple) — ⭐2 · C++ · ← `User1514/CSGOSimple` · A simple, but extensive, base for CS:GO internal hacks
+- 🆕 [frk1/CSGOSimple](https://github.com/frk1/CSGOSimple) — ⭐2 · C++ · ← `User1514/CSGOSimple` · A simple, but extensive, base for CS:GO internal hacks
+- 🆕 [ziracly/VoidCrew](https://github.com/ziracly/VoidCrew) — ⭐2 · C++ · ← `VOTV-MP/Multivoid` · Кооп для Voices of the Void до 4 игроков: форк Multivoid с установщиком в один файл и исправлениями 
+- 🆕 [arigalit/Multivoid](https://github.com/arigalit/Multivoid) — ⭐2 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a standalone C++ DLL layered on UE4.27 that syncs ful
+- 🆕 [huanghuangdaquan-beep/gow-native-pc-optimization](https://github.com/huanghuangdaquan-beep/gow-native-pc-optimization) — ⭐2 · C++ · ← `Vnnc1/gow-native-pc` · Added support for Japanese and Chinese versions. Optimized gameplay issues on low-spec systems. i3 -
+- 🆕 [yisea123/STM32ISP](https://github.com/yisea123/STM32ISP) — ⭐2 · C++ · ← `WIFI-DMX/STM32ISP` · STM32ISP Flash Loader  Microsoft Visual C++ 6.0
+- 🆕 [SgtBilko76/Warzone2100-VR](https://github.com/SgtBilko76/Warzone2100-VR) — ⭐2 · C++ · ← `Warzone2100/warzone2100` · Warzone 2100 VR port for Meta Quest and PICO (standalone, OpenXR, tested on both): tabletop battlefi
+- 🆕 [wahltho/XLua](https://github.com/wahltho/XLua) — ⭐2 · C · ← `X-Plane/XLua` · Ultra-Minimal Lua Plugin for X-Plane
+- 🆕 [jmkeith/XLua](https://github.com/jmkeith/XLua) — ⭐2 · C · ← `X-Plane/XLua` · Ultra-Minimal Lua Plugin for X-Plane
+- · [deanzx06/UFC-3-4-IvyBridge-fix](https://github.com/deanzx06/UFC-3-4-IvyBridge-fix) — ⭐2 · ? · ← `XAndromedaXR/PORTHEON` · EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derive
+- 🆕 [slingblade2047/Trinity](https://github.com/slingblade2047/Trinity) — ⭐2 · C++ · ← `XeTrinityz/Trinity` · An internal mod menu for Crimson Desert (DirectX 12).
+- · [LindaLi113/csapp](https://github.com/LindaLi113/csapp) — ⭐2 · ? · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [weedgirl68/sevin](https://github.com/weedgirl68/sevin) — ⭐2 · ? · ← `YMY1666527646/sven_internal` · Internal cheat/mod for Sven Co-op
+- · [playingoDEERUX/GTIntercherAndroid](https://github.com/playingoDEERUX/GTIntercherAndroid) — ⭐2 · ? · ← `ZTzTopia/GTIntercherAndroid` · GTInternalAndroid + GTLauncherAndroid ?
+- · [Francois284Modz/GTInternalAndroid](https://github.com/Francois284Modz/GTInternalAndroid) — ⭐2 · ? · ← `ZTzTopia/GTInternalAndroid` · Growtopia android modmenu with ImGui
+- 🆕 [0x1c1101/ZathuraDbg](https://github.com/0x1c1101/ZathuraDbg) — ⭐2 · C++ · ← `ZathuraDbg/ZathuraDbg` · An emulation based tool for learning and debugging assembly.
+- · [tailscreatesstuff32/G-Diffuser](https://github.com/tailscreatesstuff32/G-Diffuser) — ⭐2 · ? · ← `Zorkats/G-Diffuser` · Unofficial PC Port of F-Zero X based on the decompilation of inspectredc.
+- · [xfi0/cs2-dumper](https://github.com/xfi0/cs2-dumper) — ⭐2 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [est1mate/cs2-dumper](https://github.com/est1mate/cs2-dumper) — ⭐2 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Calastrophe/cs2-dumper](https://github.com/Calastrophe/cs2-dumper) — ⭐2 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Tonyha7/cs2-dumper](https://github.com/Tonyha7/cs2-dumper) — ⭐2 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Mindula-Dilthushan/purldb](https://github.com/Mindula-Dilthushan/purldb) — ⭐2 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
 - · [thau0x01/aristois-legit](https://github.com/thau0x01/aristois-legit) — ⭐1 · ? · ← `000x0/aristois-legit` · Full project files for aristois, Counter-Strike: Global Offensive cheat.
 - 🆕 [nertigel/dopamine](https://github.com/nertigel/dopamine) — ⭐1 · C++ · ← `000x0/aristois-legit` · Full project files for dopamine, Counter-Strike: Global Offensive cheat.
 - 🆕 [HeiDaShuai666/aristois-legit](https://github.com/HeiDaShuai666/aristois-legit) — ⭐1 · C++ · ← `000x0/aristois-legit` · Full project files for aristois, Counter-Strike: Global Offensive cheat.
@@ -2166,6 +2330,376 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [gustitriprayoga/SOZ-FiveM-Server](https://github.com/gustitriprayoga/SOZ-FiveM-Server) — ⭐1 · ? · ← `SOZ-Faut-etre-Sub/SOZ-FiveM-Server` · SOZ Fivem Server Source Code
 - · [mxtilx/akebi-gc](https://github.com/mxtilx/akebi-gc) — ⭐1 · ? · ← `Sachii123/akebi-gc` · 
 - 🆕 [karellopez/infamous2-port-steam-deck](https://github.com/karellopez/infamous2-port-steam-deck) — ⭐1 · C · ← `SamiEnazi/infamous2-port` · inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC
+- 🆕 [android205/SonyHeadphonesClientXM5](https://github.com/android205/SonyHeadphonesClientXM5) — ⭐1 · C++ · ← `Alpakash/SonyHeadphonesClientXM5` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
+- 🆕 [penkaty/dxvk-remix](https://github.com/penkaty/dxvk-remix) — ⭐1 · C++ · ← `RemixProjGroup/dxvk-remix` · Remix Plus altered for RBR-RTX (Richard Burns Rally). Not the original: see the README on rbr-main.
+- · [ZacFranken/DeDECTive](https://github.com/ZacFranken/DeDECTive) — ⭐1 · ? · ← `SarahRoseLives/DeDECTive` · The DECT Toolkit
+- · [limbo111111/DeDECTive](https://github.com/limbo111111/DeDECTive) — ⭐1 · C++ · ← `SarahRoseLives/DeDECTive` · The DECT Toolkit
+- · [abdo643-HULK/Vulkan-glTF-PBR](https://github.com/abdo643-HULK/Vulkan-glTF-PBR) — ⭐1 · ? · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [jpbruyere/Vulkan-glTF-PBR](https://github.com/jpbruyere/Vulkan-glTF-PBR) — ⭐1 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- · [rdavydov/GTA-V-Internal-Source](https://github.com/rdavydov/GTA-V-Internal-Source) — ⭐1 · ? · ← `Seanghost117/GTA-V-Internal-Source` · A GTA V Internal Mod Menu that uses nano base, updated for 1.48, modified by SeanGhost for public us
+- · [desypher/scully_emotemenu](https://github.com/desypher/scully_emotemenu) — ⭐1 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [Live-Free-Roleplay/scully_emotemenu](https://github.com/Live-Free-Roleplay/scully_emotemenu) — ⭐1 · ? · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [0CyberNetiK0/scully_emotemenu](https://github.com/0CyberNetiK0/scully_emotemenu) — ⭐1 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [kuronekonya/Trickster-Launcher](https://github.com/kuronekonya/Trickster-Launcher) — ⭐1 · C++ · ← `Selennoid/Trickster-Launcher` · Trickster Online game launcher, similar to the OG Splash.exe
+- · [ramyodev/MiniEngine](https://github.com/ramyodev/MiniEngine) — ⭐1 · ? · ← `SemperParatusGithub/MiniEngine` · 
+- · [zmjjrr/Csgo-Full-kernel](https://github.com/zmjjrr/Csgo-Full-kernel) — ⭐1 · C · ← `Sentient111/Csgo-Full-kernel` · csgo external running from kernelmode
+- · [ALEHACKsp/Csgo-Full-kernel](https://github.com/ALEHACKsp/Csgo-Full-kernel) — ⭐1 · ? · ← `Sentient111/Csgo-Full-kernel` · csgo external running from kernelmode
+- · [fengjixuchui/Csgo-Full-kernel](https://github.com/fengjixuchui/Csgo-Full-kernel) — ⭐1 · ? · ← `Sentient111/Csgo-Full-kernel` · csgo external running from kernelmode
+- 🆕 [lciesielski/Csgo-Full-kernel](https://github.com/lciesielski/Csgo-Full-kernel) — ⭐1 · C · ← `Sentient111/Csgo-Full-kernel` · csgo external running from kernelmode
+- · [GuckTubeYT/proton](https://github.com/GuckTubeYT/proton) — ⭐1 · ? · ← `SethRobinson/proton` · Proton SDK: Seth's GL/GLES messy multi-platform C++ game SDK.  Can output to Windows, OS X,  iOS, An
+- · [JeremyFensch/Shamrock](https://github.com/JeremyFensch/Shamrock) — ⭐1 · ? · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [bcommerc/Shamrock](https://github.com/bcommerc/Shamrock) — ⭐1 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [Akos299/Shamrock](https://github.com/Akos299/Shamrock) — ⭐1 · C++ · ← `Shamrock-code/Shamrock` · Shamrock Astrophysics code.      Documentation : https://shamrock-code.github.io/Shamrock/mkdocs/
+- · [gmh5225/CSGO-NIXWARE-CSGO](https://github.com/gmh5225/CSGO-NIXWARE-CSGO) — ⭐1 · ? · ← `Shaxzy/NIXWARE-CSGO` · Source code of Nixware. Cheat doesn't inject for some reason, fix it uself or just paste from it
+- · [connorfrancey/Engine](https://github.com/connorfrancey/Engine) — ⭐1 · ? · ← `Shervanator/Engine` · A basic cross-platform 3D game engine
+- · [danielwhelansb/Engine](https://github.com/danielwhelansb/Engine) — ⭐1 · C · ← `Shervanator/Engine` · A basic cross-platform 3D game engine
+- 🆕 [baewee23/AimAhead](https://github.com/baewee23/AimAhead) — ⭐1 · C++ · ← `ShufflePerson/AimAhead` · The fastest AI powered Aimbot.
+- · [filipas123/OptiScaler-NR-PreSR-MFG](https://github.com/filipas123/OptiScaler-NR-PreSR-MFG) — ⭐1 · ? · ← `ShyVortex/OptiScaler-NR-PreSR-MFG` · OptiScaler fork built for DLSS Unlocked. Neural Rendering (Pre-SR, multipass), plus Multi-Frame Gene
+- 🆕 [o-qn/OptiScaler-NR-PreSR-MFG-LinuxPatches](https://github.com/o-qn/OptiScaler-NR-PreSR-MFG-LinuxPatches) — ⭐1 · C++ · ← `ShyVortex/OptiScaler-NR-PreSR-MFG` · OptiScaler fork built for DLSS Unlocked. Neural Rendering (Pre-SR, multipass), plus Multi-Frame Gene
+- · [wangsheng31/spankerfield](https://github.com/wangsheng31/spankerfield) — ⭐1 · ? · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- 🆕 [Marcus-Rise/spankerfield](https://github.com/Marcus-Rise/spankerfield) — ⭐1 · C++ · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- · [lostwisdom/spankerfield](https://github.com/lostwisdom/spankerfield) — ⭐1 · ? · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- · [Kuwagamon/spankerfield](https://github.com/Kuwagamon/spankerfield) — ⭐1 · ? · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- 🆕 [aleDsz/spankerfield](https://github.com/aleDsz/spankerfield) — ⭐1 · C++ · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- · [HeyItsMicro/Dune](https://github.com/HeyItsMicro/Dune) — ⭐1 · ? · ← `Skittyblock/Dune` · A free, open-source, iOS 13-like dark mode for iOS 11 and 12
+- · [Shade-Zepheri/Dune](https://github.com/Shade-Zepheri/Dune) — ⭐1 · Logos · ← `Skittyblock/Dune` · A free, open-source, macOS Mojave-like dark mode for iOS
+- 🆕 [reddloob/optiscaler-dlss5](https://github.com/reddloob/optiscaler-dlss5) — ⭐1 · C++ · ← `Skynizz/optiscaler-dlss5` · OptiScaler fork: DLSS 5 Neural Rendering, much cheaper and steadier (pre-SR, edit cache, multi-pass)
+- 🆕 [cancan23333/HellForge](https://github.com/cancan23333/HellForge) — ⭐1 · C · ← `SkyeShade/HellForge` · Offline HELLDIVERS 2 with a modding SDK
+- · [LucasLeandro1204/VulkanAutomata](https://github.com/LucasLeandro1204/VulkanAutomata) — ⭐1 · ? · ← `Slackermanz/VulkanAutomata` · Cellular Automata GPU Renderer using the Vulkan API
+- · [RubensZimbres/VulkanAutomata](https://github.com/RubensZimbres/VulkanAutomata) — ⭐1 · ? · ← `Slackermanz/VulkanAutomata` · Cellular Automata GPU Renderer using the Vulkan API
+- 🆕 [qbdl/Scene-Renderer](https://github.com/qbdl/Scene-Renderer) — ⭐1 · C++ · ← `SleepinWei/Scene-Renderer` · a demo of multiple techniques in computer graphics
+- · [skyrim-roleplay/ied-dev](https://github.com/skyrim-roleplay/ied-dev) — ⭐1 · ? · ← `SlavicPotato/ied-dev` · Immersive Equipment Displays
+- · [snowcloudsx/vecelent](https://github.com/snowcloudsx/vecelent) — ⭐1 · ? · ← `SleepyFish-YT/SimpleInjectionClientBase` · big skid
+- · [rodrigohenriques-git/SimpleInjectionClientBase](https://github.com/rodrigohenriques-git/SimpleInjectionClientBase) — ⭐1 · ? · ← `SleepyFish-YT/SimpleInjectionClientBase` · 
+- · [Polokghosh53/Cloud-Native-Hackathon-2021](https://github.com/Polokghosh53/Cloud-Native-Hackathon-2021) — ⭐1 · Python · ← `Snehomoy100/DevTool-API-Cloud-Native-Hackathon-2021` · Using Kubernetes production best policies to run the k8s manifest files through Datree.io to prevent
+- · [https-quantumblockchainai-atlassian-net/adreno-gpu-vulkan-code-sample-framework](https://github.com/https-quantumblockchainai-atlassian-net/adreno-gpu-vulkan-code-sample-framework) — ⭐1 · ? · ← `SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework` · This repository contains a Vulkan Framework designed to enable developers to get up and running quic
+- 🆕 [RodrigoHolztrattner-QuIC/adreno-gpu-vulkan-code-sample-framework](https://github.com/RodrigoHolztrattner-QuIC/adreno-gpu-vulkan-code-sample-framework) — ⭐1 · C++ · ← `SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework` · Qualcomm Vulkan Framework
+- · [sniten/adreno-gpu-opengl-es-code-sample-framework](https://github.com/sniten/adreno-gpu-opengl-es-code-sample-framework) — ⭐1 · ? · ← `SnapdragonGameStudios/adreno-gpu-opengl-es-code-sample-framework` · This repository contains an OpenGL ES Framework designed to enable developers to get up and running 
+- · [Wlain/adreno-gpu-opengl-es-code-sample-framework](https://github.com/Wlain/adreno-gpu-opengl-es-code-sample-framework) — ⭐1 · ? · ← `SnapdragonGameStudios/adreno-gpu-opengl-es-code-sample-framework` · This repository contains an OpenGL ES Framework designed to enable developers to get up and running 
+- · [Ashy3123/Geometry-Dash-Click-Bot](https://github.com/Ashy3123/Geometry-Dash-Click-Bot) — ⭐1 · ? · ← `Snopphin/Geometry-Dash-Click-Bot` · Click Bot in Game
+- · [audazZ7/VCAC](https://github.com/audazZ7/VCAC) — ⭐1 · ? · ← `SoHeil-R/VCAC` · Fivem AntiCheat
+- · [TheWindWa1ker/ApexDMA](https://github.com/TheWindWa1ker/ApexDMA) — ⭐1 · ? · ← `Snoogens101/ApexDMA` · 
+- 🆕 [Arctic-hack/ApexDMA](https://github.com/Arctic-hack/ApexDMA) — ⭐1 · C++ · ← `Snoogens101/ApexDMA` · 
+- · [sasq64/librashader](https://github.com/sasq64/librashader) — ⭐1 · ? · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [jcm93/librashader](https://github.com/jcm93/librashader) — ⭐1 · ? · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [lyaltfyly270-ai/SolidCore_Studios_Police_MDT_with_Dispatch](https://github.com/lyaltfyly270-ai/SolidCore_Studios_Police_MDT_with_Dispatch) — ⭐1 · Lua · ← `SolidCoreStudios/SolidCore_Studios_Police_MDT_with_Dispatch` · SCS MDT & Dispatch is a modern, open-source Mobile Data Terminal and Dispatch system for FiveM. Feat
+- 🆕 [Elixir70/psobbaddonplugin](https://github.com/Elixir70/psobbaddonplugin) — ⭐1 · C++ · ← `Solybum/psobbaddonplugin` · Phantasy Star Online Blue Burst Addon Plugin
+- · [AlonWoof/SADX-Randomizer-AlonTweaks](https://github.com/AlonWoof/SADX-Randomizer-AlonTweaks) — ⭐1 · C++ · ← `Sora-yx/SADX-Randomizer` · Randomizer for SADX - AlonWoof's Tweaks
+- · [aglab2/SADX-Randomizer](https://github.com/aglab2/SADX-Randomizer) — ⭐1 · C++ · ← `Sora-yx/SADX-Randomizer` · Randomizer for SADX
+- 🆕 [Aemony/SKIF](https://github.com/Aemony/SKIF) — ⭐1 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- 🆕 [Kaldaien/SKIF](https://github.com/Kaldaien/SKIF) — ⭐1 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. Pretty to look at, but could really use a brain.
+- 🆕 [igromanru/BFV-SimpleCheat](https://github.com/igromanru/BFV-SimpleCheat) — ⭐1 · C++ · ← `Speedi13/BFV-SimpleCheat` · Simple bfv internal cheat
+- 🆕 [HungryManticore/speedbreaker](https://github.com/HungryManticore/speedbreaker) — ⭐1 · C++ · ← `SpeedBreakerProject/speedbreaker` · Cops in quick race
+- · [marekbujko/speedbreaker](https://github.com/marekbujko/speedbreaker) — ⭐1 · ? · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- · [SOHAM4884/speedbreaker](https://github.com/SOHAM4884/speedbreaker) — ⭐1 · ? · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- · [The412Banner/SpecialK](https://github.com/The412Banner/SpecialK) — ⭐1 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [ifzzz1337/SpecialK](https://github.com/ifzzz1337/SpecialK) — ⭐1 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [Aemony/SpecialK](https://github.com/Aemony/SpecialK) — ⭐1 · Shell · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [Elacesro49178/SpecialK](https://github.com/Elacesro49178/SpecialK) — ⭐1 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [JARVIS-AI/SpecialK](https://github.com/JARVIS-AI/SpecialK) — ⭐1 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [clayne/SpecialK](https://github.com/clayne/SpecialK) — ⭐1 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [WallSoGB/SpecialK](https://github.com/WallSoGB/SpecialK) — ⭐1 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [ulubey4242/External-Cheat-Rust](https://github.com/ulubey4242/External-Cheat-Rust) — ⭐1 · ? · ← `Splitx12/External-Cheat-Rust` · 
+- · [R3Z-D3V/Lore_Friendly_Pack](https://github.com/R3Z-D3V/Lore_Friendly_Pack) — ⭐1 · Lua · ← `SpiritsCreations/FiveM-Lore-Friendly-Pack` · A library of Lore Friendly Car's you can fork or download for your FiveM Server!
+- · [wobozkyng/FiveM-Lore-Friendly-Pack](https://github.com/wobozkyng/FiveM-Lore-Friendly-Pack) — ⭐1 · Lua · ← `SpiritsCreations/FiveM-Lore-Friendly-Pack` · A library of Lore Friendly Car's you can fork or download for your FiveM Server!
+- · [LordDarthSidous/FiveM-Lore-Friendly-Pack](https://github.com/LordDarthSidous/FiveM-Lore-Friendly-Pack) — ⭐1 · ? · ← `SpiritsCreations/FiveM-Lore-Friendly-Pack` · A library of Lore Friendly Car's you can fork or download for your FiveM Server!
+- · [shonker/External-Dayz-Cheat](https://github.com/shonker/External-Dayz-Cheat) — ⭐1 · ? · ← `Splitx12/External-Dayz-Cheat` · Simple External Cheat For Dayz
+- · [Killbokx/ROP-COMPILER](https://github.com/Killbokx/ROP-COMPILER) — ⭐1 · ? · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- · [chiliwily/ROP-COMPILER](https://github.com/chiliwily/ROP-COMPILER) — ⭐1 · ? · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- · [ezhangle/ROP-COMPILER](https://github.com/ezhangle/ROP-COMPILER) — ⭐1 · ? · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- · [Project-x64/Valorant-External-Source](https://github.com/Project-x64/Valorant-External-Source) — ⭐1 · ? · ← `SrSeanMC/Valorant-External-Source` · The valorant source half the p2c community is using <3 boss
+- · [c01ns/CheatUnityGames](https://github.com/c01ns/CheatUnityGames) — ⭐1 · ? · ← `SsageParuders/CheatUnityGames` · How to Cheat Android Games And How to Anti-Cheat
+- · [hujianglang/dcmbrowser](https://github.com/hujianglang/dcmbrowser) — ⭐1 · ? · ← `StafaH/dcmbrowser` · Lightweight DICOM file browser, preview, and manager
+- · [TuxedoDeveloper/UEDumper](https://github.com/TuxedoDeveloper/UEDumper) — ⭐1 · ? · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [ReDevCafe/FLI-Dumper](https://github.com/ReDevCafe/FLI-Dumper) — ⭐1 · C++ · ← `Spuckwaffel/UEDumper` · Fantasy Life Dumper for FLI-API
+- 🆕 [FlutterGenerator/UEDumper](https://github.com/FlutterGenerator/UEDumper) — ⭐1 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [asineth0/UEDumper](https://github.com/asineth0/UEDumper) — ⭐1 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- · [star240/UEDumper](https://github.com/star240/UEDumper) — ⭐1 · ? · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- · [x4317350/UEDumper](https://github.com/x4317350/UEDumper) — ⭐1 · ? · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- · [OnlyXiuRe/UEDumper](https://github.com/OnlyXiuRe/UEDumper) — ⭐1 · ? · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [dalion971/UEDumper](https://github.com/dalion971/UEDumper) — ⭐1 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [MY-Git-Li/UEDumper](https://github.com/MY-Git-Li/UEDumper) — ⭐1 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- · [NesurChen/UEDumper](https://github.com/NesurChen/UEDumper) — ⭐1 · ? · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.2
+- · [Nyakudev/UEDumper](https://github.com/Nyakudev/UEDumper) — ⭐1 · ? · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- 🆕 [wbaby/UEDumper](https://github.com/wbaby/UEDumper) — ⭐1 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- · [gmh5225/UE-UEDumper-5](https://github.com/gmh5225/UE-UEDumper-5) — ⭐1 · ? · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- 🆕 [GLX-ILLUSION/UEDumper](https://github.com/GLX-ILLUSION/UEDumper) — ⭐1 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- 🆕 [CG-F16-27-Rutgers/steersuite-rutgers](https://github.com/CG-F16-27-Rutgers/steersuite-rutgers) — ⭐1 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- · [java66liu/SR-Loom](https://github.com/java66liu/SR-Loom) — ⭐1 · ? · ← `Stereopticon-Org/StereoLoom` · System-tray app that weaves stereo 3D onto Simulated Reality displays (Samsung Odyssey 3D, Acer Spat
+- · [Pandapip1/sk_gpu](https://github.com/Pandapip1/sk_gpu) — ⭐1 · ? · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- · [seanpm2001/StereoKit_GPU](https://github.com/seanpm2001/StereoKit_GPU) — ⭐1 · ? · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- · [BloodSharp/Stealth-Remastered](https://github.com/BloodSharp/Stealth-Remastered) — ⭐1 · ? · ← `Stickey21/Stealth-Remastered` · Open Source SA:MP Cheat
+- 🆕 [dxre/Overwatch-Aimbot](https://github.com/dxre/Overwatch-Aimbot) — ⭐1 · C++ · ← `Sthephanfelix/Overwatch-Aimbot` ·  well known software sanguo's sourcecode
+- · [lucienlmy/InteriorsV-ScriptHookV](https://github.com/lucienlmy/InteriorsV-ScriptHookV) — ⭐1 · ? · ← `SuleMareVientu/InteriorsV-ScriptHookV` · GTA:V ASI Script that aims to be an open-source replacement for "Open All Interiors" (SP only). Requ
+- · [asenyeroao-ct/sunone_aimbot_cpp](https://github.com/asenyeroao-ct/sunone_aimbot_cpp) — ⭐1 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [zwy5001/sunone_aimbot_cpp](https://github.com/zwy5001/sunone_aimbot_cpp) — ⭐1 · ? · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [lauralex/rainbow-external](https://github.com/lauralex/rainbow-external) — ⭐1 · ? · ← `SurgeGotTappedAgain/rainbow-external` · Completely avoiding decrpytion by moving live register values into codecaves, this base will help an
+- · [zlomus1/Project-Vex](https://github.com/zlomus1/Project-Vex) — ⭐1 · ? · ← `Synix6666/Project-Vex` · 
+- · [leecloudvictor/ps5-PSXS5](https://github.com/leecloudvictor/ps5-PSXS5) — ⭐1 · ? · ← `SynoPiia/PSXS5` · PSXS5 (PlayStation X Super 5): a PlayStation 1 emulator running natively on jailbroken PS5, based on
+- · [phoneixdevv/Arbit-Cheats-Rust-External](https://github.com/phoneixdevv/Arbit-Cheats-Rust-External) — ⭐1 · ? · ← `T1mJka/Arbit-Cheats-Rust-External` · Rust Cheat Simple External
+- · [ulubey4242/Arbit-Cheats-Rust-External](https://github.com/ulubey4242/Arbit-Cheats-Rust-External) — ⭐1 · ? · ← `T1mJka/Arbit-Cheats-Rust-External` · Rust Cheat Simple External
+- 🆕 [floriandotorg/SCDA-XBERecomp-Browser](https://github.com/floriandotorg/SCDA-XBERecomp-Browser) — ⭐1 · C++ · ← `TGP482/SCDA-XBERecomp` · An unofficial original Xbox version browser port of Splinter Cell: Double Agent via static recompila
+- · [Matsuko9/TF2](https://github.com/Matsuko9/TF2) — ⭐1 · ? · ← `TF2-Engine/TF2` · An Open Source Deep Learning Inference Engine Based on FPGA
+- 🆕 [filthydrawings/BLACK-XBERecomp-Rebalanced](https://github.com/filthydrawings/BLACK-XBERecomp-Rebalanced) — ⭐1 · C++ · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.
+- · [Beakman123/BLACK-XBERecomp](https://github.com/Beakman123/BLACK-XBERecomp) — ⭐1 · ? · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.
+- 🆕 [falk/black-nx](https://github.com/falk/black-nx) — ⭐1 · C++ · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version Switch port of BLACK (2006) via static recompilation and decompi
+- · [YMY1666527646/PUBG_DMA](https://github.com/YMY1666527646/PUBG_DMA) — ⭐1 · ? · ← `TTLH20220429/PUBG_DMA` · PUBG DMA esp cheat source code
+- · [mrodiduger/gpu-fluid-sim](https://github.com/mrodiduger/gpu-fluid-sim) — ⭐1 · HTML · ← `Ta1sty/GPUC-SPH` · 
+- 🆕 [Lafun-code/CS2_External](https://github.com/Lafun-code/CS2_External) — ⭐1 · C++ · ← `TKazer/CS2_External` · Offsets Updated
+- 🆕 [crueleva1/CS2_External](https://github.com/crueleva1/CS2_External) — ⭐1 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- 🆕 [WeeklyClock/AimStarCS2](https://github.com/WeeklyClock/AimStarCS2) — ⭐1 · C++ · ← `TKazer/CS2_External` · External Cheat for CS2
+- · [BegleitPanzer/AimStarCS2](https://github.com/BegleitPanzer/AimStarCS2) — ⭐1 · ? · ← `TKazer/CS2_External` · External Cheat for CS2
+- · [z0d0dOr/CS2_External](https://github.com/z0d0dOr/CS2_External) — ⭐1 · ? · ← `TKazer/CS2_External` · CS2 external cheat.
+- · [Zaelious/Imperial-Overwatch-aimbot](https://github.com/Zaelious/Imperial-Overwatch-aimbot) — ⭐1 · ? · ← `TalkItNextTime/Imperial-Overwatch-aimbot` · Basic Overwatch aimbot using interception. Was called imperial in CN.For learning purpose only, usin
+- 🆕 [Krissswithak/Aether3D](https://github.com/Krissswithak/Aether3D) — ⭐1 · C · ← `Team-X3D/BlitzX3D` · A fork of BlitzX3D
+- 🆕 [thompsonkeymoni9-a11y/CloakV4](https://github.com/thompsonkeymoni9-a11y/CloakV4) — ⭐1 · C++ · ← `TeamAcedia/CloakV4` · Luanti's most advanced cheat client
+- 🆕 [zontik-13cards/CloakV4-for-android](https://github.com/zontik-13cards/CloakV4-for-android) — ⭐1 · C++ · ← `TeamAcedia/CloakV4` · Android client for CLOAK V4
+- · [Layomx/Yakumo](https://github.com/Layomx/Yakumo) — ⭐1 · ? · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- 🆕 [Kameziro/YakumoWeb](https://github.com/Kameziro/YakumoWeb) — ⭐1 · C++ · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- · [vladimirvalcourt/esp-hack](https://github.com/vladimirvalcourt/esp-hack) — ⭐1 · ? · ← `Teapot174/ESP-HACK` · Open Source ESP32 Project for Pentesting.
+- · [dmulxw/esp-hack](https://github.com/dmulxw/esp-hack) — ⭐1 · ? · ← `Teapot174/ESP-HACK` · Open Source ESP32 Project for Pentesting.
+- 🆕 [rgomez31UAQ/ESP-HACK_Gadget-PCB](https://github.com/rgomez31UAQ/ESP-HACK_Gadget-PCB) — ⭐1 · C++ · ← `Teapot174/ESP-HACK` · Proyecto ESP32 de código abierto para pentesting. 
+- · [MarauTech/ESP-HACK](https://github.com/MarauTech/ESP-HACK) — ⭐1 · ? · ← `Teapot174/ESP-HACK` · ESP32 Firmware for Pentesting.
+- · [Kuwagamon/ninja-bf3](https://github.com/Kuwagamon/ninja-bf3) — ⭐1 · ? · ← `TehMyer/ninja-bf3` · Battlefield 3 cheats made for NiNJA in 2019. https://youtu.be/5LSFO8ogk28
+- · [CHAOS1234567890/SLA-Cheeto](https://github.com/CHAOS1234567890/SLA-Cheeto) — ⭐1 · ? · ← `Taiga74164/SLA-Cheeto` · Solo Leveling:ARISE Cheat
+- · [dorsaid12/SLA-Cheeto](https://github.com/dorsaid12/SLA-Cheeto) — ⭐1 · ? · ← `Taiga74164/SLA-Cheeto` · Solo Leveling:ARISE Cheat
+- · [JimmyJones97/lily](https://github.com/JimmyJones97/lily) — ⭐1 · ? · ← `TempAccountNull/lily` · 
+- 🆕 [user23333/lily](https://github.com/user23333/lily) — ⭐1 · C++ · ← `TempAccountNull/lily` · 
+- · [Tonyha7/TempleWare-Legacy](https://github.com/Tonyha7/TempleWare-Legacy) — ⭐1 · ? · ← `TempleDevelopment/TempleWare-Public` · TempleWare Legacy is a free C++-based internal cheat for Counter-Strike 2.
+- · [wowpanda/vRP_VehicleScrap](https://github.com/wowpanda/vRP_VehicleScrap) — ⭐1 · Lua · ← `TerbSEC/vRP_VehicleScrap` · Scrap your Vehicle!
+- · [sniten/loli_profiler](https://github.com/sniten/loli_profiler) — ⭐1 · ? · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [dora2319/loli_profiler](https://github.com/dora2319/loli_profiler) — ⭐1 · ? · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [nedma/loli_profiler](https://github.com/nedma/loli_profiler) — ⭐1 · ? · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [sfhawx/loli_profiler](https://github.com/sfhawx/loli_profiler) — ⭐1 · ? · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [habbyge/loli_profiler](https://github.com/habbyge/loli_profiler) — ⭐1 · ? · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- 🆕 [jt87/DKR-R_Mac_App-1.0.4-](https://github.com/jt87/DKR-R_Mac_App-1.0.4-) — ⭐1 · C++ · ← `ThatGuyMcd/DKR-R` · Unofficial macOS build of DKR-R (Diddy Kong Racing Recompiled) for Apple Silicon. Signed and notariz
+- · [andihsv/Hazel1HourGame](https://github.com/andihsv/Hazel1HourGame) — ⭐1 · ? · ← `TheCherno/Hazel1HourGame` · Flappy Bird clone made in a couple of hours for a video using a very primitive version of Hazel.
+- 🆕 [ReznorsRevenge1/toost](https://github.com/ReznorsRevenge1/toost) — ⭐1 · C++ · ← `TheGreatRambler/toost` · Fork of TheGreatRambler's course viewer for Super Mario Maker 2, with basic editing capabilities for
+- 🆕 [mslinklater/8BitAnalysers](https://github.com/mslinklater/8BitAnalysers) — ⭐1 · C++ · ← `TheGoodDoktor/8BitAnalysers` · 
+- · [elliotttate/TheForceEngine](https://github.com/elliotttate/TheForceEngine) — ⭐1 · ? · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [Rinnegatamante/TheForceEngine](https://github.com/Rinnegatamante/TheForceEngine) — ⭐1 · ? · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [apancik/TheForceEngine](https://github.com/apancik/TheForceEngine) — ⭐1 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [JakeSmarter/TheForceEngine](https://github.com/JakeSmarter/TheForceEngine) — ⭐1 · C++ · ← `TheForceEngine/TheForceEngine` · A modern “Jedi Engine” replacement supporting ”STAR WARS: Dark Forces”, mods, and in the future ”Out
+- 🆕 [philberty/TheForceEngine](https://github.com/philberty/TheForceEngine) — ⭐1 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [ExtraDrowsy/TheForceEngine](https://github.com/ExtraDrowsy/TheForceEngine) — ⭐1 · ? · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, Outlaws and the mods.
+- 🆕 [amedrii/TRLAU-menu-hook](https://github.com/amedrii/TRLAU-menu-hook) — ⭐1 · C++ · ← `TheIndra55/TRLAU-menu-hook` · Reverse engineering, menu and patches for Tomb Raider Anniversary, Legend and Underworld.
+- 🆕 [igrbn/TRLAU-menu-hook](https://github.com/igrbn/TRLAU-menu-hook) — ⭐1 · C++ · ← `TheIndra55/TRLAU-menu-hook` · Reverse engineering, menu and patches for Tomb Raider Anniversary, Legend and Underworld.
+- · [aman-11111/TRAE-menu-hook](https://github.com/aman-11111/TRAE-menu-hook) — ⭐1 · ? · ← `TheIndra55/TRLAU-menu-hook` · Reverse engineering, menu and patches for Tomb Raider Anniversary, Legend and Underworld.
+- · [fredwoot/fivem-burglary](https://github.com/fredwoot/fivem-burglary) — ⭐1 · ? · ← `TheIndra55/fivem-burglary` · A burglary script for FiveM which allows players to burglar houses and steal items.
+- · [Sydres/fivem-burglary](https://github.com/Sydres/fivem-burglary) — ⭐1 · ? · ← `TheIndra55/fivem-burglary` · A burglary script for FiveM which allows players to burglar houses and steal items.
+- 🆕 [kurogedelic/Cranked_Libretro](https://github.com/kurogedelic/Cranked_Libretro) — ⭐1 · C++ · ← `TheLogicMaster/Cranked` · Cranked for RetroArch Mod
+- · [quentin452/Glory](https://github.com/quentin452/Glory) — ⭐1 · ? · ← `TheMadDodger/Glory` · Glory is a modular Game Engine currently in development.
+- · [sierra-zero/Physics3D](https://github.com/sierra-zero/Physics3D) — ⭐1 · ? · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- · [glumes/Physics3D](https://github.com/glumes/Physics3D) — ⭐1 · ? · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- 🆕 [NightsTimeZ/StellaSora-Tool](https://github.com/NightsTimeZ/StellaSora-Tool) — ⭐1 · C · ← `TheReVeaLz/StellaSora-Tool` · Stella Sora Cheat
+- · [TheWindWa1ker/CrossfireManager](https://github.com/TheWindWa1ker/CrossfireManager) — ⭐1 · ? · ← `TheRyoSaeba/CrossfireManager` · DMA Cheat for Crossfire
+- · [kiwimodz/RouLetteVshMenu](https://github.com/kiwimodz/RouLetteVshMenu) — ⭐1 · C++ · ← `TheRouletteBoi/RouLetteVshMenu` ·  Playstation 3 VSH Menu
+- · [rust-alert/vxl-renderer](https://github.com/rust-alert/vxl-renderer) — ⭐1 · ? · ← `ThomasSneddon/vxl-renderer` · 使用Direct3D12渲染vxl
+- 🆕 [PeterZs/ThunderLoom](https://github.com/PeterZs/ThunderLoom) — ⭐1 · C++ · ← `ThunderLoom/ThunderLoom` · A physically based shader for woven cloth
+- · [Virus18sp/TigoAntiCheat](https://github.com/Virus18sp/TigoAntiCheat) — ⭐1 · ? · ← `ThymonA/TigoAntiCheat` · This is an anti cheat made by Tigo for FiveM, this resource makes cheating on FiveM a lot harder.
+- · [yagizher/TigoAntiCheat](https://github.com/yagizher/TigoAntiCheat) — ⭐1 · Lua · ← `ThymonA/TigoAntiCheat` · This is an anti cheat made by Tigo for FiveM, this resource makes cheating on FiveM a lot harder.
+- · [xenonallstar/TigoAntiCheat](https://github.com/xenonallstar/TigoAntiCheat) — ⭐1 · ? · ← `ThymonA/TigoAntiCheat` · This is an anti cheat made by Tigo for FiveM, this resource makes cheating on FiveM a lot harder.
+- · [timnboys/TigoAntiCheat](https://github.com/timnboys/TigoAntiCheat) — ⭐1 · Lua · ← `ThymonA/TigoAntiCheat` · This is an anti cheat made by Tigo for FiveM, this resource makes cheating on FiveM a lot harder.
+- · [wowpanda/TigoAntiCheat](https://github.com/wowpanda/TigoAntiCheat) — ⭐1 · ? · ← `ThymonA/TigoAntiCheat` · This is an anti cheat made by Tigo for FiveM, this resource makes cheating on FiveM a lot harder.
+- 🆕 [DoktorJ0nes/Snowrunner-VR](https://github.com/DoktorJ0nes/Snowrunner-VR) — ⭐1 · C++ · ← `Timguin-87/Snowrunner-VR` · A VR mod for the game Snowrunner.
+- · [ky-Forked/TFDHelper-Flectorite](https://github.com/ky-Forked/TFDHelper-Flectorite) — ⭐1 · ? · ← `Tivmo/TFDHelper-Flectorite` · Renaming of DescendantInternal to cause less confusion, seeing as this verison uses a different rend
+- · [ethaniccc/Client-Base](https://github.com/ethaniccc/Client-Base) — ⭐1 · ? · ← `Tmzkelly/Client-Base` · A Client Base for Minecraft Bedrock Edition (Windows 10)
+- · [PixelClear/HIPRT-Path-Tracer](https://github.com/PixelClear/HIPRT-Path-Tracer) — ⭐1 · ? · ← `TomClabault/HIPRT-Path-Tracer` · A hobby unbiased & physically-based GPU HIPRT (C++/HIP) interactive path tracer
+- · [cyb3rhex/Red-Rabbit](https://github.com/cyb3rhex/Red-Rabbit) — ⭐1 · ? · ← `TotallyNotAHaxxer/Red-Rabbit` · The Red Rabbit project is just what a hacker needs for everyday automation. Red Rabbit unlike most f
+- · [oakkaya/Red-Rabbit](https://github.com/oakkaya/Red-Rabbit) — ⭐1 · ? · ← `TotallyNotAHaxxer/Red-Rabbit` · The Red Rabbit project is just what a hacker needs for everyday automation. Red Rabbit unlike most f
+- · [decay88/Red-Rabbit-V5](https://github.com/decay88/Red-Rabbit-V5) — ⭐1 · ? · ← `TotallyNotAHaxxer/Red-Rabbit` · Red-Rabbit is a ethical/unethical hacking platform to give people exactly what they need to understa
+- · [aloshai/SeaOfChoros](https://github.com/aloshai/SeaOfChoros) — ⭐1 · ? · ← `ToxSylph/SeaOfChoros` · Sea Of Thieves Utility
+- · [Scullyy/luxart-vehicle-control-fleet](https://github.com/Scullyy/luxart-vehicle-control-fleet) — ⭐1 · Lua · ← `TrevorBarns/luxart-vehicle-control-fleet` · A siren / (non-els) emergency lights controller for FiveM. 
+- · [Live-Free-Roleplay/luxart-vehicle-control-fleet](https://github.com/Live-Free-Roleplay/luxart-vehicle-control-fleet) — ⭐1 · ? · ← `TrevorBarns/luxart-vehicle-control-fleet` · A siren / (non-els) emergency lights controller for FiveM. 
+- 🆕 [lucienlmy/BigBaseV2-fix](https://github.com/lucienlmy/BigBaseV2-fix) — ⭐1 · C++ · ← `TupoyeMenu/BigBaseV2-fix` · BigBaseV2 updated for GTA 5 Legacy 1.0.3725.0 and GTA 5 Enhanced 1.0.1013.20 (1.72). Fucking useless
+- 🆕 [DigitalMagic-909/ms2000r-emu](https://github.com/DigitalMagic-909/ms2000r-emu) — ⭐1 · C++ · ← `Tuth/ms2000r-emu` · KORG MS2000R hardware emulator (H8S/2350 + DSP56362): standalone and VST3. (MacOS x64 test)
+- · [simon-mcevoy/ms2000r-emu-8voice](https://github.com/simon-mcevoy/ms2000r-emu-8voice) — ⭐1 · ? · ← `Tuth/ms2000r-emu` · KORG MS2000R hardware emulator (H8S/2350 + DSP56362): standalone and VST3. Bring your own firmware.
+- 🆕 [jorgevazquez/ms2000r-emu](https://github.com/jorgevazquez/ms2000r-emu) — ⭐1 · C++ · ← `Tuth/ms2000r-emu` · KORG MS2000R hardware emulator (H8S/2350 + DSP56362): standalone and VST3. Bring your own firmware.
+- · [luginf/ms2000r-emu](https://github.com/luginf/ms2000r-emu) — ⭐1 · ? · ← `Tuth/ms2000r-emu` · KORG MS2000R hardware emulator (H8S/2350 + DSP56362): standalone and VST3. Bring your own firmware.
+- 🆕 [manfromfms/BingoForever](https://github.com/manfromfms/BingoForever) — ⭐1 · C++ · ← `TwinkieTweaks/TwinkieForever` · Fork of Twinkie for TrackMania Forever with Bingo game mode
+- 🆕 [RexBluefox/Twinkie](https://github.com/RexBluefox/Twinkie) — ⭐1 · C++ · ← `TwinkieTweaks/TwinkieForever` · QOL tools for TrackMania Forever.
+- · [yyf0202/dxr-ao-bake](https://github.com/yyf0202/dxr-ao-bake) — ⭐1 · ? · ← `Twinklebear/dxr-ao-bake` · A demo of ambient occlusion map baking using DXR
+- · [DBauer15/ChameleonRT](https://github.com/DBauer15/ChameleonRT) — ⭐1 · ? · ← `Twinklebear/ChameleonRT` · An example path tracer that runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan/Metal/OSP
+- · [jianlongf/ChameleonRT](https://github.com/jianlongf/ChameleonRT) — ⭐1 · ? · ← `Twinklebear/ChameleonRT` · An example path tracer that runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan/Metal/OSP
+- · [LuisEnriqueCabelloBlanco/MailToAtlantis](https://github.com/LuisEnriqueCabelloBlanco/MailToAtlantis) — ⭐1 · C++ · ← `UCM-FDI-DISIA/FuMonoStudios` · 
+- 🆕 [anno-mods/anno117-game-connector](https://github.com/anno-mods/anno117-game-connector) — ⭐1 · C++ · ← `UbisoftMainzAnno/anno117_pipe_example` · Anno 117 - Game Connector
+- · [kiiye9697/USTC_CG_24](https://github.com/kiiye9697/USTC_CG_24) — ⭐1 · ? · ← `USTC-CG/USTC_CG_24` · study CG for further study
+- · [flyhex/Utopia](https://github.com/flyhex/Utopia) — ⭐1 · ? · ← `Ubpa/Utopia` · Utopia Game Engine 无境游戏引擎
+- · [oreganolaborant/UltimateMenu](https://github.com/oreganolaborant/UltimateMenu) — ⭐1 · Lua · ← `UltimateMenu/UltimateMenu` · A powerful menu script featuring advanced recovery options, money tools, a Heist Editor, and much mo
+- · [vonsilke/UltimateMenu](https://github.com/vonsilke/UltimateMenu) — ⭐1 · ? · ← `UltimateMenu/UltimateMenu` · Ultimate Menu Is A Menu Script That Have Great Unlocks / Heists Editor And Money Options That Suppor
+- · [igromanru/CS2-Internal_beck123x](https://github.com/igromanru/CS2-Internal_beck123x) — ⭐1 · ? · ← `UnknownCr1ppl3/CS2-Internal` · 
+- 🆕 [a01086485919-dot/RE-UE4SS](https://github.com/a01086485919-dot/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [Tomkrier/RE-UE4SS](https://github.com/Tomkrier/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [ocristopfer/RE-UE4SS](https://github.com/ocristopfer/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [PACW2F/RE-UE4SS](https://github.com/PACW2F/RE-UE4SS) — ⭐1 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [STEVEN-BAUER/RE-UE4SS](https://github.com/STEVEN-BAUER/RE-UE4SS) — ⭐1 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [Huarch/RE-UE4SS](https://github.com/Huarch/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [BlockFrank/RE-UE4SS](https://github.com/BlockFrank/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [tc-imba/RE-UE4SS](https://github.com/tc-imba/RE-UE4SS) — ⭐1 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [chen113323/RE-UE4SS](https://github.com/chen113323/RE-UE4SS) — ⭐1 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [SSyl/RE-UE4SS](https://github.com/SSyl/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [atenfyr/RE-UE4SS](https://github.com/atenfyr/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [xMathayus/RE-UE4SS](https://github.com/xMathayus/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [xADDBx/RE-UE4SS](https://github.com/xADDBx/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [Playmore-ModdingConcepts/PM-UE4SS](https://github.com/Playmore-ModdingConcepts/PM-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities (*R
+- 🆕 [BlackRosePetals/RE-UE4SS](https://github.com/BlackRosePetals/RE-UE4SS) — ⭐1 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [Nou4r/Dogshit-pasted-loader](https://github.com/Nou4r/Dogshit-pasted-loader) — ⭐1 · ? · ← `Updating1337/Dogshit-pasted-injector` · i didnt make any of this and leaking it due to that fact that this was traded for my source code
+- · [xdavido/UnhookedEngine.v2](https://github.com/xdavido/UnhookedEngine.v2) — ⭐1 · C++ · ← `Urii98/SheeeshEngine` · Unhooked Engine V2 is the "Engine Development" subject project for the CITM Bachelor's degree in Vid
+- 🆕 [IBSilver/Primal_Engine](https://github.com/IBSilver/Primal_Engine) — ⭐1 · C++ · ← `Urii98/SheeeshEngine` · 
+- · [Paimonshen/dlss-nr-on-intel](https://github.com/Paimonshen/dlss-nr-on-intel) — ⭐1 · Python · ← `Uzbekunknown/dlss-nr-on-intel` · DLSS 5 Neural Rendering on an Intel Xe2 iGPU: an independent reimplementation of the inference pass,
+- · [alexandru2882/dlss-nr-on-intel](https://github.com/alexandru2882/dlss-nr-on-intel) — ⭐1 · ? · ← `Uzbekunknown/dlss-nr-on-intel` · DLSS 5 Neural Rendering on an Intel Xe2 iGPU: an independent reimplementation of the inference pass,
+- 🆕 [HadesW/CSGOSimple](https://github.com/HadesW/CSGOSimple) — ⭐1 · C++ · ← `User1514/CSGOSimple` · A simple base for CS:GO internal hacks
+- 🆕 [ericek111/CSGOSimple](https://github.com/ericek111/CSGOSimple) — ⭐1 · C++ · ← `User1514/CSGOSimple` · A simple base for CS:GO internal hacks
+- 🆕 [RezWaki/CSGOSimple](https://github.com/RezWaki/CSGOSimple) — ⭐1 · C++ · ← `User1514/CSGOSimple` · A simple base for CS:GO internal hacks
+- 🆕 [ironmask/CSGOSimple](https://github.com/ironmask/CSGOSimple) — ⭐1 · C++ · ← `User1514/CSGOSimple` · A simple base for CS:GO internal hacks
+- 🆕 [skrrtskrrt/CSGOSimple](https://github.com/skrrtskrrt/CSGOSimple) — ⭐1 · C++ · ← `User1514/CSGOSimple` · A simple, but extensive, base for CS:GO internal hacks
+- · [BigFaceCat2017/R5reloaded-Apex-cheat](https://github.com/BigFaceCat2017/R5reloaded-Apex-cheat) — ⭐1 · ? · ← `VENDETO/R5reloaded-Apex-cheat` · 
+- 🆕 [iFeelLikeChicken2Nite/bioshock-trilogy-vr-experimental](https://github.com/iFeelLikeChicken2Nite/bioshock-trilogy-vr-experimental) — ⭐1 · C++ · ← `VR-Stereo-Hub/bioshock-trilogy-vr` · Experimental additions and fixes for the native VR mod for BioShock Remastered
+- 🆕 [felixgoff/Multivoid](https://github.com/felixgoff/Multivoid) — ⭐1 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [Kit1112/Multivoid](https://github.com/Kit1112/Multivoid) — ⭐1 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [Davidstron23/crashott-dx12](https://github.com/Davidstron23/crashott-dx12) — ⭐1 · C++ · ← `VitoMiguelF/crashott-pc` · Crash of the Titans (Xbox 360) statically recompiled for Windows: DLSS/FSR, PC controls, PT-BR, subt
+- · [PlugNChug/MK8-online](https://github.com/PlugNChug/MK8-online) — ⭐1 · ? · ← `Vnnc1/MK8-online` · 
+- · [Vyon/SpotlightUI](https://github.com/Vyon/SpotlightUI) — ⭐1 · ? · ← `Vvshenok/SpotlightUI` · SpotlightUI is an open-source guided focus module that gives you the ability to quickly create tutor
+- 🆕 [BitRoit/WatchersOfTheVoid2](https://github.com/BitRoit/WatchersOfTheVoid2) — ⭐1 · C++ · ← `ElvardFIC/WatchersOfTheVoid` · Fixes for the Watchers of the Void by ElvardFIC and AquaFishhh
+- 🆕 [JakeeeD/Fortnite-External-Cheat-Leak](https://github.com/JakeeeD/Fortnite-External-Cheat-Leak) — ⭐1 · C++ · ← `Waihbe/Fortnite-External-Cheat-Leak` · 
+- · [D3VTOOLS/Fortnite-External-Cheat-Leak](https://github.com/D3VTOOLS/Fortnite-External-Cheat-Leak) — ⭐1 · ? · ← `Waihbe/Fortnite-External-Cheat-Leak` · 
+- 🆕 [KaidhooMeen/Fortnite-External-Cheat-Leak](https://github.com/KaidhooMeen/Fortnite-External-Cheat-Leak) — ⭐1 · C++ · ← `Waihbe/Fortnite-External-Cheat-Leak` · 
+- 🆕 [JakeeeD/Fortnite-Cheat-LEAK](https://github.com/JakeeeD/Fortnite-Cheat-LEAK) — ⭐1 · C++ · ← `Waihbe/Fortnite-Cheat-LEAK` · leak of fortnite cheat
+- 🆕 [KaidhooMeen/Fortnite-Cheat-LEAK](https://github.com/KaidhooMeen/Fortnite-Cheat-LEAK) — ⭐1 · C++ · ← `Waihbe/Fortnite-Cheat-LEAK` · leak of fortnite cheat
+- · [mooreliving777/oXygen](https://github.com/mooreliving777/oXygen) — ⭐1 · ? · ← `Wamphyre/oXygen` · oXygen is a free and open-source mastering plugin built with C++ and JUCE. The project is focused on
+- 🆕 [Hextv/wxl-core](https://github.com/Hextv/wxl-core) — ⭐1 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- · [Nou4r/War-Thunder-Cheat](https://github.com/Nou4r/War-Thunder-Cheat) — ⭐1 · ? · ← `WeeklyClock/WarHook` · Functions: Esp boxes Names under units Reload indicator for units Offscreen indicators Change of zoo
+- · [GoogieJ/MRPNN](https://github.com/GoogieJ/MRPNN) — ⭐1 · ? · ← `What-a-stupid-username/MRPNN` · A Neural Volumetric Renderer
+- · [unicorn2022/MRPNN](https://github.com/unicorn2022/MRPNN) — ⭐1 · Cuda · ← `What-a-stupid-username/MRPNN` · A Neural Volumetric Renderer
+- 🆕 [zohaibali236/SAMP_AC_v2](https://github.com/zohaibali236/SAMP_AC_v2) — ⭐1 · C++ · ← `Whitetigerswt/SAMP_AC_v2` · Version 2.0 of SAMP Anti-Cheat. Supported from 2014-2017
+- · [jjzhang166/NekoEngine](https://github.com/jjzhang166/NekoEngine) — ⭐1 · ? · ← `WickedNekomata/NekoEngine` · A 3D game engine.
+- · [StefanoB88/warzone2100](https://github.com/StefanoB88/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Gingerbreadfork/warzone2100-ray-tracing](https://github.com/Gingerbreadfork/warzone2100-ray-tracing) — ⭐1 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [hphun9/warzone2106](https://github.com/hphun9/warzone2106) — ⭐1 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Micronauts/wz2100m](https://github.com/Micronauts/wz2100m) — ⭐1 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [Tayler01/warzone2100](https://github.com/Tayler01/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [ziadalyami2/warzone2100](https://github.com/ziadalyami2/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [github-roushan/warzone2100](https://github.com/github-roushan/warzone2100) — ⭐1 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [idimetrix/warzone2100](https://github.com/idimetrix/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [349425285/warzone2100](https://github.com/349425285/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [blackranja/warzone2100](https://github.com/blackranja/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [AshrafSada/warzone2100](https://github.com/AshrafSada/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [RaitonRed/warzone2100](https://github.com/RaitonRed/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [minthantsin/warzone2100](https://github.com/minthantsin/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Kerushii/warzone2100](https://github.com/Kerushii/warzone2100) — ⭐1 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [Nyx1on/warzone2100](https://github.com/Nyx1on/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [genxium/warzone2100](https://github.com/genxium/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [mjsolidarios/warzone2100](https://github.com/mjsolidarios/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [seanpm2001/warzone2100](https://github.com/seanpm2001/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [seanwallawalla-forks/warzone2100](https://github.com/seanwallawalla-forks/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [hacker-niki/warzone2100](https://github.com/hacker-niki/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [ama-coder/warzone2100](https://github.com/ama-coder/warzone2100) — ⭐1 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [redharlow2614/CyberPsycho](https://github.com/redharlow2614/CyberPsycho) — ⭐1 · Lua · ← `WillyJL/Str8up-Menu` · The second proper mod menu for Cyberpunk 2077
+- · [Lxq516008/ImHex](https://github.com/Lxq516008/ImHex) — ⭐1 · ? · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [ialawadhi4-cmyk/ImHex](https://github.com/ialawadhi4-cmyk/ImHex) — ⭐1 · ? · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [AnPrudentia/ImHex](https://github.com/AnPrudentia/ImHex) — ⭐1 · ? · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [KaliRootSuperUser/ImHex](https://github.com/KaliRootSuperUser/ImHex) — ⭐1 · ? · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- 🆕 [basecq/GTASOL-CoreHacks-69.9.9](https://github.com/basecq/GTASOL-CoreHacks-69.9.9) — ⭐1 · C++ · ← `X-Seti/GTASOL-CoreHacks-69.9.9` · GTA State of Liberty Project (Beyond VC)
+- · [M0nt1lla/PORTHEON](https://github.com/M0nt1lla/PORTHEON) — ⭐1 · ? · ← `XAndromedaXR/PORTHEON` · Free app for the PC ports of EA SPORTS UFC 1-6 and UFC Undisputed 3, plus Zelda: Ocarina of Time and
+- · [nicedayzhu/CS2-Bot-Controller](https://github.com/nicedayzhu/CS2-Bot-Controller) — ⭐1 · ? · ← `XBribo/CS2-Bot-Controller` · CS2-Bot-Controller(CS2-Bot-Mimic2) is a Metamod:Source plugin for Counter-Strike 2 that takes contro
+- · [SkyN9ne/SaiyanGtaV](https://github.com/SkyN9ne/SaiyanGtaV) — ⭐1 · ? · ← `XeClutch/The-Saiyan-Project--GTA-V` · Xbox 360 sysdll built to hack GTA V's script VM.
+- 🆕 [gugi97/Trinity](https://github.com/gugi97/Trinity) — ⭐1 · C++ · ← `XeTrinityz/Trinity` · An internal mod menu for Crimson Desert (DirectX 12).
+- · [salemxml/Xelo-Client](https://github.com/salemxml/Xelo-Client) — ⭐1 · Java · ← `Xelo-Client/Xelo-Client` · Open source Minecraft Bedrock Android Client 
+- 🆕 [koganei/open-microcosm-kids](https://github.com/koganei/open-microcosm-kids) — ⭐1 · C++ · ← `Xooter/Open-Microcosm` · Open-source virtual microscope lab: real microorganisms, cell cultures and plant tissues whose life 
+- · [radicalten/mkdsdecomp](https://github.com/radicalten/mkdsdecomp) — ⭐1 · ? · ← `XorTroll/mkds-re` · Work-in-progress decompilation project of Mario Kart DS: documentation, ASM-hacking and other tools
+- · [lyf-workshop/csapp](https://github.com/lyf-workshop/csapp) — ⭐1 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [ABLingss/csapp](https://github.com/ABLingss/csapp) — ⭐1 · ? · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [oofocused/csapp](https://github.com/oofocused/csapp) — ⭐1 · ? · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [sbwcwso/csappLab](https://github.com/sbwcwso/csappLab) — ⭐1 · Assembly · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [weilinfox/LuaSTG-x](https://github.com/weilinfox/LuaSTG-x) — ⭐1 · ? · ← `Xrysnow/LuaSTG-x` · LuaSTG-x is a multi-platform game engine.
+- · [lyzardiar/LuaSTG-x](https://github.com/lyzardiar/LuaSTG-x) — ⭐1 · ? · ← `Xrysnow/LuaSTG-x` · LuaSTG-x is a multi-platform game engine.
+- 🆕 [xiaoyucarry/R3nzskin_xiaoyucarry_skin-changer](https://github.com/xiaoyucarry/R3nzskin_xiaoyucarry_skin-changer) — ⭐1 · C++ · ← `Xuemantou/R3nzSkin-For-China-Server` · Skin changer for League of Legends
+- · [SmokeMercy/R3nzSkin-For-China-Server](https://github.com/SmokeMercy/R3nzSkin-For-China-Server) — ⭐1 · ? · ← `Xuemantou/R3nzSkin-For-China-Server` · Skin changer for League of Legends (LOL)
+- · [ALEHACKsp/CustomHooks-csgo](https://github.com/ALEHACKsp/CustomHooks-csgo) — ⭐1 · ? · ← `YMY1666527646/CustomHooks-csgo` · CustomHooks.tk csgo legit cheat, my first project with a nice menu. 
+- · [bbhy0099/CSGO-Dumper](https://github.com/bbhy0099/CSGO-Dumper) — ⭐1 · ? · ← `Y3t1y3t/CSGO-Dumper` · CSGO Offset Dumper
+- 🆕 [bruteforcehacker/CSGO-Dumper](https://github.com/bruteforcehacker/CSGO-Dumper) — ⭐1 · C++ · ← `Y3t1y3t/CSGO-Dumper` · CSGO Offset Dumper
+- 🆕 [habby1337/CSGO-Dumper](https://github.com/habby1337/CSGO-Dumper) — ⭐1 · C++ · ← `Y3t1y3t/CSGO-Dumper` · CSGO Offset Dumper
+- 🆕 [jixietools/CSGO-Dumper](https://github.com/jixietools/CSGO-Dumper) — ⭐1 · C++ · ← `Y3t1y3t/CSGO-Dumper` · 
+- 🆕 [jonatino/CSGO-Dumper](https://github.com/jonatino/CSGO-Dumper) — ⭐1 · C++ · ← `Y3t1y3t/CSGO-Dumper` · 
+- · [SteepCheat/Rust-External-1](https://github.com/SteepCheat/Rust-External-1) — ⭐1 · C++ · ← `YMY1666527646/Rust-External` · 
+- 🆕 [Noxturnix/sven_internal](https://github.com/Noxturnix/sven_internal) — ⭐1 · C++ · ← `YMY1666527646/sven_internal` · Internal cheat/mod for Sven Co-op. Developed by @sw1ft747. Re-uploaded as an archive
+- · [yyfn/de1-soc_license_plate](https://github.com/yyfn/de1-soc_license_plate) — ⭐1 · C · ← `YanAndFish/de1-soc_license_plate` · Design of Image Recognition System Based on FPGA
+- · [frankyfife/TheSimpsonsGameRecomp_ff](https://github.com/frankyfife/TheSimpsonsGameRecomp_ff) — ⭐1 · C++ · ← `YesterMester/TheSimpsonsGameRecomp` · A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recompi
+- · [Player124413/TheSimpsonsGameRecomp](https://github.com/Player124413/TheSimpsonsGameRecomp) — ⭐1 · C++ · ← `YesterMester/TheSimpsonsGameRecomp` · A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recompi
+- · [vonsilke/UltimateMenuRevived](https://github.com/vonsilke/UltimateMenuRevived) — ⭐1 · ? · ← `YimMenu-Lua/UltimateMenuRevived` · A powerful menu script featuring advanced recovery options, money tools, a Heist Editor, and much mo
+- 🆕 [Wismant56/HorseMenu-Ped-UPDATE](https://github.com/Wismant56/HorseMenu-Ped-UPDATE) — ⭐1 · C++ · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [xesdoog/Terminus](https://github.com/xesdoog/Terminus) — ⭐1 · C++ · ← `YimMenu/HorseMenu` · A beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online based on TemplateHellBase.
+- · [horse-reloaded/HorseMenu](https://github.com/horse-reloaded/HorseMenu) — ⭐1 · ? · ← `YimMenu/HorseMenu` · HorseReloaded, an actively improved version of the well known HorseMenu with even more protections, 
+- 🆕 [tyackman/HorseMenu](https://github.com/tyackman/HorseMenu) — ⭐1 · C++ · ← `YimMenu/HorseMenu` · PRE-ALPHA Shaping up, star trek aint got nothing on this
+- · [shwepz/amthloader](https://github.com/shwepz/amthloader) — ⭐1 · ? · ← `Yoshiqqq/amthloader` · 
+- · [81CuongVn/yourssh](https://github.com/81CuongVn/yourssh) — ⭐1 · ? · ← `YoursshLabs/yourssh` · A professional, open-source SSH client for macOS, Windows, and Linux built with Flutter. Designed fo
+- · [ngocdoan/yourssh](https://github.com/ngocdoan/yourssh) — ⭐1 · ? · ← `YoursshLabs/yourssh` · A professional, open-source SSH client for macOS, Windows, and Linux built with Flutter. Designed fo
+- · [gmh5225/Dwm-Overlay-2](https://github.com/gmh5225/Dwm-Overlay-2) — ⭐1 · ? · ← `Yukin02/Dwm-Overlay` · DWM Overlay without modify .text
+- · [LaBaK/PUBG-China-Special-Edition-DMA](https://github.com/LaBaK/PUBG-China-Special-Edition-DMA) — ⭐1 · ? · ← `YuriChanKawai/PUBG-China-Special-Edition-DMA` · PUBG China Special Edition DMA,For learning use only,please do not use it for illegal purposes.
+- · [cupcakkee/YimMenuV2](https://github.com/cupcakkee/YimMenuV2) — ⭐1 · ? · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [rjp421/YimMenuV2](https://github.com/rjp421/YimMenuV2) — ⭐1 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [L7NEG/YimMenuV2](https://github.com/L7NEG/YimMenuV2) — ⭐1 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- · [QuoVadis86/YimMenuV2](https://github.com/QuoVadis86/YimMenuV2) — ⭐1 · ? · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [tuyilmaz/YimMenuV2](https://github.com/tuyilmaz/YimMenuV2) — ⭐1 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Vexatious669/VV2](https://github.com/Vexatious669/VV2) — ⭐1 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu based on YV2
+- 🆕 [Sprosenax/gazmod-yimv2-](https://github.com/Sprosenax/gazmod-yimv2-) — ⭐1 · C++ · ← `YimMenu/YimMenuV2` · Launching Session is fixed!
+- 🆕 [mxttyyreborn/YimMenuV2](https://github.com/mxttyyreborn/YimMenuV2) — ⭐1 · C++ · ← `YimMenu/YimMenuV2` · GTA 5: Enhanced
+- · [mohamed0s/YimMenuV2](https://github.com/mohamed0s/YimMenuV2) — ⭐1 · ? · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Tessio/YimMenuV2](https://github.com/Tessio/YimMenuV2) — ⭐1 · C++ · ← `YimMenu/YimMenuV2` · Unfinished WIP
+- 🆕 [biosdaddy1/YimMenuV2-1.72](https://github.com/biosdaddy1/YimMenuV2-1.72) — ⭐1 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [candeez0420/openhouse-IMU-fallback-mode](https://github.com/candeez0420/openhouse-IMU-fallback-mode) — ⭐1 · C++ · ← `YusufOzmen01/openhouse` · An open source replacement of SteamVR's lighthouse driver with numerous improvements and new feature
+- 🆕 [Claranceyy/openhouse-CN](https://github.com/Claranceyy/openhouse-CN) — ⭐1 · C++ · ← `YusufOzmen01/openhouse` · 基于上游最新版的全量汉化版本
+- 🆕 [NexRushVr/openhouse](https://github.com/NexRushVr/openhouse) — ⭐1 · C++ · ← `YusufOzmen01/openhouse` · An open source, reverse engineered and improved SteamVR lighthouse driver with support for both 1.0 
+- 🆕 [0xcRachel/Pipsi-CoCaCoLa](https://github.com/0xcRachel/Pipsi-CoCaCoLa) — ⭐1 · C++ · ← `Z4ee/Pipsi-HSR` · Simple game hack for Honkai: Star Rail with GUI
+- · [Shadowsx3/GTIntercherAndroid](https://github.com/Shadowsx3/GTIntercherAndroid) — ⭐1 · ? · ← `ZTzTopia/GTIntercherAndroid` · 📱 GTIntercherAndroid is a combination of two sources that i created, GTInternalAndroid and GTLaunche
+- · [1i8/GTIntercherAndroid](https://github.com/1i8/GTIntercherAndroid) — ⭐1 · ? · ← `ZTzTopia/GTIntercherAndroid` · 📱 GTIntercherAndroid is a combination of two sources that i created, GTInternalAndroid and GTLaunche
+- 🆕 [blancos13/GTIntercherAndroid](https://github.com/blancos13/GTIntercherAndroid) — ⭐1 · C · ← `ZTzTopia/GTIntercherAndroid` · GTInternalAndroid + GTLauncherAndroid ?
+- · [NSG650/ZathuraDbg](https://github.com/NSG650/ZathuraDbg) — ⭐1 · ? · ← `ZathuraDbg/ZathuraDbg` · An emulation based tool for learning and debugging assembly.
+- · [mattn/jo_lisp](https://github.com/mattn/jo_lisp) — ⭐1 · ? · ← `Zelex/jo_clojure` · Fast Embeddable Clojure in C
+- · [gmh5225/Rust-CRC32](https://github.com/gmh5225/Rust-CRC32) — ⭐1 · ? · ← `ZentifyZ/CRC32` · CRC32 - Rust Cracked - Last Cheat
+- · [XLjiangA/ExternalOW](https://github.com/XLjiangA/ExternalOW) — ⭐1 · ? · ← `ZhaLuc/ExternalOW` · External Overwatch 2 overlay with configurable combat/visual features. Runs as a standalone executab
+- · [geode-macos/blitzkrieg](https://github.com/geode-macos/blitzkrieg) — ⭐1 · C++ · ← `ZhulinskiiDanil/blitzkrieg` · 
+- · [tattoohanz/XPSemu-Chihiro](https://github.com/tattoohanz/XPSemu-Chihiro) — ⭐1 · C · ← `ZiZc3/XPSemu` · Original Xbox emulator (Xemu) port with Chihiro support for the PS5
+- · [FeedMana/G-Diffuser](https://github.com/FeedMana/G-Diffuser) — ⭐1 · ? · ← `Zorkats/G-Diffuser` · Unofficial PC Port of F-Zero X based on the decompilation of inspectredc.
+- · [Zero-Sploit/codecave-hook](https://github.com/Zero-Sploit/codecave-hook) — ⭐1 · ? · ← `a7t0fwa7/codecave-hook` · codecave hook reverse engineering toolkit.
+- · [lelexia666/AMD-DLSS5-NR-30X-OptiScaler-installer](https://github.com/lelexia666/AMD-DLSS5-NR-30X-OptiScaler-installer) — ⭐1 · ? · ← `a756598009-cmyk/AMD-DLSS5-NR-30X-OptiScaler-installer` · ### 中文  专为 AMD-DLSS5-NR-30X-OptiScaler 项目打造的安装器，步骤简单只需按两个按钮即可安装完毕，支持 9000，7000，6000 系显卡。  ### Englis
+- · [onzxd/cs2-dumper](https://github.com/onzxd/cs2-dumper) — ⭐1 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [FireFlyDeveloper54/cs2-dumper](https://github.com/FireFlyDeveloper54/cs2-dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [aliivakilii1390-cloud/cs2-dumper](https://github.com/aliivakilii1390-cloud/cs2-dumper) — ⭐1 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [catpetter1999/cs2-dumper](https://github.com/catpetter1999/cs2-dumper) — ⭐1 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [jugurtha114/cs2-dumper](https://github.com/jugurtha114/cs2-dumper) — ⭐1 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [willygailo/cs2-dumper](https://github.com/willygailo/cs2-dumper) — ⭐1 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [monkepanel/cs2-dumper-net](https://github.com/monkepanel/cs2-dumper-net) — ⭐1 · C# · ← `a2x/cs2-dumper` · .NET/C# Port of a2x/cs2-dumper
+- · [marcohbzk/cs2-dumper](https://github.com/marcohbzk/cs2-dumper) — ⭐1 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [a0yark/cs2-dumper](https://github.com/a0yark/cs2-dumper) — ⭐1 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [29p4ypdrwy-lgtm/cs2-dumper](https://github.com/29p4ypdrwy-lgtm/cs2-dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Paulentiu/cs2-dumper](https://github.com/Paulentiu/cs2-dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [swatzat-oss/cs2-dumper](https://github.com/swatzat-oss/cs2-dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [KyeOnDiscord/cs2-dumper](https://github.com/KyeOnDiscord/cs2-dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [BinAlexme/cs2dumper](https://github.com/BinAlexme/cs2dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Offset Dumper
+- · [neylove03/cs2-dumper](https://github.com/neylove03/cs2-dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Grovre/cs2-dumper](https://github.com/Grovre/cs2-dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Coslly/cs2-dumper](https://github.com/Coslly/cs2-dumper) — ⭐1 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Abrray/AndroidImGui-UE](https://github.com/Abrray/AndroidImGui-UE) — ⭐1 · ? · ← `abrck/AndroidImGui-UE` · 安卓内部ImGui实现
+- · [huseynovvusal/purldb](https://github.com/huseynovvusal/purldb) — ⭐1 · ? · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [hiyasanghvi/purldb](https://github.com/hiyasanghvi/purldb) — ⭐1 · HTML · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [MohannadAK/purldb](https://github.com/MohannadAK/purldb) — ⭐1 · ? · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [rzr-h/Flying-Guys-fully-modified](https://github.com/rzr-h/Flying-Guys-fully-modified) — ⭐1 · ? · ← `aci1337/Flying-Guys-fully-modified` · Fall Guys Cheat, Fortnite, Fart
+- · [DevelopmentCats/acid-drop](https://github.com/DevelopmentCats/acid-drop) — ⭐1 · ? · ← `acidvegas/acid-drop` · Hacking the planet from a LilyGo T-Deck using custom firmware
+- 🆕 [vxfemboy/nyan-drop](https://github.com/vxfemboy/nyan-drop) — ⭐1 · C · ← `acidvegas/acid-drop` · Hacking the planet from a LilyGo T-Deck using custom firmware
+- · [Leo-Lionni/pb-mapper](https://github.com/Leo-Lionni/pb-mapper) — ⭐1 · ? · ← `acking-you/pb-mapper` · Lightweight remote control infrastructure for agent harnesses, securely connecting private TCP/UDP s
+- 🆕 [ChapoHacks/acuion](https://github.com/ChapoHacks/acuion) — ⭐1 · C · ← `acuifex/acuion` · Vanity edits - Chams Skins Models etc
+- · [vikamart1/Juliaset](https://github.com/vikamart1/Juliaset) — ⭐1 · C++ · ← `adidvar/julia-visualizer` · This is a C++ project that allows you to render and visualize the Julia Set using OpenGL shaders. 
+- · [fcccode/PUBG_Internal](https://github.com/fcccode/PUBG_Internal) — ⭐1 · ? · ← `adspro15/PUBG_Internal` · Internal cheat for PUBG. Very old but has come useful code in there still.
+- 🆕 [Devostated/advancedfx](https://github.com/Devostated/advancedfx) — ⭐1 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- 🆕 [nhyterke/advancedfx](https://github.com/nhyterke/advancedfx) — ⭐1 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [SAMI3SS/advancedfx](https://github.com/SAMI3SS/advancedfx) — ⭐1 · ? · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [sademardotDE/OnAir](https://github.com/sademardotDE/OnAir) — ⭐1 · ? · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- · [ptmy53/OnAir](https://github.com/ptmy53/OnAir) — ⭐1 · ? · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- · [39058/onair](https://github.com/39058/onair) — ⭐1 · ? · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- 🆕 [mul0095/Trinity](https://github.com/mul0095/Trinity) — ⭐1 · C++ · ← `ReXooGen/Trinity` · An internal DirectX 12 mod menu for Crimson Desert (TU 1.17+) with memory fixes, multi-storage inven
+- · [Ziednaga/lain-psx-decompiled-android](https://github.com/Ziednaga/lain-psx-decompiled-android) — ⭐1 · ? · ← `VandalsEmpire/lain-psx-decompiled-android` · Decompilation of Serial Experiments Lain (PlayStation) and a native Windows, macOS and Linux client
+- · [evolutional/minicube64](https://github.com/evolutional/minicube64) — ⭐1 · ? · ← `aeriform-io/minicube64` · 6502 fantasy console experiment / toy
 - 🆕 [w3x13/aristois-legit](https://github.com/w3x13/aristois-legit) — ⭐0 · C++ · ← `000x0/aristois-legit` · Full project files for aristois, Counter-Strike: Global Offensive cheat.
 - · [BrianTheBrain11/dcs-lua-imgui](https://github.com/BrianTheBrain11/dcs-lua-imgui) — ⭐0 · ? · ← `08jne01/dcs-lua-imgui` · Lua and C++ ImGui Library for DCS world
 - · [kisstp2006/T850](https://github.com/kisstp2006/T850) — ⭐0 · C++ · ← `0Camus0/T850` · A cross-platform 3D rendering engine written in C++ featuring a deferred rendering pipeline with mul
@@ -2600,42 +3134,42 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [msnh2012/VK_LEARN_Demos](https://github.com/msnh2012/VK_LEARN_Demos) — ⭐0 · C++ · ← `BobLChen/VulkanDemos` · Some simple vulkan examples.
 - · [hammerLWA/VulkanDemos](https://github.com/hammerLWA/VulkanDemos) — ⭐0 · C++ · ← `BobLChen/VulkanDemos` · Some simple vulkan examples.
 - · [Sondro/VulkanDemos](https://github.com/Sondro/VulkanDemos) — ⭐0 · ? · ← `BobLChen/VulkanDemos` · Some simple vulkan examples.
-- · [keough92491/BrowEdit3](https://github.com/keough92491/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [AIkevinAI/BrowEdit3](https://github.com/AIkevinAI/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [GatienCM/BrowEdit3](https://github.com/GatienCM/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [keough92491/BrowEdit3](https://github.com/keough92491/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [AIkevinAI/BrowEdit3](https://github.com/AIkevinAI/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [GatienCM/BrowEdit3](https://github.com/GatienCM/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
 - · [Demonbytes-lab/BrowEdit3](https://github.com/Demonbytes-lab/BrowEdit3) — ⭐0 · ? · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [amm0nition/BrowEdit3](https://github.com/amm0nition/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [rabbit-lunatic/BrowEdit3](https://github.com/rabbit-lunatic/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [biali/BrowEdit3](https://github.com/biali/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [amm0nition/BrowEdit3](https://github.com/amm0nition/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [rabbit-lunatic/BrowEdit3](https://github.com/rabbit-lunatic/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [biali/BrowEdit3](https://github.com/biali/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
 - · [neico/BrowEdit3](https://github.com/neico/BrowEdit3) — ⭐0 · ? · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [elanosilveira/BrowEdit3](https://github.com/elanosilveira/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [lukasrmattos/BrowEdit3](https://github.com/lukasrmattos/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [MrUnzO/BrowEdit3](https://github.com/MrUnzO/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [fly156150/BrowEdit3](https://github.com/fly156150/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [X-EcutiOnner/BrowEdit3](https://github.com/X-EcutiOnner/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
-- · [GreyKit/BrowEdit3](https://github.com/GreyKit/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · 
-- · [eofim/BrowEdit3](https://github.com/eofim/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · 
+- 🆕 [elanosilveira/BrowEdit3](https://github.com/elanosilveira/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [lukasrmattos/BrowEdit3](https://github.com/lukasrmattos/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [MrUnzO/BrowEdit3](https://github.com/MrUnzO/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [fly156150/BrowEdit3](https://github.com/fly156150/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [X-EcutiOnner/BrowEdit3](https://github.com/X-EcutiOnner/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · Browedit is an editor for rsw, gnd and gat files
+- 🆕 [GreyKit/BrowEdit3](https://github.com/GreyKit/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · 
+- 🆕 [eofim/BrowEdit3](https://github.com/eofim/BrowEdit3) — ⭐0 · C++ · ← `Borf/BrowEdit3` · 
 - · [Crow1994/BF4-External](https://github.com/Crow1994/BF4-External) — ⭐0 · ? · ← `Bratka89/BF4-External` · 
-- · [Marco-Puig/BraneEngine](https://github.com/Marco-Puig/BraneEngine) — ⭐0 · C++ · ← `BraneReality/BraneEngine` · A metaverse framework focused on giving world creators what they need to create their own self-hoste
-- · [rgnter/BraneEngine](https://github.com/rgnter/BraneEngine) — ⭐0 · C++ · ← `BraneReality/BraneEngine` · A metaverse framework focused on giving world creators what they need to create their own self-hoste
-- · [leekaniraj/T_TApe](https://github.com/leekaniraj/T_TApe) — ⭐0 · C++ · ← `Braziliana/T_TApe` · T_TApe
+- 🆕 [Marco-Puig/BraneEngine](https://github.com/Marco-Puig/BraneEngine) — ⭐0 · C++ · ← `BraneReality/BraneEngine` · A metaverse framework focused on giving world creators what they need to create their own self-hoste
+- 🆕 [rgnter/BraneEngine](https://github.com/rgnter/BraneEngine) — ⭐0 · C++ · ← `BraneReality/BraneEngine` · A metaverse framework focused on giving world creators what they need to create their own self-hoste
+- 🆕 [leekaniraj/T_TApe](https://github.com/leekaniraj/T_TApe) — ⭐0 · C++ · ← `Braziliana/T_TApe` · T_TApe
 - · [world-admin/BrotBoxEngine](https://github.com/world-admin/BrotBoxEngine) — ⭐0 · ? · ← `Brotcrunsher/BrotBoxEngine` · A C++ prototyping engine that is striving for an easy to use API, hiding all the dirty details so th
-- · [AxelWimmer/BrotBoxEngine](https://github.com/AxelWimmer/BrotBoxEngine) — ⭐0 · C++ · ← `Brotcrunsher/BrotBoxEngine` · A C++ prototyping engine that is striving for an easy to use API, hiding all the dirty details so th
-- · [NTForked/glslSmartDeNoise](https://github.com/NTForked/glslSmartDeNoise) — ⭐0 · C++ · ← `BrutPitt/glslSmartDeNoise` · glsl deNoise filter
+- 🆕 [AxelWimmer/BrotBoxEngine](https://github.com/AxelWimmer/BrotBoxEngine) — ⭐0 · C++ · ← `Brotcrunsher/BrotBoxEngine` · A C++ prototyping engine that is striving for an easy to use API, hiding all the dirty details so th
+- 🆕 [NTForked/glslSmartDeNoise](https://github.com/NTForked/glslSmartDeNoise) — ⭐0 · C++ · ← `BrutPitt/glslSmartDeNoise` · glsl deNoise filter
 - · [4Luke4/InfinityLoader](https://github.com/4Luke4/InfinityLoader) — ⭐0 · ? · ← `Bubb13/InfinityLoader` · EEex's Windows loader
 - 🆕 [sysfce2/imGuIZMO.quat](https://github.com/sysfce2/imGuIZMO.quat) — ⭐0 · C++ · ← `BrutPitt/imGuIZMO.quat` · ImGui GIZMO widget - 3D object manipulator / orientator (Required by 'cimguizmo_quat')
 - · [mhuesch/glChAoS.P](https://github.com/mhuesch/glChAoS.P) — ⭐0 · ? · ← `BrutPitt/glChAoS.P` · 3D GPUs Strange Attractors and Hypercomplex Fractals explorer - up to 256 Million particles in RealT
-- · [ehtick/glChAoS.P](https://github.com/ehtick/glChAoS.P) — ⭐0 · C++ · ← `BrutPitt/glChAoS.P` · 3D GPUs Strange Attractors and Hypercomplex Fractals explorer - up to 256 Million particles in RealT
-- · [jeremy-coleman/glChAoS.P](https://github.com/jeremy-coleman/glChAoS.P) — ⭐0 · C++ · ← `BrutPitt/glChAoS.P` · 3D GPUs Strange Attractors and Hypercomplex Fractals explorer - up to 256 Million particles in RealT
+- 🆕 [ehtick/glChAoS.P](https://github.com/ehtick/glChAoS.P) — ⭐0 · C++ · ← `BrutPitt/glChAoS.P` · 3D GPUs Strange Attractors and Hypercomplex Fractals explorer - up to 256 Million particles in RealT
+- 🆕 [jeremy-coleman/glChAoS.P](https://github.com/jeremy-coleman/glChAoS.P) — ⭐0 · C++ · ← `BrutPitt/glChAoS.P` · 3D GPUs Strange Attractors and Hypercomplex Fractals explorer - up to 256 Million particles in RealT
 - · [Gangstaaaaa/bub-mdt](https://github.com/Gangstaaaaa/bub-mdt) — ⭐0 · TypeScript · ← `BubbleDK/bub-mdt` · bub-mdt is a FiveM Mobile Data Terminal resource, written in TypeScript and React.
 - · [ItzDabbzz/bub-mdt](https://github.com/ItzDabbzz/bub-mdt) — ⭐0 · TypeScript · ← `BubbleDK/bub-mdt` · bub-mdt is a FiveM Mobile Data Terminal resource, written in TypeScript and React.
 - · [FAr18/bub-mdt](https://github.com/FAr18/bub-mdt) — ⭐0 · TypeScript · ← `BubbleDK/bub-mdt` · bub-mdt is a FiveM Mobile Data Terminal resource, written in TypeScript and React.
 - · [SuperCocoPower/bub-mdt](https://github.com/SuperCocoPower/bub-mdt) — ⭐0 · TypeScript · ← `BubbleDK/bub-mdt` · bub-mdt is a FiveM Mobile Data Terminal resource, written in TypeScript and React.
 - · [ItssJxstnDe/bub-mdt](https://github.com/ItssJxstnDe/bub-mdt) — ⭐0 · TypeScript · ← `BubbleDK/bub-mdt` · bub-mdt is a FiveM Mobile Data Terminal resource, written in TypeScript and React.
 - · [tony-stark-17/bub-mdt](https://github.com/tony-stark-17/bub-mdt) — ⭐0 · TypeScript · ← `BubbleDK/bub-mdt` · 
-- · [slinkstr/HaloCheckpointManager](https://github.com/slinkstr/HaloCheckpointManager) — ⭐0 · C++ · ← `Burnt-o/HaloCheckpointManager` · A save management, practice, and content creation tool for Halo: The Master Chief Collection
-- · [YuhBoyMatty/HaloCheckpointManager](https://github.com/YuhBoyMatty/HaloCheckpointManager) — ⭐0 · C · ← `Burnt-o/HaloCheckpointManager` · 
-- · [Scaless/HaloCheckpointManager](https://github.com/Scaless/HaloCheckpointManager) — ⭐0 · C · ← `Burnt-o/HaloCheckpointManager` · 
+- 🆕 [slinkstr/HaloCheckpointManager](https://github.com/slinkstr/HaloCheckpointManager) — ⭐0 · C++ · ← `Burnt-o/HaloCheckpointManager` · A save management, practice, and content creation tool for Halo: The Master Chief Collection
+- 🆕 [YuhBoyMatty/HaloCheckpointManager](https://github.com/YuhBoyMatty/HaloCheckpointManager) — ⭐0 · C · ← `Burnt-o/HaloCheckpointManager` · 
+- 🆕 [Scaless/HaloCheckpointManager](https://github.com/Scaless/HaloCheckpointManager) — ⭐0 · C · ← `Burnt-o/HaloCheckpointManager` · 
 - 🆕 [yashs33244/LumenSlice](https://github.com/yashs33244/LumenSlice) — ⭐0 · C++ · ← `C-NikhilKarthik/LumenSlice` · A minimalist, high-performance C++ app for real-time 3-axes DICOM viewing, multi-threaded segmentati
 - · [kd64i/AndroidSurfaceImgui](https://github.com/kd64i/AndroidSurfaceImgui) — ⭐0 · ? · ← `Bzi-Han/AndroidSurfaceImgui` · Example for Android Dear ImGui, support the remote draw.
 - 🆕 [marcosnathan/AndroidSurfaceImgui](https://github.com/marcosnathan/AndroidSurfaceImgui) — ⭐0 · C++ · ← `Bzi-Han/AndroidSurfaceImgui` · Example for Android Dear ImGui, support the remote draw.
@@ -2659,37 +3193,37 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [Mid0aria/DragonBurn](https://github.com/Mid0aria/DragonBurn) — ⭐0 · C++ · ← `ByteCorum/DragonBurn` · DragonBurn is one of the best CS2 kernel mode read only external cheats. It has ton of features, ful
 - 🆕 [trananh1992/DragonBurn](https://github.com/trananh1992/DragonBurn) — ⭐0 · C++ · ← `ByteCorum/DragonBurn` · DragonBurn is one of the best CS2 kernel mode read only external cheats. It has ton of features, ful
 - 🆕 [silentninjabee/DragonBurn](https://github.com/silentninjabee/DragonBurn) — ⭐0 · C++ · ← `ByteCorum/DragonBurn` · DragonBurn is one of the best CS2 kernel mode read only external cheats. It has ton of features, ful
-- · [DanielHubik/SyPB](https://github.com/DanielHubik/SyPB) — ⭐0 · C++ · ← `CCNHsK-Dev/SyPB` · Counter-Strike 1.6 Bot, Based on YaPB
+- 🆕 [DanielHubik/SyPB](https://github.com/DanielHubik/SyPB) — ⭐0 · C++ · ← `CCNHsK-Dev/SyPB` · Counter-Strike 1.6 Bot, Based on YaPB
 - · [StarvinXarvin/KingdomV2](https://github.com/StarvinXarvin/KingdomV2) — ⭐0 · C++ · ← `CITM-UPC/Kingdom` · 
-- · [didacpema/Oyuki_Engine](https://github.com/didacpema/Oyuki_Engine) — ⭐0 · C++ · ← `CITM-UPC/_imgui_sdl_simple_example` · 
-- · [CITM-UPC/Rodri-Izan-UPC.MOTORES](https://github.com/CITM-UPC/Rodri-Izan-UPC.MOTORES) — ⭐0 · C++ · ← `CITM-UPC/_imgui_sdl_simple_example` · 
-- · [boraersoy/Project4-CUDA-Denoiser](https://github.com/boraersoy/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [conswang/Project4-CUDA-Denoiser](https://github.com/conswang/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [ryanryantong/Project4-CUDA-Denoiser](https://github.com/ryanryantong/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [rcj9719/GPU-Project4-CUDA-Denoiser](https://github.com/rcj9719/GPU-Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [yuchiashen1009/Project4-CUDA-Denoiser](https://github.com/yuchiashen1009/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [didacpema/Oyuki_Engine](https://github.com/didacpema/Oyuki_Engine) — ⭐0 · C++ · ← `CITM-UPC/_imgui_sdl_simple_example` · 
+- 🆕 [CITM-UPC/Rodri-Izan-UPC.MOTORES](https://github.com/CITM-UPC/Rodri-Izan-UPC.MOTORES) — ⭐0 · C++ · ← `CITM-UPC/_imgui_sdl_simple_example` · 
+- 🆕 [boraersoy/Project4-CUDA-Denoiser](https://github.com/boraersoy/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [conswang/Project4-CUDA-Denoiser](https://github.com/conswang/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [ryanryantong/Project4-CUDA-Denoiser](https://github.com/ryanryantong/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [rcj9719/GPU-Project4-CUDA-Denoiser](https://github.com/rcj9719/GPU-Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [yuchiashen1009/Project4-CUDA-Denoiser](https://github.com/yuchiashen1009/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
 - · [linlinbest/Project4-CUDA-Denoiser](https://github.com/linlinbest/Project4-CUDA-Denoiser) — ⭐0 · ? · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [FridaWang/Project4-CUDA-Denoiser](https://github.com/FridaWang/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [FridaWang/Project4-CUDA-Denoiser](https://github.com/FridaWang/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
 - · [HanLinSun/Project4-CUDA-Denoiser](https://github.com/HanLinSun/Project4-CUDA-Denoiser) — ⭐0 · ? · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
 - · [NicholasMoon/Project4-CUDA-Denoiser](https://github.com/NicholasMoon/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [Furinner/CIS565-Project4-CUDA-Denoiser](https://github.com/Furinner/CIS565-Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [meganr28/Project4-CUDA-Denoiser](https://github.com/meganr28/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [Furinner/CIS565-Project4-CUDA-Denoiser](https://github.com/Furinner/CIS565-Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [meganr28/Project4-CUDA-Denoiser](https://github.com/meganr28/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
 - · [Liang-Hao-Quan/Project4-CUDA-Denoiser](https://github.com/Liang-Hao-Quan/Project4-CUDA-Denoiser) — ⭐0 · ? · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [horo-ursa/Project4-CUDA-Denoiser](https://github.com/horo-ursa/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [vivienldy/Project4-CUDA-Denoiser](https://github.com/vivienldy/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [theCollegeBoardOfc/Project4-CUDA-Denoiser](https://github.com/theCollegeBoardOfc/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [JustinGu35/Project4-CUDA-Denoiser](https://github.com/JustinGu35/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [BigFranklin1/Project4-CUDA-Denoiser](https://github.com/BigFranklin1/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [IwakuraRein/CIS-565-4-CUDA-Denoiser](https://github.com/IwakuraRein/CIS-565-4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [horo-ursa/Project4-CUDA-Denoiser](https://github.com/horo-ursa/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [vivienldy/Project4-CUDA-Denoiser](https://github.com/vivienldy/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [theCollegeBoardOfc/Project4-CUDA-Denoiser](https://github.com/theCollegeBoardOfc/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [JustinGu35/Project4-CUDA-Denoiser](https://github.com/JustinGu35/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [BigFranklin1/Project4-CUDA-Denoiser](https://github.com/BigFranklin1/Project4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
+- 🆕 [IwakuraRein/CIS-565-4-CUDA-Denoiser](https://github.com/IwakuraRein/CIS-565-4-CUDA-Denoiser) — ⭐0 · C++ · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
 - · [dw218192/Project4-CUDA-Denoiser](https://github.com/dw218192/Project4-CUDA-Denoiser) — ⭐0 · ? · ← `CIS565-Fall-2022/Project4-CUDA-Denoiser` · 
-- · [atomjack/Lampray](https://github.com/atomjack/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
-- · [plarpoon/Lampray](https://github.com/plarpoon/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
-- · [poperigby/Lampray](https://github.com/poperigby/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
-- · [internetisaiah/Lampray](https://github.com/internetisaiah/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
-- · [puzzler995/Lampray](https://github.com/puzzler995/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
-- · [mark3317/bbsc-gl](https://github.com/mark3317/bbsc-gl) — ⭐0 · C++ · ← `CLSAMG22/BBSC` · BBSC-GL: Bloodborne Seamless Co-op Game Launcher. BBGL-integrated fork of BBSC focused on shared pla
+- 🆕 [atomjack/Lampray](https://github.com/atomjack/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
+- 🆕 [plarpoon/Lampray](https://github.com/plarpoon/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
+- 🆕 [poperigby/Lampray](https://github.com/poperigby/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
+- 🆕 [internetisaiah/Lampray](https://github.com/internetisaiah/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
+- 🆕 [puzzler995/Lampray](https://github.com/puzzler995/Lampray) — ⭐0 · C++ · ← `CHollingworth/Lampray` · Linux Application Modding Platform. A native Linux mod manager.
+- 🆕 [mark3317/bbsc-gl](https://github.com/mark3317/bbsc-gl) — ⭐0 · C++ · ← `CLSAMG22/BBSC` · BBSC-GL: Bloodborne Seamless Co-op Game Launcher. BBGL-integrated fork of BBSC focused on shared pla
 - · [xiaodoudou/BBSC](https://github.com/xiaodoudou/BBSC) — ⭐0 · ? · ← `CLSAMG22/BBSC` · Bloodborne Seamless Co-op: a shadPS4 mod that keeps co-op alive through deaths, lamps, areas, bosses
-- · [andgarriv/BBSC-Linux](https://github.com/andgarriv/BBSC-Linux) — ⭐0 · C++ · ← `CLSAMG22/BBSC` · Bloodborne Seamless Co-op: a shadPS4 mod that keeps co-op alive through deaths, lamps, areas, bosses
+- 🆕 [andgarriv/BBSC-Linux](https://github.com/andgarriv/BBSC-Linux) — ⭐0 · C++ · ← `CLSAMG22/BBSC` · Bloodborne Seamless Co-op: a shadPS4 mod that keeps co-op alive through deaths, lamps, areas, bosses
 - · [imgjx/CMCLauncher-Fork](https://github.com/imgjx/CMCLauncher-Fork) — ⭐0 · C# · ← `CMCLauncher-Dev/CMCLauncher` · CMCLauncher
 - · [fuzhulike/CMCLauncher](https://github.com/fuzhulike/CMCLauncher) — ⭐0 · C# · ← `CMCLauncher-Dev/CMCLauncher` · CMCLauncher
 - · [jptang2/ToyRenderer](https://github.com/jptang2/ToyRenderer) — ⭐0 · C++ · ← `CPJ-BO/ToyRenderer` · a personal toy renderer for learning
@@ -2708,20 +3242,20 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [bhagwat-rahul/odin-imgui](https://github.com/bhagwat-rahul/odin-imgui) — ⭐0 · Odin · ← `Capati/odin-imgui` · Odin Language bindings for Dear ImGui
 - · [Anthony-J-G/odin-imgui](https://github.com/Anthony-J-G/odin-imgui) — ⭐0 · Odin · ← `Capati/odin-imgui` · Odin Language bindings for Dear ImGui
 - · [AlexanderV387/prism](https://github.com/AlexanderV387/prism) — ⭐0 · ? · ← `CaptainDreamcast/prism` · Library of common functionality for Dreamcast game development
-- · [leonkasovan/prism](https://github.com/leonkasovan/prism) — ⭐0 · C++ · ← `CaptainDreamcast/prism` · Library of common functionality for Dreamcast game development
+- 🆕 [leonkasovan/prism](https://github.com/leonkasovan/prism) — ⭐0 · C++ · ← `CaptainDreamcast/prism` · Library of common functionality for Dreamcast game development
 - · [dvdvideo1234/gmod-fakeoverlay](https://github.com/dvdvideo1234/gmod-fakeoverlay) — ⭐0 · Lua · ← `CaptainPRICE/gmod-fakeoverlay` · 🆕 Prank your players with fake loading/disconnect screen!  🌟🌟🌟🌟🌟
-- · [fylhttxrf/dayz-mod-carim](https://github.com/fylhttxrf/dayz-mod-carim) — ⭐0 · C · ← `CarimDayZ/dayz-mod-carim` · 
+- 🆕 [fylhttxrf/dayz-mod-carim](https://github.com/fylhttxrf/dayz-mod-carim) — ⭐0 · C · ← `CarimDayZ/dayz-mod-carim` · 
 - · [rez3vil/Terrain](https://github.com/rez3vil/Terrain) — ⭐0 · C++ · ← `Catalin142/Terrain` · 
-- · [TIMOTHY1498/stud-client-linux](https://github.com/TIMOTHY1498/stud-client-linux) — ⭐0 · C++ · ← `CatPieLeaf/Stud` · An Unofficial Open-Source Roblox Launcher for Linux
+- 🆕 [TIMOTHY1498/stud-client-linux](https://github.com/TIMOTHY1498/stud-client-linux) — ⭐0 · C++ · ← `CatPieLeaf/Stud` · An Unofficial Open-Source Roblox Launcher for Linux
 - · [vwtfafa/Gambling-mod](https://github.com/vwtfafa/Gambling-mod) — ⭐0 · ? · ← `CattoDev/Gambling-mod` · A recreation of the Counter-Strike case opening menu in Geometry Dash
 - 🆕 [NeoDoa-Collective/imgInspect](https://github.com/NeoDoa-Collective/imgInspect) — ⭐0 · C++ · ← `CedricGuillemet/imgInspect` · imgui control to inspect image pixels
 - 🆕 [0x0015/ImHotKey](https://github.com/0x0015/ImHotKey) — ⭐0 · C++ · ← `CedricGuillemet/ImHotKey` · Single Header Hotkey editor for dear imgui
 - 🆕 [fengjixuchui/CSGO-Internal-Hack](https://github.com/fengjixuchui/CSGO-Internal-Hack) — ⭐0 · C++ · ← `CelestialPaler/CSGO-Internal-Hack` · An example of Internal Game Hacking (CSGO) using CTHackFramework.
-- · [erbsenzaehler/Firenzina](https://github.com/erbsenzaehler/Firenzina) — ⭐0 · C · ← `Censor/Firenzina` · Firenzina by Kranium, Yuri Censor, and ZirconiumX is a free, open-source UCI chess engine, a derivat
+- 🆕 [erbsenzaehler/Firenzina](https://github.com/erbsenzaehler/Firenzina) — ⭐0 · C · ← `Censor/Firenzina` · Firenzina by Kranium, Yuri Censor, and ZirconiumX is a free, open-source UCI chess engine, a derivat
 - · [cgarjun/Imogen](https://github.com/cgarjun/Imogen) — ⭐0 · Python · ← `CedricGuillemet/Imogen` · GPU Texture Generator
 - · [Pandinosaurus/Imogen](https://github.com/Pandinosaurus/Imogen) — ⭐0 · Python · ← `CedricGuillemet/Imogen` · GPU Texture Generator
-- · [SejongOpensrc/Imogen](https://github.com/SejongOpensrc/Imogen) — ⭐0 · C · ← `CedricGuillemet/Imogen` · GPU Texture Generator
-- · [clayne/nerv_pathtracer](https://github.com/clayne/nerv_pathtracer) — ⭐0 · C++ · ← `Cewein/nerv_pathtracer` · a pathtracer with physically based rendering in mind
+- 🆕 [SejongOpensrc/Imogen](https://github.com/SejongOpensrc/Imogen) — ⭐0 · C · ← `CedricGuillemet/Imogen` · GPU Texture Generator
+- 🆕 [clayne/nerv_pathtracer](https://github.com/clayne/nerv_pathtracer) — ⭐0 · C++ · ← `Cewein/nerv_pathtracer` · a pathtracer with physically based rendering in mind
 - 🆕 [GetsugaTensh0/CCHookReloaded](https://github.com/GetsugaTensh0/CCHookReloaded) — ⭐0 · C · ← `Ch40zz/CCHookReloaded` · A modern, mod independent open source cheat for Enemy Territory
 - 🆕 [RngesusSolutions/CCHookReloaded](https://github.com/RngesusSolutions/CCHookReloaded) — ⭐0 · C · ← `Ch40zz/CCHookReloaded` · A modern, mod independent open source cheat for Enemy Territory
 - 🆕 [donishki/CCHookReloaded](https://github.com/donishki/CCHookReloaded) — ⭐0 · C · ← `Ch40zz/CCHookReloaded` · A modern, mod independent open source cheat for Enemy Territory
@@ -2751,106 +3285,106 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [JoyStickEngine/ImGuizmo](https://github.com/JoyStickEngine/ImGuizmo) — ⭐0 · C++ · ← `CedricGuillemet/ImGuizmo` · Immediate mode 3D gizmo for scene editing and other controls based on Dear Imgui
 - 🆕 [timmy0811/ImGuizmoFor3DCast](https://github.com/timmy0811/ImGuizmoFor3DCast) — ⭐0 · C++ · ← `CedricGuillemet/ImGuizmo` · Immediate mode 3D gizmo for scene editing and other controls based on Dear Imgui | 3DCast - Version
 - · [KamilMensik/Borek-ImGuizmo](https://github.com/KamilMensik/Borek-ImGuizmo) — ⭐0 · ? · ← `CedricGuillemet/ImGuizmo` · Immediate mode 3D gizmo for scene editing and other controls based on Dear Imgui
-- · [aero012/freedom](https://github.com/aero012/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
-- · [Punuy/freedom](https://github.com/Punuy/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
+- 🆕 [aero012/freedom](https://github.com/aero012/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
+- 🆕 [Punuy/freedom](https://github.com/Punuy/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
 - · [Elma-1337/freedom](https://github.com/Elma-1337/freedom) — ⭐0 · ? · ← `Ciremun/freedom` · osu! difficulty changer & bot
-- · [CORKY7412/freedom](https://github.com/CORKY7412/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
-- · [ReimuHakureii/freedom](https://github.com/ReimuHakureii/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
+- 🆕 [CORKY7412/freedom](https://github.com/CORKY7412/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
+- 🆕 [ReimuHakureii/freedom](https://github.com/ReimuHakureii/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
 - · [shonker/freedom](https://github.com/shonker/freedom) — ⭐0 · C++ · ← `Ciremun/freedom` · osu! difficulty changer & bot
 - · [jcooray/CheekyFoveatedDLSS](https://github.com/jcooray/CheekyFoveatedDLSS) — ⭐0 · ? · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
 - · [Chtiblue/CheekyFoveatedDLSS](https://github.com/Chtiblue/CheekyFoveatedDLSS) — ⭐0 · ? · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
 - · [Ppadon/CheekyFoveatedDLSS](https://github.com/Ppadon/CheekyFoveatedDLSS) — ⭐0 · ? · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
 - · [mihmantis/CheekyFoveatedDLSS](https://github.com/mihmantis/CheekyFoveatedDLSS) — ⭐0 · ? · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
-- · [djules75/CheekyFoveatedDLSS](https://github.com/djules75/CheekyFoveatedDLSS) — ⭐0 · C++ · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
-- · [JWackerbauer/CheekyFoveatedDLSS](https://github.com/JWackerbauer/CheekyFoveatedDLSS) — ⭐0 · C++ · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
-- · [Pepper9881/CheekyFoveatedDLSS](https://github.com/Pepper9881/CheekyFoveatedDLSS) — ⭐0 · C++ · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
+- 🆕 [djules75/CheekyFoveatedDLSS](https://github.com/djules75/CheekyFoveatedDLSS) — ⭐0 · C++ · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
+- 🆕 [JWackerbauer/CheekyFoveatedDLSS](https://github.com/JWackerbauer/CheekyFoveatedDLSS) — ⭐0 · C++ · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
+- 🆕 [Pepper9881/CheekyFoveatedDLSS](https://github.com/Pepper9881/CheekyFoveatedDLSS) — ⭐0 · C++ · ← `ClarkCheekyKent/CheekyFoveatedDLSS` · 
 - · [bhrousseau/clownmdemu-frontend](https://github.com/bhrousseau/clownmdemu-frontend) — ⭐0 · ? · ← `Clownacy/clownmdemu-frontend` · Reference standalone frontend for ClownMDEmu, a Sega Mega Drive/Sega Genesis emulator.
-- · [tordona/clownmdemu-frontend](https://github.com/tordona/clownmdemu-frontend) — ⭐0 · C · ← `Clownacy/clownmdemu-frontend` · Unofficial Builds Windows ARM64 - ClownMDEmu - Reference standalone frontend for ClownMDEmu.
+- 🆕 [tordona/clownmdemu-frontend](https://github.com/tordona/clownmdemu-frontend) — ⭐0 · C · ← `Clownacy/clownmdemu-frontend` · Unofficial Builds Windows ARM64 - ClownMDEmu - Reference standalone frontend for ClownMDEmu.
 - · [unicbm/MulNX_CS2](https://github.com/unicbm/MulNX_CS2) — ⭐0 · ? · ← `Co1Swet/MulNX_CS2` · MulNX：立志做 CS2 内容创作核心支柱。 底层操控、实时渲染、并发架构、媒体管线、网络、UI——在一套体系内全部打通，完整开源。 Demo分析、精细录制、运镜导播、画面增强、智能控制、脚本扩展—
-- · [Starfie1d1272/MulNX_CS2](https://github.com/Starfie1d1272/MulNX_CS2) — ⭐0 · C++ · ← `Co1Swet/MulNX_CS2` · 低门槛全栈 CS2 GOTV/Demo 视觉制播平台。硬件级控制、电影运镜、远程网络、实时 GUI，为直播与后期提供极致掌控。Low-barrier full-stack visual product
-- · [Qinchuaa/MulNX_CS2](https://github.com/Qinchuaa/MulNX_CS2) — ⭐0 · C++ · ← `Co1Swet/MulNX_CS2` · 在原有MulNX_CS2项目的基础上集成了各类功能至一个GUI中，并为元素与解决方案实现了二次抽象。该仓库会在上游仓库更新相应功能后删除
-- · [study-game-engines/dx11engine](https://github.com/study-game-engines/dx11engine) — ⭐0 · C++ · ← `Code-Gains/chord-engine` · DirectX11 graphics engine to learn the basics of graphics programming.
+- 🆕 [Starfie1d1272/MulNX_CS2](https://github.com/Starfie1d1272/MulNX_CS2) — ⭐0 · C++ · ← `Co1Swet/MulNX_CS2` · 低门槛全栈 CS2 GOTV/Demo 视觉制播平台。硬件级控制、电影运镜、远程网络、实时 GUI，为直播与后期提供极致掌控。Low-barrier full-stack visual product
+- 🆕 [Qinchuaa/MulNX_CS2](https://github.com/Qinchuaa/MulNX_CS2) — ⭐0 · C++ · ← `Co1Swet/MulNX_CS2` · 在原有MulNX_CS2项目的基础上集成了各类功能至一个GUI中，并为元素与解决方案实现了二次抽象。该仓库会在上游仓库更新相应功能后删除
+- 🆕 [study-game-engines/dx11engine](https://github.com/study-game-engines/dx11engine) — ⭐0 · C++ · ← `Code-Gains/chord-engine` · DirectX11 graphics engine to learn the basics of graphics programming.
 - · [Yahaha3/Bamboo](https://github.com/Yahaha3/Bamboo) — ⭐0 · ? · ← `Code-Guy/Bamboo` · A modern cross-platform game engine via vulkan and c++17.
-- · [yamixdev/mecmp](https://github.com/yamixdev/mecmp) — ⭐0 · C++ · ← `CodeNameMeteor/mecmp` · Multiplayer Mod for Mirror's Edge Catalyst
-- · [selfAndrewKB/mecmp](https://github.com/selfAndrewKB/mecmp) — ⭐0 · C++ · ← `CodeNameMeteor/mecmp` · Multiplayer Mod for Mirror's Edge Catalyst
-- · [TheNollz/mecmp](https://github.com/TheNollz/mecmp) — ⭐0 · C++ · ← `CodeNameMeteor/mecmp` · Multiplayer Mod for Mirror's Edge Catalyst
+- 🆕 [yamixdev/mecmp](https://github.com/yamixdev/mecmp) — ⭐0 · C++ · ← `CodeNameMeteor/mecmp` · Multiplayer Mod for Mirror's Edge Catalyst
+- 🆕 [selfAndrewKB/mecmp](https://github.com/selfAndrewKB/mecmp) — ⭐0 · C++ · ← `CodeNameMeteor/mecmp` · Multiplayer Mod for Mirror's Edge Catalyst
+- 🆕 [TheNollz/mecmp](https://github.com/TheNollz/mecmp) — ⭐0 · C++ · ← `CodeNameMeteor/mecmp` · Multiplayer Mod for Mirror's Edge Catalyst
 - · [toni269/goodluckOS](https://github.com/toni269/goodluckOS) — ⭐0 · ? · ← `CodeZombie/goodluckOS` · Custom Firmware For the GA36-MB
-- · [igol23/goodluckOS](https://github.com/igol23/goodluckOS) — ⭐0 · C++ · ← `CodeZombie/goodluckOS` · Custom Firmware For the GA36-MB
-- · [YARA-2002/goodluckOS](https://github.com/YARA-2002/goodluckOS) — ⭐0 · C++ · ← `CodeZombie/goodluckOS` · Custom Firmware For the GA36-MB
-- · [rincewindcz/goodluckOS](https://github.com/rincewindcz/goodluckOS) — ⭐0 · C++ · ← `CodeZombie/goodluckOS` · Custom Firmware For the GA36-MB
-- · [muhammedbyk/goodluckOS](https://github.com/muhammedbyk/goodluckOS) — ⭐0 · C++ · ← `CodeZombie/goodluckOS` · test 
+- 🆕 [igol23/goodluckOS](https://github.com/igol23/goodluckOS) — ⭐0 · C++ · ← `CodeZombie/goodluckOS` · Custom Firmware For the GA36-MB
+- 🆕 [YARA-2002/goodluckOS](https://github.com/YARA-2002/goodluckOS) — ⭐0 · C++ · ← `CodeZombie/goodluckOS` · Custom Firmware For the GA36-MB
+- 🆕 [rincewindcz/goodluckOS](https://github.com/rincewindcz/goodluckOS) — ⭐0 · C++ · ← `CodeZombie/goodluckOS` · Custom Firmware For the GA36-MB
+- 🆕 [muhammedbyk/goodluckOS](https://github.com/muhammedbyk/goodluckOS) — ⭐0 · C++ · ← `CodeZombie/goodluckOS` · test 
 - 🆕 [TwinkieTweaks/Veridian](https://github.com/TwinkieTweaks/Veridian) — ⭐0 · C++ · ← `CodyNinja1/Veridian` · A fork of Veridian, the settings manager built with INI files and dear ImGui, used for Twinkie.
-- · [FZKiritsugu/ReverseSock5Proxy](https://github.com/FZKiritsugu/ReverseSock5Proxy) — ⭐0 · C · ← `Coldzer0/ReverseSock5Proxy` · A tiny Reverse Sock5 Proxy written in C :V
+- 🆕 [FZKiritsugu/ReverseSock5Proxy](https://github.com/FZKiritsugu/ReverseSock5Proxy) — ⭐0 · C · ← `Coldzer0/ReverseSock5Proxy` · A tiny Reverse Sock5 Proxy written in C :V
 - · [Yeah9782/ReverseSock5Proxy](https://github.com/Yeah9782/ReverseSock5Proxy) — ⭐0 · C · ← `Coldzer0/ReverseSock5Proxy` · A tiny Reverse Sock5 Proxy written in C :V
-- · [ASkyeye/ReverseSock5Proxy](https://github.com/ASkyeye/ReverseSock5Proxy) — ⭐0 · C · ← `Coldzer0/ReverseSock5Proxy` · A tiny Reverse Sock5 Proxy written in C :V
+- 🆕 [ASkyeye/ReverseSock5Proxy](https://github.com/ASkyeye/ReverseSock5Proxy) — ⭐0 · C · ← `Coldzer0/ReverseSock5Proxy` · A tiny Reverse Sock5 Proxy written in C :V
 - · [acererak-casts-disintegrate/Cataclysm-DDA](https://github.com/acererak-casts-disintegrate/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [kfsass/Cataclysm-DDA](https://github.com/kfsass/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [profdiegocbcastro/Cataclysm-DDA](https://github.com/profdiegocbcastro/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [J0hnForcolin/Cataclysm-DDA](https://github.com/J0hnForcolin/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [YSun-Top/Cataclysm-DDA](https://github.com/YSun-Top/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [kfsass/Cataclysm-DDA](https://github.com/kfsass/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [profdiegocbcastro/Cataclysm-DDA](https://github.com/profdiegocbcastro/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [J0hnForcolin/Cataclysm-DDA](https://github.com/J0hnForcolin/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [YSun-Top/Cataclysm-DDA](https://github.com/YSun-Top/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [datner/Cataclysm-DDA](https://github.com/datner/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Nicolai-67/Cataclysm-DDA](https://github.com/Nicolai-67/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Medecube/Cataclysm-DDA](https://github.com/Medecube/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [PonyDev1337/Cataclysm-DDA](https://github.com/PonyDev1337/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Rowanisaacs33/Cataclysm-DDA](https://github.com/Rowanisaacs33/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [suspiciousdogfish/Cataclysm-DDA](https://github.com/suspiciousdogfish/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Nicolai-67/Cataclysm-DDA](https://github.com/Nicolai-67/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Medecube/Cataclysm-DDA](https://github.com/Medecube/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [PonyDev1337/Cataclysm-DDA](https://github.com/PonyDev1337/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Rowanisaacs33/Cataclysm-DDA](https://github.com/Rowanisaacs33/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [suspiciousdogfish/Cataclysm-DDA](https://github.com/suspiciousdogfish/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [intrvnus/Cataclysm-DDA-extended](https://github.com/intrvnus/Cataclysm-DDA-extended) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · CDDA .exe compiler to extend modding support and capabilities.
 - · [tvhuy99-web/Abcd-huy](https://github.com/tvhuy99-web/Abcd-huy) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · 
-- · [bloomcards/Cataclysm-DDA](https://github.com/bloomcards/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [DangerousMilk/Cataclysm-DDA](https://github.com/DangerousMilk/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [liangxudongsun/Cataclysm-DDA](https://github.com/liangxudongsun/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · 以末日世界为背景的回合制生存游戏《Cataclysm: Dark Days Ahead》。
+- 🆕 [bloomcards/Cataclysm-DDA](https://github.com/bloomcards/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [DangerousMilk/Cataclysm-DDA](https://github.com/DangerousMilk/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [liangxudongsun/Cataclysm-DDA](https://github.com/liangxudongsun/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · 以末日世界为背景的回合制生存游戏《Cataclysm: Dark Days Ahead》。
 - · [andy1912/Cataclysm-DDA](https://github.com/andy1912/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [eugene-lesnov/Cataclysm-DDA](https://github.com/eugene-lesnov/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [dvenum/Cataclysm-DDA](https://github.com/dvenum/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [eugene-lesnov/Cataclysm-DDA](https://github.com/eugene-lesnov/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [dvenum/Cataclysm-DDA](https://github.com/dvenum/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [grzezlo/Cataclysm-DDA-accessible](https://github.com/grzezlo/Cataclysm-DDA-accessible) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · accessible for users of screen readers (NVDA at the moment) version of Cataclysm - Dark Days Ahead. 
 - · [oncehere/Cataclysm-Phantom-Hope](https://github.com/oncehere/Cataclysm-Phantom-Hope) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm: Phantom Hope (CPH). A CDDA fork incorporating CCB updates while preserving source history
-- · [csandwith/Cataclysm-DDA](https://github.com/csandwith/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Zhangbu/Cataclysm-DDA](https://github.com/Zhangbu/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [lucidiousgibs/cataclysm-dda](https://github.com/lucidiousgibs/cataclysm-dda) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [phoenix492/Cataclysm-DDA](https://github.com/phoenix492/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Proflig/Cataclysm-DDA](https://github.com/Proflig/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [ww2245/Cataclysm-DDA](https://github.com/ww2245/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Kai7788/Cataclysm-DDA](https://github.com/Kai7788/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Parhynr/Cataclysm-DDA](https://github.com/Parhynr/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [csandwith/Cataclysm-DDA](https://github.com/csandwith/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Zhangbu/Cataclysm-DDA](https://github.com/Zhangbu/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [lucidiousgibs/cataclysm-dda](https://github.com/lucidiousgibs/cataclysm-dda) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [phoenix492/Cataclysm-DDA](https://github.com/phoenix492/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Proflig/Cataclysm-DDA](https://github.com/Proflig/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [ww2245/Cataclysm-DDA](https://github.com/ww2245/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Kai7788/Cataclysm-DDA](https://github.com/Kai7788/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Parhynr/Cataclysm-DDA](https://github.com/Parhynr/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [Sinom1989/Cataclysm-DDA](https://github.com/Sinom1989/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [Snigdha-new/Cataclysm-DDA](https://github.com/Snigdha-new/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [DavidMamreyan/Cataclysm-DDA](https://github.com/DavidMamreyan/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [DavidMamreyan/Cataclysm-DDA](https://github.com/DavidMamreyan/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [JohSchneider/Cataclysm-DDA](https://github.com/JohSchneider/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [GrainRainZQ/Cataclysm-DDA-FNTE](https://github.com/GrainRainZQ/Cataclysm-DDA-FNTE) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [GrainRainZQ/Cataclysm-DDA-FNTE](https://github.com/GrainRainZQ/Cataclysm-DDA-FNTE) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [ctharvey/Cataclysm-DDA](https://github.com/ctharvey/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [batalanga/Cataclysm-DDA](https://github.com/batalanga/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [batalanga/Cataclysm-DDA](https://github.com/batalanga/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [Alexm-wq/Cataclysm-DDA](https://github.com/Alexm-wq/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [pvorselaars/Cataclysm-DDA](https://github.com/pvorselaars/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [AkirasArcade/Cataclysm-DDA](https://github.com/AkirasArcade/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [pvorselaars/Cataclysm-DDA](https://github.com/pvorselaars/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [AkirasArcade/Cataclysm-DDA](https://github.com/AkirasArcade/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [xtsm/Cataclysm-DDA](https://github.com/xtsm/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [nickkk2332/nickclysm](https://github.com/nickkk2332/nickclysm) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · A rewrite and optimization / expansion of CDDA.
-- · [a328929/dda](https://github.com/a328929/dda) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Relvl/Cataclysm-DDA](https://github.com/Relvl/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [LightCaptain/Cataclysm-DDA](https://github.com/LightCaptain/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [sunknown/Cataclysm-DDA](https://github.com/sunknown/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [viktor-svirsky/Cataclysm-DDA](https://github.com/viktor-svirsky/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [kuutekitty/Cataclysm-DDA-kitties](https://github.com/kuutekitty/Cataclysm-DDA-kitties) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [blitzy-research/Cataclysm-DDA](https://github.com/blitzy-research/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [ajisaac/Cataclysm-DDA](https://github.com/ajisaac/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [a328929/dda](https://github.com/a328929/dda) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Relvl/Cataclysm-DDA](https://github.com/Relvl/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [LightCaptain/Cataclysm-DDA](https://github.com/LightCaptain/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [sunknown/Cataclysm-DDA](https://github.com/sunknown/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [viktor-svirsky/Cataclysm-DDA](https://github.com/viktor-svirsky/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [kuutekitty/Cataclysm-DDA-kitties](https://github.com/kuutekitty/Cataclysm-DDA-kitties) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [blitzy-research/Cataclysm-DDA](https://github.com/blitzy-research/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [ajisaac/Cataclysm-DDA](https://github.com/ajisaac/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [Toribash67/Cataclysm-DDA](https://github.com/Toribash67/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [EndsM/Cataclysm-DDA](https://github.com/EndsM/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [alexclaydon/Cataclysm-DDA](https://github.com/alexclaydon/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [ppker/Cataclysm-DDA](https://github.com/ppker/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [EndsM/Cataclysm-DDA](https://github.com/EndsM/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [alexclaydon/Cataclysm-DDA](https://github.com/alexclaydon/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [ppker/Cataclysm-DDA](https://github.com/ppker/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [Cossy179/Cataclysm-DDA](https://github.com/Cossy179/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Aniseto/Cataclysm-DDA](https://github.com/Aniseto/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [bobokapi/Cataclysm-DDA](https://github.com/bobokapi/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Blitzy-Sandbox/Cataclysm-DDA](https://github.com/Blitzy-Sandbox/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [Xonnoroth/Cataclysm-DDA](https://github.com/Xonnoroth/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Aniseto/Cataclysm-DDA](https://github.com/Aniseto/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [bobokapi/Cataclysm-DDA](https://github.com/bobokapi/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Blitzy-Sandbox/Cataclysm-DDA](https://github.com/Blitzy-Sandbox/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [Xonnoroth/Cataclysm-DDA](https://github.com/Xonnoroth/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [ColorYak/cdda-fork](https://github.com/ColorYak/cdda-fork) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · For experiments and upstream PRs
-- · [HolyPedantic/Cataclysm-DDA](https://github.com/HolyPedantic/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- · [armaswiss/CDDA-ArmaSwiss](https://github.com/armaswiss/CDDA-ArmaSwiss) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Just really to add -powder to the name of chemicals that are in powder form but lack the word, in re
-- · [saviliana/Cataclysm-DDA](https://github.com/saviliana/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [HolyPedantic/Cataclysm-DDA](https://github.com/HolyPedantic/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
+- 🆕 [armaswiss/CDDA-ArmaSwiss](https://github.com/armaswiss/CDDA-ArmaSwiss) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Just really to add -powder to the name of chemicals that are in powder form but lack the word, in re
+- 🆕 [saviliana/Cataclysm-DDA](https://github.com/saviliana/Cataclysm-DDA) — ⭐0 · C++ · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - · [olivia-fl/Cataclysm-DDA](https://github.com/olivia-fl/Cataclysm-DDA) — ⭐0 · ? · ← `CleverRaven/Cataclysm-DDA` · Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
 - 🆕 [fengjixuchui/Millin-Injector](https://github.com/fengjixuchui/Millin-Injector) — ⭐0 · C++ · ← `ContionMig/Millin-Injector` · Millin Injector offers many features which can aid in creating usermode cheats. Its meant to be ligh
-- · [AboutUnity/DXHRDC-GFX](https://github.com/AboutUnity/DXHRDC-GFX) — ⭐0 · C++ · ← `CookiePLMonster/DXHRDC-GFX` · A plugin for Deus Ex: Human Revolution Director's Cut, restoring the gold filter, post processing an
+- 🆕 [AboutUnity/DXHRDC-GFX](https://github.com/AboutUnity/DXHRDC-GFX) — ⭐0 · C++ · ← `CookiePLMonster/DXHRDC-GFX` · A plugin for Deus Ex: Human Revolution Director's Cut, restoring the gold filter, post processing an
 - 🆕 [fengjixuchui/SagaanTheEpic-Millin-Hack-SMH-Kernel](https://github.com/fengjixuchui/SagaanTheEpic-Millin-Hack-SMH-Kernel) — ⭐0 · C · ← `ContionMig/Simple-Millin-Kernel` · Just a thing i am trying to do, testing some things out and so on. This is for a game called csgo an
 - · [Just-Kiel/Coollab](https://github.com/Just-Kiel/Coollab) — ⭐0 · C++ · ← `Coollab-Art/Coollab` · ✨ Generative visuals for everyone ✨
-- · [JordanRoberty/Lab](https://github.com/JordanRoberty/Lab) — ⭐0 · C++ · ← `Coollab-Art/Coollab` · A place to experiment with Cool and develop it
+- 🆕 [JordanRoberty/Lab](https://github.com/JordanRoberty/Lab) — ⭐0 · C++ · ← `Coollab-Art/Coollab` · A place to experiment with Cool and develop it
 - · [EricYoong/PUBG_SDK](https://github.com/EricYoong/PUBG_SDK) — ⭐0 · C++ · ← `CornerCry1998/PUBG_SDK` · 
 - 🆕 [fengjixuchui/CSGOHacks](https://github.com/fengjixuchui/CSGOHacks) — ⭐0 · C++ · ← `CrackerCat/CSGOHacks` · Proof of Concept that cheats are very common in CSGO and Valve needs to do something about it :/
 - · [jordinb/fivem-crit_PauseMenu](https://github.com/jordinb/fivem-crit_PauseMenu) — ⭐0 · Lua · ← `CritteRo/crit_PauseMenu` · A NUI PauseMenu resource for FiveM, keeping the same esthetic as the regular in-game one.
@@ -2885,58 +3419,58 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [crwusiz/CrealityPrint](https://github.com/crwusiz/CrealityPrint) — ⭐0 · C++ · ← `CrealityOfficial/CrealityPrint` · 
 - · [thuttu/CrealityPrint](https://github.com/thuttu/CrealityPrint) — ⭐0 · C++ · ← `CrealityOfficial/CrealityPrint` · 
 - · [doyoung413/CubeEngine](https://github.com/doyoung413/CubeEngine) — ⭐0 · C · ← `CubeBerry/CubeEngine` · OpenGL & Vulkan Rendering Engine Written In C++
-- · [IgorOffline/Cure-Audio-Scream](https://github.com/IgorOffline/Cure-Audio-Scream) — ⭐0 · C · ← `Cure-Audio/Scream` · Scream is a free, open source distortion plugin inspired by the iconic 2010 era “Scream” sound, buil
+- 🆕 [IgorOffline/Cure-Audio-Scream](https://github.com/IgorOffline/Cure-Audio-Scream) — ⭐0 · C · ← `Cure-Audio/Scream` · Scream is a free, open source distortion plugin inspired by the iconic 2010 era “Scream” sound, buil
 - · [mri-Qbox-Brasil/cuchi_computer](https://github.com/mri-Qbox-Brasil/cuchi_computer) — ⭐0 · JavaScript · ← `Cu-chi/cuchi_computer` · FiveM In-Game computers and laptops
 - · [Blackbandit1804/cuchi_computer](https://github.com/Blackbandit1804/cuchi_computer) — ⭐0 · JavaScript · ← `Cu-chi/cuchi_computer` · FiveM In-Game computers and laptops
 - · [Nanorithm/cuchi_computer](https://github.com/Nanorithm/cuchi_computer) — ⭐0 · JavaScript · ← `Cu-chi/cuchi_computer` · FiveM In-Game computers and laptops
 - · [iplayer1337fivem/cuchi_computer](https://github.com/iplayer1337fivem/cuchi_computer) — ⭐0 · JavaScript · ← `Cu-chi/cuchi_computer` · FiveM In-Game computers and laptops
-- · [RavenWolf-gamedev-ecs/vkfw](https://github.com/RavenWolf-gamedev-ecs/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
-- · [I-OCode/vkfw](https://github.com/I-OCode/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
-- · [Stef-2/vkfw](https://github.com/Stef-2/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
-- · [Arialonomus/vkfw](https://github.com/Arialonomus/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
-- · [jkammerland/vkfw](https://github.com/jkammerland/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
-- · [cykrr/vkfw](https://github.com/cykrr/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
-- · [alxdb/vkfw](https://github.com/alxdb/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
-- · [ChameleonOS/android_external_quake](https://github.com/ChameleonOS/android_external_quake) — ⭐0 · C++ · ← `CyanogenMod/android_external_quake` · 
+- 🆕 [RavenWolf-gamedev-ecs/vkfw](https://github.com/RavenWolf-gamedev-ecs/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
+- 🆕 [I-OCode/vkfw](https://github.com/I-OCode/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
+- 🆕 [Stef-2/vkfw](https://github.com/Stef-2/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
+- 🆕 [Arialonomus/vkfw](https://github.com/Arialonomus/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
+- 🆕 [jkammerland/vkfw](https://github.com/jkammerland/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
+- 🆕 [cykrr/vkfw](https://github.com/cykrr/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
+- 🆕 [alxdb/vkfw](https://github.com/alxdb/vkfw) — ⭐0 · C++ · ← `Cvelth/vkfw` · Open-Source C++ bindings for glfw (www.glfw.org) in the style of Vulkan-Hpp
+- 🆕 [ChameleonOS/android_external_quake](https://github.com/ChameleonOS/android_external_quake) — ⭐0 · C++ · ← `CyanogenMod/android_external_quake` · 
 - · [mihmantis/BotW-BetterVR](https://github.com/mihmantis/BotW-BetterVR) — ⭐0 · ? · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [ChristopherCarson/BotW-BetterVR](https://github.com/ChristopherCarson/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [ChristopherCarson/BotW-BetterVR](https://github.com/ChristopherCarson/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
 - · [1nsaint/BotW-BetterVR](https://github.com/1nsaint/BotW-BetterVR) — ⭐0 · ? · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [VonDaChi/BotW-BetterVR](https://github.com/VonDaChi/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [gonzalovsilva/BotW-BetterVR](https://github.com/gonzalovsilva/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [tencentmalos/BotW-BetterVR](https://github.com/tencentmalos/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [ghostseed954/BotW-BetterVR](https://github.com/ghostseed954/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [Craftyawesome/BotW-BetterVR](https://github.com/Craftyawesome/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [feiyunwill/BotW-BetterVR](https://github.com/feiyunwill/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [FirEmerald/BotW-BetterVR](https://github.com/FirEmerald/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [PILIX123/botw-bettervr](https://github.com/PILIX123/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [Reivaxmar/BotW-BetterVR](https://github.com/Reivaxmar/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [UXVirtual/BotW-BetterVR](https://github.com/UXVirtual/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [CrispyBuns/BotW-BetterVR](https://github.com/CrispyBuns/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [BadLord1st/botw-bettervr](https://github.com/BadLord1st/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [VonDaChi/BotW-BetterVR](https://github.com/VonDaChi/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [gonzalovsilva/BotW-BetterVR](https://github.com/gonzalovsilva/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [tencentmalos/BotW-BetterVR](https://github.com/tencentmalos/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [ghostseed954/BotW-BetterVR](https://github.com/ghostseed954/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [Craftyawesome/BotW-BetterVR](https://github.com/Craftyawesome/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [feiyunwill/BotW-BetterVR](https://github.com/feiyunwill/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [FirEmerald/BotW-BetterVR](https://github.com/FirEmerald/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [PILIX123/botw-bettervr](https://github.com/PILIX123/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [Reivaxmar/BotW-BetterVR](https://github.com/Reivaxmar/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [UXVirtual/BotW-BetterVR](https://github.com/UXVirtual/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [CrispyBuns/BotW-BetterVR](https://github.com/CrispyBuns/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [BadLord1st/botw-bettervr](https://github.com/BadLord1st/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
 - · [reynaldots/BotW-BetterVR](https://github.com/reynaldots/BotW-BetterVR) — ⭐0 · ? · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [pixel0verflow/BotW-BetterVR](https://github.com/pixel0verflow/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [Daniel-MM-Baptista/BotW-BetterVR](https://github.com/Daniel-MM-Baptista/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [gmy771810930/BotW-BetterVR](https://github.com/gmy771810930/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [Fynn9563/BotW-BetterVR](https://github.com/Fynn9563/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [MKK97-KS/BotW-BetterVR](https://github.com/MKK97-KS/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [blackletum/BotW-BetterVR](https://github.com/blackletum/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [grey-joule/BotW-BetterVR](https://github.com/grey-joule/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [RichardTrott/botw-bettervr](https://github.com/RichardTrott/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [JesusRojass/BotW-BetterVR](https://github.com/JesusRojass/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [irion4686/BotW-BetterVR](https://github.com/irion4686/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [scyrych/BotW-BetterVR](https://github.com/scyrych/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [MadMax1960/BotW-BetterVR](https://github.com/MadMax1960/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [The24Kings/botw-bettervr](https://github.com/The24Kings/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [Chipdancer/botw-bettervr](https://github.com/Chipdancer/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [Doctordefector/BotW-BetterVR-Backup](https://github.com/Doctordefector/BotW-BetterVR-Backup) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
-- · [RePod/Diva-Archipelago-Mod](https://github.com/RePod/Diva-Archipelago-Mod) — ⭐0 · C++ · ← `Cynichill/Diva-Archipelago-Mod` · A Diva mod to communicate with the Mega Mix AP Client
-- · [coffeecode3d/Kalamar](https://github.com/coffeecode3d/Kalamar) — ⭐0 · C · ← `CyriacFR/Kalamar` · Splatoon 3 on PC: launcher and engine that build a native Windows version of the game from your own 
+- 🆕 [pixel0verflow/BotW-BetterVR](https://github.com/pixel0verflow/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [Daniel-MM-Baptista/BotW-BetterVR](https://github.com/Daniel-MM-Baptista/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [gmy771810930/BotW-BetterVR](https://github.com/gmy771810930/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [Fynn9563/BotW-BetterVR](https://github.com/Fynn9563/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [MKK97-KS/BotW-BetterVR](https://github.com/MKK97-KS/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [blackletum/BotW-BetterVR](https://github.com/blackletum/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [grey-joule/BotW-BetterVR](https://github.com/grey-joule/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [RichardTrott/botw-bettervr](https://github.com/RichardTrott/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [JesusRojass/BotW-BetterVR](https://github.com/JesusRojass/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [irion4686/BotW-BetterVR](https://github.com/irion4686/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [scyrych/BotW-BetterVR](https://github.com/scyrych/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [MadMax1960/BotW-BetterVR](https://github.com/MadMax1960/BotW-BetterVR) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [The24Kings/botw-bettervr](https://github.com/The24Kings/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [Chipdancer/botw-bettervr](https://github.com/Chipdancer/botw-bettervr) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [Doctordefector/BotW-BetterVR-Backup](https://github.com/Doctordefector/BotW-BetterVR-Backup) — ⭐0 · C · ← `Crementif/BotW-BetterVR` · A project aimed at providing a better PC VR mode for BotW using the Cemu emulator
+- 🆕 [RePod/Diva-Archipelago-Mod](https://github.com/RePod/Diva-Archipelago-Mod) — ⭐0 · C++ · ← `Cynichill/Diva-Archipelago-Mod` · A Diva mod to communicate with the Mega Mix AP Client
+- 🆕 [coffeecode3d/Kalamar](https://github.com/coffeecode3d/Kalamar) — ⭐0 · C · ← `CyriacFR/Kalamar` · Splatoon 3 on PC: launcher and engine that build a native Windows version of the game from your own 
 - 🆕 [ArnoChenFx/godot-imgui](https://github.com/ArnoChenFx/godot-imgui) — ⭐0 · C++ · ← `D4r3NPo/godot-imgui` · A Dear ImGui binding for Godot 4.3+ using GDExtension (C++)
 - 🆕 [rethesda/dMenu](https://github.com/rethesda/dMenu) — ⭐0 · C++ · ← `D7ry/dMenu` · Cheat menu implemented in Imgui for Skyrim Special edition
 - 🆕 [clayne/dMenu](https://github.com/clayne/dMenu) — ⭐0 · C++ · ← `D7ry/dMenu` · Cheat menu implemented in Imgui for Skyrim Special edition
-- · [Muihsa/F4-OpenAnimationReplacer](https://github.com/Muihsa/F4-OpenAnimationReplacer) — ⭐0 · C++ · ← `DCCStudios/F4-OpenAnimationReplacer` · A conversion of Open Animation Replacer for Fallout 4.
+- 🆕 [Muihsa/F4-OpenAnimationReplacer](https://github.com/Muihsa/F4-OpenAnimationReplacer) — ⭐0 · C++ · ← `DCCStudios/F4-OpenAnimationReplacer` · A conversion of Open Animation Replacer for Fallout 4.
 - · [hiddenhari/F4-OpenAnimationReplacer](https://github.com/hiddenhari/F4-OpenAnimationReplacer) — ⭐0 · ? · ← `DCCStudios/F4-OpenAnimationReplacer` · A conversion of Open Animation Replacer for Fallout 4.
-- · [wushen233/F4-OpenAnimationReplacer](https://github.com/wushen233/F4-OpenAnimationReplacer) — ⭐0 · C++ · ← `DCCStudios/F4-OpenAnimationReplacer` · A conversion of Open Animation Replacer for Fallout 4.
+- 🆕 [wushen233/F4-OpenAnimationReplacer](https://github.com/wushen233/F4-OpenAnimationReplacer) — ⭐0 · C++ · ← `DCCStudios/F4-OpenAnimationReplacer` · A conversion of Open Animation Replacer for Fallout 4.
 - · [marekbujko/Flipper-ARF](https://github.com/marekbujko/Flipper-ARF) — ⭐0 · C · ← `D4C1-Labs/Flipper-ARF` · Flipper-ARF – A research-focused firmware project for automotive systems.
 - · [bababooex/Flipper-ARF](https://github.com/bababooex/Flipper-ARF) — ⭐0 · C · ← `D4C1-Labs/Flipper-ARF` · Flipper-ARF – A research-focused firmware project for automotive systems.
 - · [bpcyril-jpg/Flipper-ARF](https://github.com/bpcyril-jpg/Flipper-ARF) — ⭐0 · C · ← `D4C1-Labs/Flipper-ARF` · Flipper-ARF – A research-focused firmware project for automotive systems.
@@ -2947,18 +3481,18 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Mullking/Flipper-ARF](https://github.com/Mullking/Flipper-ARF) — ⭐0 · C · ← `D4C1-Labs/Flipper-ARF` · Flipper-ARF – A research-focused firmware project for automotive systems.
 - · [ASpr80/Flipper-ARF](https://github.com/ASpr80/Flipper-ARF) — ⭐0 · C · ← `D4C1-Labs/Flipper-ARF` · Flipper-ARF – A research-focused firmware project for automotive systems.
 - · [t4c/Flipper-ARF](https://github.com/t4c/Flipper-ARF) — ⭐0 · C · ← `D4C1-Labs/Flipper-ARF` · Flipper-ARF – A research-focused firmware project for automotive systems.
-- · [marklove5102/KRNLDriver](https://github.com/marklove5102/KRNLDriver) — ⭐0 · C++ · ← `DErDYAST1R/KRNLDriver` · My personal / private P2C Project undetected for 8- Months Straight leaked & resold so I am publishi
-- · [fengjixuchui/KRNLDriver](https://github.com/fengjixuchui/KRNLDriver) — ⭐0 · C++ · ← `DErDYAST1R/KRNLDriver` · My personal / private P2C Project undetected for 8- Months Straight leaked & resold so I am publishi
+- 🆕 [marklove5102/KRNLDriver](https://github.com/marklove5102/KRNLDriver) — ⭐0 · C++ · ← `DErDYAST1R/KRNLDriver` · My personal / private P2C Project undetected for 8- Months Straight leaked & resold so I am publishi
+- 🆕 [fengjixuchui/KRNLDriver](https://github.com/fengjixuchui/KRNLDriver) — ⭐0 · C++ · ← `DErDYAST1R/KRNLDriver` · My personal / private P2C Project undetected for 8- Months Straight leaked & resold so I am publishi
 - 🆕 [Simon-L/imgui-template-plugin](https://github.com/Simon-L/imgui-template-plugin) — ⭐0 · C++ · ← `DISTRHO/imgui-template-plugin` · Template repository for doing audio plugins with DPF and ImGui 
 - 🆕 [ghostintheshell-192/ImGuiDot](https://github.com/ghostintheshell-192/ImGuiDot) — ⭐0 · C++ · ← `DPD85/ImGuiDot` · Render a simple Graphviz diagram in ImGui, like a widget, directly from the DOT language.
 - · [dizzyshmizzy/CSGO_Public](https://github.com/dizzyshmizzy/CSGO_Public) — ⭐0 · C++ · ← `DROPLOTHUB/CSGO_Public` · CSGO/CS2 DMA external (ImGui) - FPGA / MemProcFS
 - · [banbao990/ReSTIR_PT](https://github.com/banbao990/ReSTIR_PT) — ⭐0 · ? · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
-- · [rizky-herucakra/ReSTIR_PT](https://github.com/rizky-herucakra/ReSTIR_PT) — ⭐0 · C++ · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
-- · [stanleylin924/ReSTIR_PT](https://github.com/stanleylin924/ReSTIR_PT) — ⭐0 · C++ · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
+- 🆕 [rizky-herucakra/ReSTIR_PT](https://github.com/rizky-herucakra/ReSTIR_PT) — ⭐0 · C++ · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
+- 🆕 [stanleylin924/ReSTIR_PT](https://github.com/stanleylin924/ReSTIR_PT) — ⭐0 · C++ · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
 - · [SirKero/ReSTIR_PT](https://github.com/SirKero/ReSTIR_PT) — ⭐0 · ? · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
-- · [brabbitdousha/ReSTIR_PT](https://github.com/brabbitdousha/ReSTIR_PT) — ⭐0 · C++ · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
+- 🆕 [brabbitdousha/ReSTIR_PT](https://github.com/brabbitdousha/ReSTIR_PT) — ⭐0 · C++ · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
 - · [guoxx/ReSTIR_PT](https://github.com/guoxx/ReSTIR_PT) — ⭐0 · ? · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
-- · [faizol/ReSTIR_PT](https://github.com/faizol/ReSTIR_PT) — ⭐0 · C++ · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
+- 🆕 [faizol/ReSTIR_PT](https://github.com/faizol/ReSTIR_PT) — ⭐0 · C++ · ← `DQLin/ReSTIR_PT` · Source Code for SIGGRAPH 2022 Paper "Generalized Resampled Importance Sampling: Foundations of ReSTI
 - · [miguelrodrigueztorrente/JM-Engine](https://github.com/miguelrodrigueztorrente/JM-Engine) — ⭐0 · C++ · ← `DaniMariages/DaTo-Engine` · 
 - · [Huitzilopochtli-98/dfhack](https://github.com/Huitzilopochtli-98/dfhack) — ⭐0 · ? · ← `DFHack/dfhack` · Memory hacking library for Dwarf Fortress and a set of tools that use it
 - · [dwmuller/dfhack](https://github.com/dwmuller/dfhack) — ⭐0 · ? · ← `DFHack/dfhack` · My fork of DFHack for submitting PRs.
@@ -3051,7 +3585,7 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [UristMcNudist/dfhack](https://github.com/UristMcNudist/dfhack) — ⭐0 · C++ · ← `DFHack/dfhack` · Memory hacking library for Dwarf Fortress and a set of tools that use it
 - 🆕 [suokko/dfhack](https://github.com/suokko/dfhack) — ⭐0 · C++ · ← `DFHack/dfhack` · Memory hacking library for Dwarf Fortress and a set of tools that use it
 - · [Javier111228/DarkTool-Warzone](https://github.com/Javier111228/DarkTool-Warzone) — ⭐0 · C++ · ← `DarkIceXD/DarkTool-Warzone` · Warzone external cheat
-- · [chocoguy/SuperMarioAllStars-Tv](https://github.com/chocoguy/SuperMarioAllStars-Tv) — ⭐0 · C++ · ← `Darhkfox/SuperMarioAllStars` · tvOS port of Super Mario All-Stars (SNES)
+- 🆕 [chocoguy/SuperMarioAllStars-Tv](https://github.com/chocoguy/SuperMarioAllStars-Tv) — ⭐0 · C++ · ← `Darhkfox/SuperMarioAllStars` · tvOS port of Super Mario All-Stars (SNES)
 - · [shonker/DFoundryFX](https://github.com/shonker/DFoundryFX) — ⭐0 · C++ · ← `DarknessFX/DFoundryFX` · Plugin with customizable performance metric charts and STAT commands control panel for Unreal Engine
 - · [lothsun/DayZ-Colorful-UI](https://github.com/lothsun/DayZ-Colorful-UI) — ⭐0 · C · ← `DayZ-n-Chill/DayZ-Colorful-UI` · This is the new home for the source of the DayZ UI Suite known as Colorful UI and all its addons. 
 - · [Dropd3ad/DROPD3ADz-Colorful-UI](https://github.com/Dropd3ad/DROPD3ADz-Colorful-UI) — ⭐0 · C · ← `DayZ-n-Chill/DayZ-Colorful-UI` · This is the new home for the source of the DayZ UI Suite known as Colorful UI and all its addons. 
@@ -3059,10 +3593,10 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [khazaddim/DearCyGui](https://github.com/khazaddim/DearCyGui) — ⭐0 · Python · ← `DearCyGui/DearCyGui` · An multi-platform GUI library for Python based on Dear ImGui with a lot of customization possibiliti
 - · [valmcc/DearCyGui](https://github.com/valmcc/DearCyGui) — ⭐0 · Python · ← `DearCyGui/DearCyGui` · An multi-platform GUI library for Python based on Dear ImGui with a lot of customization possibiliti
 - 🆕 [Dheix/DeltaLoader](https://github.com/Dheix/DeltaLoader) — ⭐0 · C++ · ← `DeltaV-Modding/DeltaLoader` · A Stormworks Custom Code Injector
-- · [higithubhi/DSHBA](https://github.com/higithubhi/DSHBA) — ⭐0 · C++ · ← `DenSinH/DSHBA` · A highly performant GBA emulator with a hardware renderer
+- 🆕 [higithubhi/DSHBA](https://github.com/higithubhi/DSHBA) — ⭐0 · C++ · ← `DenSinH/DSHBA` · A highly performant GBA emulator with a hardware renderer
 - · [ebraminio/ds2xi](https://github.com/ebraminio/ds2xi) — ⭐0 · C++ · ← `Denellyne/PCXSense` · Translates the inputs from the DualSense into XInput making it compatible with any PC Game, supports
-- · [cualquiercosa327/PCXSense](https://github.com/cualquiercosa327/PCXSense) — ⭐0 · C++ · ← `Denellyne/PCXSense` · Translates the inputs from the Dualsense into XInput making it compatible with any PC Game
-- · [clayne/PCXSense](https://github.com/clayne/PCXSense) — ⭐0 · C++ · ← `Denellyne/PCXSense` · Translates the inputs from the Dualsense into XInput making it compatible with any PC Game
+- 🆕 [cualquiercosa327/PCXSense](https://github.com/cualquiercosa327/PCXSense) — ⭐0 · C++ · ← `Denellyne/PCXSense` · Translates the inputs from the Dualsense into XInput making it compatible with any PC Game
+- 🆕 [clayne/PCXSense](https://github.com/clayne/PCXSense) — ⭐0 · C++ · ← `Denellyne/PCXSense` · Translates the inputs from the Dualsense into XInput making it compatible with any PC Game
 - · [NoSuchProcess/derydocaengine](https://github.com/NoSuchProcess/derydocaengine) — ⭐0 · C · ← `Derydoca/derydocaengine` · C++ Game Engine
 - · [GetRektLOL/Moonlight](https://github.com/GetRektLOL/Moonlight) — ⭐0 · C++ · ← `Desire2K17/Moonlight` · 
 - · [tiagomgusmao/openRBRTriples](https://github.com/tiagomgusmao/openRBRTriples) — ⭐0 · ? · ← `Detegr/openRBRTriples` · True triple screen plugin for Richard Burns Rally
@@ -3071,9 +3605,9 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [djdoolky76/Pepsi-CocaCola-SR](https://github.com/djdoolky76/Pepsi-CocaCola-SR) — ⭐0 · C++ · ← `Deuteriunt/Pipsi-SR` · This repository provides code for a simple cheat for the game Honkai Star Rail. For informational pu
 - · [AlistairFox/SDK](https://github.com/AlistairFox/SDK) — ⭐0 · C++ · ← `DimaKuzmin/SDK` · 
 - · [mak8kammerer/DoorsEngine](https://github.com/mak8kammerer/DoorsEngine) — ⭐0 · C++ · ← `DimaSkup/DoorsEngine` · my friend's game engine
-- · [kev4cards/n64](https://github.com/kev4cards/n64) — ⭐0 · C++ · ← `Dillonb/n64` · experimental low-level n64 emulator
-- · [wheremyfoodat/n64](https://github.com/wheremyfoodat/n64) — ⭐0 · C · ← `Dillonb/n64` · experimental low-level n64 emulator
-- · [joehillthunder/displayxr-demo-mediaplayer](https://github.com/joehillthunder/displayxr-demo-mediaplayer) — ⭐0 · C++ · ← `DisplayXR/displayxr-demo-mediaplayer` · Lightweight cross-platform stereo image & video player for the DisplayXR runtime — OpenXR client, Vu
+- 🆕 [kev4cards/n64](https://github.com/kev4cards/n64) — ⭐0 · C++ · ← `Dillonb/n64` · experimental low-level n64 emulator
+- 🆕 [wheremyfoodat/n64](https://github.com/wheremyfoodat/n64) — ⭐0 · C · ← `Dillonb/n64` · experimental low-level n64 emulator
+- 🆕 [joehillthunder/displayxr-demo-mediaplayer](https://github.com/joehillthunder/displayxr-demo-mediaplayer) — ⭐0 · C++ · ← `DisplayXR/displayxr-demo-mediaplayer` · Lightweight cross-platform stereo image & video player for the DisplayXR runtime — OpenXR client, Vu
 - · [leaiss/displayxr-demo-mediaplayer](https://github.com/leaiss/displayxr-demo-mediaplayer) — ⭐0 · ? · ← `DisplayXR/displayxr-demo-mediaplayer` · Lightweight cross-platform stereo image & video player for the DisplayXR runtime — OpenXR client, Vu
 - · [beebui1912/DiligentSamples](https://github.com/beebui1912/DiligentSamples) — ⭐0 · C++ · ← `DiligentGraphics/DiligentSamples` · Sample projects demonstrating the usage of Diligent Engine
 - · [WorldscapeAI/DiligentSamples](https://github.com/WorldscapeAI/DiligentSamples) — ⭐0 · C++ · ← `DiligentGraphics/DiligentSamples` · Sample projects demonstrating the usage of Diligent Engine
@@ -3133,11 +3667,11 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [LongHZ140516/live2d-py](https://github.com/LongHZ140516/live2d-py) — ⭐0 · C++ · ← `EasyLive2D/live2d-py` · Live2D Library for Python (C++ Wrapper): Supports model loading, lip-sync and basic face rigging, pr
 - · [AnyaCoder/live2d-py](https://github.com/AnyaCoder/live2d-py) — ⭐0 · C++ · ← `EasyLive2D/live2d-py` · Live2D Library for Python (C++ Wrapper): Supports model loading, lip-sync and basic face rigging.
 - · [96bearli/live2d-py](https://github.com/96bearli/live2d-py) — ⭐0 · C++ · ← `EasyLive2D/live2d-py` · Live2D for Python (C++ Wrapper): Supports model loading, lip-sync and basic face rigging.
-- · [localevil/OSS-13](https://github.com/localevil/OSS-13) — ⭐0 · C++ · ← `EdgeFortress/OSS-13` · Open Space Station 13 - an open and free Space Station 13 Remake, written in C++ and Python
+- 🆕 [localevil/OSS-13](https://github.com/localevil/OSS-13) — ⭐0 · C++ · ← `EdgeFortress/OSS-13` · Open Space Station 13 - an open and free Space Station 13 Remake, written in C++ and Python
 - · [Insineer/OSS-13](https://github.com/Insineer/OSS-13) — ⭐0 · ? · ← `EdgeFortress/OSS-13` · Open Space Station 13 - an open and free Space Station 13 Remake, written in C++
-- · [sunail/OSS-13](https://github.com/sunail/OSS-13) — ⭐0 · C++ · ← `EdgeFortress/OSS-13` · Open Snail Station 13
-- · [GrazKe/SilkroadReimagined](https://github.com/GrazKe/SilkroadReimagined) — ⭐0 · C++ · ← `Edynu/SilkroadReimagined` · Unofficial open-source rewrite of Silkroad Online (vSRO 1.188) in modern C++20: Vulkan client and mu
-- · [hasandramali/CS-EBOT-LEGACY](https://github.com/hasandramali/CS-EBOT-LEGACY) — ⭐0 · C++ · ← `EfeDursun125/CS-EBOT-LEGACY` · AI Bot for Counter-Strike based on SyPB, fork of YaPB
+- 🆕 [sunail/OSS-13](https://github.com/sunail/OSS-13) — ⭐0 · C++ · ← `EdgeFortress/OSS-13` · Open Snail Station 13
+- 🆕 [GrazKe/SilkroadReimagined](https://github.com/GrazKe/SilkroadReimagined) — ⭐0 · C++ · ← `Edynu/SilkroadReimagined` · Unofficial open-source rewrite of Silkroad Online (vSRO 1.188) in modern C++20: Vulkan client and mu
+- 🆕 [hasandramali/CS-EBOT-LEGACY](https://github.com/hasandramali/CS-EBOT-LEGACY) — ⭐0 · C++ · ← `EfeDursun125/CS-EBOT-LEGACY` · AI Bot for Counter-Strike based on SyPB, fork of YaPB
 - 🆕 [E-Kitten/Valorant-Aim-ESP-Hack](https://github.com/E-Kitten/Valorant-Aim-ESP-Hack) — ⭐0 · C++ · ← `Eirxne/Valorant-Aim-ESP-Hack` ·  An Undetected External Valorant Hack written in C++
 - · [luci53/jl-laptop](https://github.com/luci53/jl-laptop) — ⭐0 · Lua · ← `Ejiy/jl-laptop` · Laptop script for fivem, that has boosting, darkweb, and bennys shop apps
 - · [RilexBTW/jl-laptop](https://github.com/RilexBTW/jl-laptop) — ⭐0 · Lua · ← `Ejiy/jl-laptop` · Laptop script for fivem, that has boosting, darkweb, and bennys shop apps
@@ -3152,48 +3686,48 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [RavenWolf-ecs-engines/EraEngine](https://github.com/RavenWolf-ecs-engines/EraEngine) — ⭐0 · C++ · ← `EldarMuradau/EraEngine` · Open source C++ 3D game engine 
 - · [yanz76/EraEngine](https://github.com/yanz76/EraEngine) — ⭐0 · C++ · ← `EldarMuradau/EraEngine` · Open source C++ 3D game engine 
 - · [EraEngine/EraEngine](https://github.com/EraEngine/EraEngine) — ⭐0 · C++ · ← `EldarMuradau/EraEngine` · ECS-based Era Game Engine
-- · [CataBars/LatticeLab](https://github.com/CataBars/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
-- · [t904y3h-creator/LatticeLab](https://github.com/t904y3h-creator/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
-- · [FordMerding/LatticeLab](https://github.com/FordMerding/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
-- · [applicate2628/LatticeLab](https://github.com/applicate2628/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
-- · [EgorTruee/LatticeLab](https://github.com/EgorTruee/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
-- · [TurboSwin/LatticeLab](https://github.com/TurboSwin/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
-- · [vxjnc/Chemical-simulator](https://github.com/vxjnc/Chemical-simulator) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
+- 🆕 [CataBars/LatticeLab](https://github.com/CataBars/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
+- 🆕 [t904y3h-creator/LatticeLab](https://github.com/t904y3h-creator/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
+- 🆕 [FordMerding/LatticeLab](https://github.com/FordMerding/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
+- 🆕 [applicate2628/LatticeLab](https://github.com/applicate2628/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
+- 🆕 [EgorTruee/LatticeLab](https://github.com/EgorTruee/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
+- 🆕 [TurboSwin/LatticeLab](https://github.com/TurboSwin/LatticeLab) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
+- 🆕 [vxjnc/Chemical-simulator](https://github.com/vxjnc/Chemical-simulator) — ⭐0 · C++ · ← `ElectroZybr/LatticeLab` · 
 - · [Surue/NekoEngine](https://github.com/Surue/NekoEngine) — ⭐0 · C++ · ← `EliasFarhan/NekoEngine` · Generic 3d engine based on SDL2 and OpenGL ES 3/WebGL2
 - · [feltos/NekoEngine](https://github.com/feltos/NekoEngine) — ⭐0 · ? · ← `EliasFarhan/NekoEngine` · Flexible 2d engine used for GPR5100
-- · [hahayoutookind/Axion](https://github.com/hahayoutookind/Axion) — ⭐0 · C · ← `Elinsrc/Axion` · Axion is a modification of the Half-Life client for Xash3D FWGS and GoldSource
-- · [blackletum/Axion](https://github.com/blackletum/Axion) — ⭐0 · C · ← `Elinsrc/Axion` · Axion is a modification of the Half-Life client for Xash3D FWGS and GoldSource
-- · [ST380011A/Axion](https://github.com/ST380011A/Axion) — ⭐0 · C · ← `Elinsrc/Axion` · Axion is a modification of the Half-Life client for Xash3D FWGS and GoldSource
-- · [vsRushy/WhispEngine](https://github.com/vsRushy/WhispEngine) — ⭐0 · C++ · ← `Empty-Whisper/WhispEngine` · https://vsrushy.github.io/WhispEngine/
+- 🆕 [hahayoutookind/Axion](https://github.com/hahayoutookind/Axion) — ⭐0 · C · ← `Elinsrc/Axion` · Axion is a modification of the Half-Life client for Xash3D FWGS and GoldSource
+- 🆕 [blackletum/Axion](https://github.com/blackletum/Axion) — ⭐0 · C · ← `Elinsrc/Axion` · Axion is a modification of the Half-Life client for Xash3D FWGS and GoldSource
+- 🆕 [ST380011A/Axion](https://github.com/ST380011A/Axion) — ⭐0 · C · ← `Elinsrc/Axion` · Axion is a modification of the Half-Life client for Xash3D FWGS and GoldSource
+- 🆕 [vsRushy/WhispEngine](https://github.com/vsRushy/WhispEngine) — ⭐0 · C++ · ← `Empty-Whisper/WhispEngine` · https://vsrushy.github.io/WhispEngine/
 - 🆕 [dankCodeNugs/Esd.GHJ](https://github.com/dankCodeNugs/Esd.GHJ) — ⭐0 · C · ← `Emilprivate/Esd.PZ` · A detailed record of my comprehensive journey into the realm of game hacking.
 - · [Gofrettin/Esd.GHJ](https://github.com/Gofrettin/Esd.GHJ) — ⭐0 · C · ← `Emilprivate/Esd.PZ` · A detailed record of my comprehensive journey into the realm of game hacking.
 - · [Cream-Caramel/Esd.GHJ](https://github.com/Cream-Caramel/Esd.GHJ) — ⭐0 · C · ← `Emilprivate/Esd.PZ` · This GitHub project, "Game Hacking Journey" is a comprehensive repository dedicated to my journey in
-- · [HosihikariProjection/endstone](https://github.com/HosihikariProjection/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A high-performance, BDS-based Bedrock server software with full vanilla features and a Paper-like pl
+- 🆕 [HosihikariProjection/endstone](https://github.com/HosihikariProjection/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A high-performance, BDS-based Bedrock server software with full vanilla features and a Paper-like pl
 - · [Volonid/endstone](https://github.com/Volonid/endstone) — ⭐0 · ? · ← `EndstoneMC/endstone` · A high-performance, BDS-based Bedrock server software with full vanilla features and a Paper-like pl
-- · [ReallocAll/endstone](https://github.com/ReallocAll/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A BDS-based Bedrock server software with full vanilla features and a Paper-like plugin API.
-- · [PrimeStrat/endstone](https://github.com/PrimeStrat/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A BDS-based Bedrock server software with full vanilla features and a Paper-like plugin API.
-- · [coolestandie/endstone](https://github.com/coolestandie/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A BDS-based Bedrock server software with full vanilla features and a Paper-like plugin API.
-- · [RyzeMCBE/endstone](https://github.com/RyzeMCBE/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A BDS-based Bedrock server software with full vanilla features and a Paper-like plugin API.
-- · [micich/pr-endstone](https://github.com/micich/pr-endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Fork of https://github.com/EndstoneMC/endstone . Only used for generating pull requests.
-- · [Exterminate5573/endstone](https://github.com/Exterminate5573/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
+- 🆕 [ReallocAll/endstone](https://github.com/ReallocAll/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A BDS-based Bedrock server software with full vanilla features and a Paper-like plugin API.
+- 🆕 [PrimeStrat/endstone](https://github.com/PrimeStrat/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A BDS-based Bedrock server software with full vanilla features and a Paper-like plugin API.
+- 🆕 [coolestandie/endstone](https://github.com/coolestandie/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A BDS-based Bedrock server software with full vanilla features and a Paper-like plugin API.
+- 🆕 [RyzeMCBE/endstone](https://github.com/RyzeMCBE/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · A BDS-based Bedrock server software with full vanilla features and a Paper-like plugin API.
+- 🆕 [micich/pr-endstone](https://github.com/micich/pr-endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Fork of https://github.com/EndstoneMC/endstone . Only used for generating pull requests.
+- 🆕 [Exterminate5573/endstone](https://github.com/Exterminate5573/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
 - · [gamezaSRC/endstone](https://github.com/gamezaSRC/endstone) — ⭐0 · ? · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
-- · [niko-at-chalupa/endstone](https://github.com/niko-at-chalupa/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
-- · [Silentmussle913/endstone](https://github.com/Silentmussle913/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
+- 🆕 [niko-at-chalupa/endstone](https://github.com/niko-at-chalupa/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
+- 🆕 [Silentmussle913/endstone](https://github.com/Silentmussle913/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
 - · [evc24004/endstone](https://github.com/evc24004/endstone) — ⭐0 · ? · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
-- · [Aevarkan/endstone](https://github.com/Aevarkan/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
-- · [Noikey/endstone](https://github.com/Noikey/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
-- · [zevlaoxie2010/endstone](https://github.com/zevlaoxie2010/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
-- · [Packeting1/endstone](https://github.com/Packeting1/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
-- · [MisledWater79/endstone](https://github.com/MisledWater79/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
-- · [froggorrr/endstone](https://github.com/froggorrr/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
-- · [killcerr/endstone](https://github.com/killcerr/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
-- · [ratranqu/endstone](https://github.com/ratranqu/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
-- · [JustStevee/endstone](https://github.com/JustStevee/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Modding Bedrock Dedicated Servers (BDS), in both Python and C++
-- · [programminglaboratorys/endstone](https://github.com/programminglaboratorys/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Modding Bedrock Dedicated Servers (BDS), in both Python and C++
-- · [CodeBedrock/endstone-levilamina](https://github.com/CodeBedrock/endstone-levilamina) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Modding Bedrock Dedicated Servers (BDS), in both Python and C++
-- · [yssource/endstone](https://github.com/yssource/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers
-- · [qingzhenzi/endstone](https://github.com/qingzhenzi/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers
-- · [Spencerx/procgen](https://github.com/Spencerx/procgen) — ⭐0 · C++ · ← `Epholys/procgen` · Procedural Generation Experiments
+- 🆕 [Aevarkan/endstone](https://github.com/Aevarkan/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · High-performance Minecraft Bedrock server software with native C++ and Python plugin API
+- 🆕 [Noikey/endstone](https://github.com/Noikey/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
+- 🆕 [zevlaoxie2010/endstone](https://github.com/zevlaoxie2010/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
+- 🆕 [Packeting1/endstone](https://github.com/Packeting1/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
+- 🆕 [MisledWater79/endstone](https://github.com/MisledWater79/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
+- 🆕 [froggorrr/endstone](https://github.com/froggorrr/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
+- 🆕 [killcerr/endstone](https://github.com/killcerr/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
+- 🆕 [ratranqu/endstone](https://github.com/ratranqu/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers (BDS), in both Python and C++.
+- 🆕 [JustStevee/endstone](https://github.com/JustStevee/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Modding Bedrock Dedicated Servers (BDS), in both Python and C++
+- 🆕 [programminglaboratorys/endstone](https://github.com/programminglaboratorys/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Modding Bedrock Dedicated Servers (BDS), in both Python and C++
+- 🆕 [CodeBedrock/endstone-levilamina](https://github.com/CodeBedrock/endstone-levilamina) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Modding Bedrock Dedicated Servers (BDS), in both Python and C++
+- 🆕 [yssource/endstone](https://github.com/yssource/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers
+- 🆕 [qingzhenzi/endstone](https://github.com/qingzhenzi/endstone) — ⭐0 · C++ · ← `EndstoneMC/endstone` · Endstone - High-level Plugin API for Bedrock Dedicated Servers
+- 🆕 [Spencerx/procgen](https://github.com/Spencerx/procgen) — ⭐0 · C++ · ← `Epholys/procgen` · Procedural Generation Experiments
 - · [lmmhhh-607/Real-Time-Subtitler](https://github.com/lmmhhh-607/Real-Time-Subtitler) — ⭐0 · ? · ← `ErdemKaraahmet/Real-Time-Subtitler` · Lightweight, privacy-first, multi-platform desktop overlay for real-time speech-to-text live subtitl
 - · [Rojer-GH/Modulith](https://github.com/Rojer-GH/Modulith) — ⭐0 · ? · ← `Eregerog/Modulith` · A Low-Level Modular Game Engine for Component-Driven Game Development and Modding
 - 🆕 [befiware/ESPOTADASH_Library](https://github.com/befiware/ESPOTADASH_Library) — ⭐0 · C++ · ← `ErfanDL/ESPOTADASH_Library` · The library for ESP OTA Dashboard supports both ESP8266 and ESP32.
@@ -3209,23 +3743,23 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [SomeDumName/Pikifen](https://github.com/SomeDumName/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin-based engine, built with flexibility in mind.
 - · [Teltt/Pikifen](https://github.com/Teltt/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin-based engine, built with flexibility in mind.
 - · [bichocamara/Pikifen](https://github.com/bichocamara/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin-based engine, built with flexibility in mind.
-- · [Arcadius2006/Pikifenexceptitsmine](https://github.com/Arcadius2006/Pikifenexceptitsmine) — ⭐0 · C++ · ← `Espyo/Pikifen` · A not made by me made Pikmin-based engine that is now mine
-- · [WanderingLetterS/Pikifen](https://github.com/WanderingLetterS/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin engine, built with flexibility in mind.
+- 🆕 [Arcadius2006/Pikifenexceptitsmine](https://github.com/Arcadius2006/Pikifenexceptitsmine) — ⭐0 · C++ · ← `Espyo/Pikifen` · A not made by me made Pikmin-based engine that is now mine
+- 🆕 [WanderingLetterS/Pikifen](https://github.com/WanderingLetterS/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin engine, built with flexibility in mind.
 - · [TopicHats/Pikifen](https://github.com/TopicHats/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin engine, built with flexibility in mind.
-- · [shantonusen/Pikifen](https://github.com/shantonusen/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin engine, built with flexibility in mind.
+- 🆕 [shantonusen/Pikifen](https://github.com/shantonusen/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin engine, built with flexibility in mind.
 - · [Helodity/Pikifen](https://github.com/Helodity/Pikifen) — ⭐0 · C++ · ← `Espyo/Pikifen` · A fan-made Pikmin engine, built with flexibility in mind.
 - · [asrafaha1-spec/EspressU-Emu](https://github.com/asrafaha1-spec/EspressU-Emu) — ⭐0 · ? · ← `EspressU/EspressU-Emu` · EspressU is a sideloaded app that lets you play Wii U games on your iPad and iPhone. Free and open s
 - 🆕 [milkiaii/EspressU-Emu](https://github.com/milkiaii/EspressU-Emu) — ⭐0 · C++ · ← `EspressU/EspressU-Emu` · EspressU is a sideloaded app that lets you play Wii U games on your iPad and iPhone. Free and open s
-- · [parhelia512/duke3d-build2](https://github.com/parhelia512/duke3d-build2) — ⭐0 · C · ← `EugeneDevastator/duke3d-build2` · Public project to put duke3d on top of new version of Build - Build2
+- 🆕 [parhelia512/duke3d-build2](https://github.com/parhelia512/duke3d-build2) — ⭐0 · C · ← `EugeneDevastator/duke3d-build2` · Public project to put duke3d on top of new version of Build - Build2
 - 🆕 [bluejeans117/DEADCELL-CSGO](https://github.com/bluejeans117/DEADCELL-CSGO) — ⭐0 · C++ · ← `EternityX/DEADCELL-CSGO` · Full source to the CS:GO cheat
 - 🆕 [x04/DEADCELL-CSGO](https://github.com/x04/DEADCELL-CSGO) — ⭐0 · C · ← `EternityX/DEADCELL-CSGO` · Full source to the CS:GO cheat
 - 🆕 [software-engineer0/DEADCELL-CSGO](https://github.com/software-engineer0/DEADCELL-CSGO) — ⭐0 · C · ← `EternityX/DEADCELL-CSGO` · Full source to the CS:GO cheat
 - · [tajikistanrotmg/realm-engine-client](https://github.com/tajikistanrotmg/realm-engine-client) — ⭐0 · ? · ← `Evergreen-Techworks/realm-engine-client` ·  Free, open-source hacking platform for Realm of the Mad God (RotMG / Exalt). Autonexus, autododge, 
-- · [FourOfSpades4/realm-engine-client](https://github.com/FourOfSpades4/realm-engine-client) — ⭐0 · C++ · ← `Evergreen-Techworks/realm-engine-client` · 
+- 🆕 [FourOfSpades4/realm-engine-client](https://github.com/FourOfSpades4/realm-engine-client) — ⭐0 · C++ · ← `Evergreen-Techworks/realm-engine-client` · 
 - · [luther-rotmg/realm-engine-client](https://github.com/luther-rotmg/realm-engine-client) — ⭐0 · C++ · ← `Evergreen-Techworks/realm-engine-client` ·  Free, open-source hacking platform for Realm of the Mad God (RotMG / Exalt). Autonexus, autododge, 
 - · [HugoGeneroso/realm-engine-client](https://github.com/HugoGeneroso/realm-engine-client) — ⭐0 · C · ← `Evergreen-Techworks/realm-engine-client` ·  Free, open-source hacking platform for Realm of the Mad God (RotMG / Exalt). Autonexus, autododge, 
 - · [decendium/realm-engine-client](https://github.com/decendium/realm-engine-client) — ⭐0 · ? · ← `Evergreen-Techworks/realm-engine-client` ·  Free, open-source hacking platform for Realm of the Mad God (RotMG / Exalt). Autonexus, autododge, 
-- · [rythia58/realm-engine-client](https://github.com/rythia58/realm-engine-client) — ⭐0 · C++ · ← `Evergreen-Techworks/realm-engine-client` · 
+- 🆕 [rythia58/realm-engine-client](https://github.com/rythia58/realm-engine-client) — ⭐0 · C++ · ← `Evergreen-Techworks/realm-engine-client` · 
 - · [Yeah9782/perfect-loader](https://github.com/Yeah9782/perfect-loader) — ⭐0 · C++ · ← `EvanMcBroom/perfect-loader` · Load a dynamic library from memory by modifying the native Windows loader
 - · [marklove5102/perfect-loader](https://github.com/marklove5102/perfect-loader) — ⭐0 · C++ · ← `EvanMcBroom/perfect-loader` · Load a dynamic library from memory by modifying the native Windows loader
 - · [fckoo/perfect-loader](https://github.com/fckoo/perfect-loader) — ⭐0 · C++ · ← `EvanMcBroom/perfect-loader` · Load a dynamic library from memory by modifying the native Windows loader
@@ -3235,45 +3769,45 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [CrackerCat/perfect-loader](https://github.com/CrackerCat/perfect-loader) — ⭐0 · C++ · ← `EvanMcBroom/perfect-loader` · Load a dynamic library from memory by modifying the native Windows loader
 - 🆕 [tigr0w/EvanMcBroom_perfect-loader](https://github.com/tigr0w/EvanMcBroom_perfect-loader) — ⭐0 · C++ · ← `EvanMcBroom/perfect-loader` · Load a dynamic library from memory by modifying the native Windows loader
 - 🆕 [harsh2201/ChristWareAmongUs](https://github.com/harsh2201/ChristWareAmongUs) — ⭐0 · C++ · ← `ExtraJuiceMan/ChristWareAmongUs` · A cheat for the recently popular fad game Among Us
-- · [justforlxz/Explosion](https://github.com/justforlxz/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine (WIP)
-- · [study-game-engines/explosion](https://github.com/study-game-engines/explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · A modern cross-platform game engine (WIP)
-- · [sarvex/Explosion](https://github.com/sarvex/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine (WIP)
-- · [xiaohunqupo/Explosion](https://github.com/xiaohunqupo/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine (WIP)
-- · [Reve4Mevol/Explosion](https://github.com/Reve4Mevol/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine
-- · [SakuragiHnmch/Explosion](https://github.com/SakuragiHnmch/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine
-- · [zhililab/Explosion](https://github.com/zhililab/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine
-- · [bluesky013/Explosion](https://github.com/bluesky013/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A lite 3d engine
+- 🆕 [justforlxz/Explosion](https://github.com/justforlxz/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine (WIP)
+- 🆕 [study-game-engines/explosion](https://github.com/study-game-engines/explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · A modern cross-platform game engine (WIP)
+- 🆕 [sarvex/Explosion](https://github.com/sarvex/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine (WIP)
+- 🆕 [xiaohunqupo/Explosion](https://github.com/xiaohunqupo/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine (WIP)
+- 🆕 [Reve4Mevol/Explosion](https://github.com/Reve4Mevol/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine
+- 🆕 [SakuragiHnmch/Explosion](https://github.com/SakuragiHnmch/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine
+- 🆕 [zhililab/Explosion](https://github.com/zhililab/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A modern cross-platform game engine
+- 🆕 [bluesky013/Explosion](https://github.com/bluesky013/Explosion) — ⭐0 · C++ · ← `ExplosionEngine/Explosion` · 💥 A lite 3d engine
 - 🆕 [luogan129/imgui_dx11](https://github.com/luogan129/imgui_dx11) — ⭐0 · C++ · ← `F100rwater/imgui_dx11` · hook dx11 注入imgui
 - · [koolaash/GTA-VI-HUD-FIVEM](https://github.com/koolaash/GTA-VI-HUD-FIVEM) — ⭐0 · Lua · ← `F5-Studio-FiveM/GTA-VI-HUD-FIVEM` · A GTA VI style HUD for FiveM, split into six resources you install separately. QBCore, QBox and ESX,
 - · [MrSlayerGod/f5_safezones](https://github.com/MrSlayerGod/f5_safezones) — ⭐0 · Lua · ← `F5-Studio-FiveM/f5_safezones` · The most advanced open-source safezone system for FiveM.
 - · [clubapp8/ClubappVpnAndroid](https://github.com/clubapp8/ClubappVpnAndroid) — ⭐0 · Rust · ← `FCFlenkchy/FCAE_VPN` · FCAE VPN — Open-source censorship circumvention VPN client, Supports Windows, Linux, macOS, and Andr
 - · [ansonTGN/FCAE_VPN](https://github.com/ansonTGN/FCAE_VPN) — ⭐0 · Rust · ← `FCFlenkchy/FCAE_VPN` · FCAE VPN — Open-source censorship circumvention VPN client, Supports Windows, Linux, macOS, and Andr
-- · [brlivexp/Regular-Expressions-Plugin](https://github.com/brlivexp/Regular-Expressions-Plugin) — ⭐0 · C · ← `FF-Koala/Regular-Expressions-Plugin` · This is a basic plugin based on Oniguruma libraries that allows the use of regular expressions in sa
+- 🆕 [brlivexp/Regular-Expressions-Plugin](https://github.com/brlivexp/Regular-Expressions-Plugin) — ⭐0 · C · ← `FF-Koala/Regular-Expressions-Plugin` · This is a basic plugin based on Oniguruma libraries that allows the use of regular expressions in sa
 - · [PLCreed/PUBG-SDK](https://github.com/PLCreed/PUBG-SDK) — ⭐0 · C++ · ← `FF69B3/PUBG-SDK` · PUBG-SDK
 - · [0x464e/boiii-free](https://github.com/0x464e/boiii-free) — ⭐0 · ? · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [luismrtnezz/boiii-free](https://github.com/luismrtnezz/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [luna/boiii-free](https://github.com/luna/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [level-checker/boiii-free](https://github.com/level-checker/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [luismrtnezz/boiii-free](https://github.com/luismrtnezz/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [luna/boiii-free](https://github.com/luna/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [level-checker/boiii-free](https://github.com/level-checker/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
 - · [Ryan69132/boiii-free](https://github.com/Ryan69132/boiii-free) — ⭐0 · ? · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [IKAAMYT/AlterBOIII](https://github.com/IKAAMYT/AlterBOIII) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · BOIII Fork
-- · [DeroXP/boiii-free](https://github.com/DeroXP/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [amkillam/boiii-free](https://github.com/amkillam/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [Blahkaey/boiii](https://github.com/Blahkaey/boiii) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [FusselTeddy/boiii-free](https://github.com/FusselTeddy/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [sysfce2/boiii-free](https://github.com/sysfce2/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Call of Duty: Black Ops III (Ezzboiii)
-- · [Likeicareaboutit/boiii-free](https://github.com/Likeicareaboutit/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [SIRMaxis/boiii-free](https://github.com/SIRMaxis/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [hallinbirch/boiii-free](https://github.com/hallinbirch/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · 
+- 🆕 [IKAAMYT/AlterBOIII](https://github.com/IKAAMYT/AlterBOIII) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · BOIII Fork
+- 🆕 [DeroXP/boiii-free](https://github.com/DeroXP/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [amkillam/boiii-free](https://github.com/amkillam/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [Blahkaey/boiii](https://github.com/Blahkaey/boiii) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [FusselTeddy/boiii-free](https://github.com/FusselTeddy/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [sysfce2/boiii-free](https://github.com/sysfce2/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Call of Duty: Black Ops III (Ezzboiii)
+- 🆕 [Likeicareaboutit/boiii-free](https://github.com/Likeicareaboutit/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [SIRMaxis/boiii-free](https://github.com/SIRMaxis/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [hallinbirch/boiii-free](https://github.com/hallinbirch/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · 
 - · [Ahrimdon/boiii-free](https://github.com/Ahrimdon/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · BOIII client after xLabs shutdown
-- · [CrytekGames/boiii-free-test](https://github.com/CrytekGames/boiii-free-test) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [OctavioxD115/boiii-free](https://github.com/OctavioxD115/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
-- · [mcm001/MissionControl](https://github.com/mcm001/MissionControl) — ⭐0 · C++ · ← `FRC5190/MissionControl` · Dashboard for viewing telemetry for robots
+- 🆕 [CrytekGames/boiii-free-test](https://github.com/CrytekGames/boiii-free-test) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [OctavioxD115/boiii-free](https://github.com/OctavioxD115/boiii-free) — ⭐0 · C++ · ← `Ezz-lol/boiii-free` · Ezz!!!
+- 🆕 [mcm001/MissionControl](https://github.com/mcm001/MissionControl) — ⭐0 · C++ · ← `FRC5190/MissionControl` · Dashboard for viewing telemetry for robots
 - · [warshack4874/ForzaHorizon1-ReImagined-wstesting](https://github.com/warshack4874/ForzaHorizon1-ReImagined-wstesting) — ⭐0 · ? · ← `FH1-ReImagined/ForzaHorizon1-ReImagined` · Forza Horizon (Xbox 360) natively on PC, rebuilt around the modern Horizon experience: shared online
 - · [soconnor0919/ForzaHorizon1-ReImagined](https://github.com/soconnor0919/ForzaHorizon1-ReImagined) — ⭐0 · ? · ← `FH1-ReImagined/ForzaHorizon1-ReImagined` · Forza Horizon (Xbox 360) natively on PC, rebuilt around the modern Horizon experience: shared online
 - · [PieroCastillo/Vultaik](https://github.com/PieroCastillo/Vultaik) — ⭐0 · C# · ← `FaberSanZ/FriendlyGUI` · Vultaik Cross-Platform Rendering
 - · [Arthur3DLHC/Zeckoxe](https://github.com/Arthur3DLHC/Zeckoxe) — ⭐0 · C# · ← `FaberSanZ/FriendlyGUI` · Vulkan renderer
-- · [pisces312/rayverse](https://github.com/pisces312/rayverse) — ⭐0 · C · ← `Falcury/rayverse` · Android port of rayverse (Rayman 1 PC decompilation): SDL2 + GLES backend, SAF file bridge, virtual 
-- · [osmfemi/rayverse](https://github.com/osmfemi/rayverse) — ⭐0 · C · ← `Falcury/rayverse` · A modern port of Rayman 1 for PC
+- 🆕 [pisces312/rayverse](https://github.com/pisces312/rayverse) — ⭐0 · C · ← `Falcury/rayverse` · Android port of rayverse (Rayman 1 PC decompilation): SDL2 + GLES backend, SAF file bridge, virtual 
+- 🆕 [osmfemi/rayverse](https://github.com/osmfemi/rayverse) — ⭐0 · C · ← `Falcury/rayverse` · A modern port of Rayman 1 for PC
 - · [devazuka/img](https://github.com/devazuka/img) — ⭐0 · TypeScript · ← `FauxFaux/quad-image` · A minimal Rust image paste service
 - · [ryan0n/quad-image](https://github.com/ryan0n/quad-image) — ⭐0 · Rust · ← `FauxFaux/quad-image` · A minimal Rust image paste service
 - · [ggVGc/quad-image](https://github.com/ggVGc/quad-image) — ⭐0 · ? · ← `FauxFaux/quad-image` · A minimal Rust image paste service
@@ -3390,37 +3924,37 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Leystryku/garrysmod](https://github.com/Leystryku/garrysmod) — ⭐0 · ? · ← `Facepunch/garrysmod` · Sandbox mod for the Source Engine
 - · [Be1zebub/garrysmod](https://github.com/Be1zebub/garrysmod) — ⭐0 · Lua · ← `Facepunch/garrysmod` · Sandbox mod for the Source Engine
 - · [AMD-NICK/garrysmod](https://github.com/AMD-NICK/garrysmod) — ⭐0 · ? · ← `Facepunch/garrysmod` · Sandbox mod for the Source Engine
-- · [amirouanother/Fedoraware](https://github.com/amirouanother/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Free and open-source training software for Team Fortress 2
+- 🆕 [amirouanother/Fedoraware](https://github.com/amirouanother/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Free and open-source training software for Team Fortress 2
 - · [Tsuki321/Fedoraware](https://github.com/Tsuki321/Fedoraware) — ⭐0 · ? · ← `Fedoraware/Fedoraware` · Free and open-source training software for Team Fortress 2
-- · [0xziess/Fedoraware](https://github.com/0xziess/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · paste lol
-- · [SDarkra1/Fedoraware](https://github.com/SDarkra1/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Free and open-source training software for Team Fortress 2
+- 🆕 [0xziess/Fedoraware](https://github.com/0xziess/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · paste lol
+- 🆕 [SDarkra1/Fedoraware](https://github.com/SDarkra1/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Free and open-source training software for Team Fortress 2
 - · [TheGameEnhancer2004/CoughWare](https://github.com/TheGameEnhancer2004/CoughWare) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Free and open-source training software for Team Fortress 2
-- · [Loremaster312/Fedoraware](https://github.com/Loremaster312/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · hopefully add some fixes to current fedoraware bugs
-- · [MCPEnguXD/Fedoraware](https://github.com/MCPEnguXD/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · hopefully add some fixes to current fedoraware bugs
-- · [ShredWilliamson/Fedoraware](https://github.com/ShredWilliamson/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
-- · [AscendedSion/ascendeds3on](https://github.com/AscendedSion/ascendeds3on) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
+- 🆕 [Loremaster312/Fedoraware](https://github.com/Loremaster312/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · hopefully add some fixes to current fedoraware bugs
+- 🆕 [MCPEnguXD/Fedoraware](https://github.com/MCPEnguXD/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · hopefully add some fixes to current fedoraware bugs
+- 🆕 [ShredWilliamson/Fedoraware](https://github.com/ShredWilliamson/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
+- 🆕 [AscendedSion/ascendeds3on](https://github.com/AscendedSion/ascendeds3on) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
 - · [faoktjba42laf/Fedoraware](https://github.com/faoktjba42laf/Fedoraware) — ⭐0 · ? · ← `Fedoraware/Fedoraware` · Bad paste
 - · [nullptrmachine/Fedoraware](https://github.com/nullptrmachine/Fedoraware) — ⭐0 · ? · ← `Fedoraware/Fedoraware` · Bad paste
-- · [Radeon0078/Fedoraware](https://github.com/Radeon0078/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
-- · [real-Shigure/Fedoraware](https://github.com/real-Shigure/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · forked from Fedoraware/Fedoraware
-- · [JDNA364PROC/Fedoraware](https://github.com/JDNA364PROC/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
+- 🆕 [Radeon0078/Fedoraware](https://github.com/Radeon0078/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
+- 🆕 [real-Shigure/Fedoraware](https://github.com/real-Shigure/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · forked from Fedoraware/Fedoraware
+- 🆕 [JDNA364PROC/Fedoraware](https://github.com/JDNA364PROC/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
 - · [NitroTF2/Fedoraware](https://github.com/NitroTF2/Fedoraware) — ⭐0 · ? · ← `Fedoraware/Fedoraware` · Bad paste
-- · [MrRealTimeTF2/Fedoraware](https://github.com/MrRealTimeTF2/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Really Bad paste
-- · [hivec2/Fedoraware](https://github.com/hivec2/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
+- 🆕 [MrRealTimeTF2/Fedoraware](https://github.com/MrRealTimeTF2/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Really Bad paste
+- 🆕 [hivec2/Fedoraware](https://github.com/hivec2/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
 - · [XJN2/Fedoraware](https://github.com/XJN2/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
 - · [femboy-boop/Fedoraware](https://github.com/femboy-boop/Fedoraware) — ⭐0 · ? · ← `Fedoraware/Fedoraware` · Bad paste
-- · [NotAnUser1/Fedoraware](https://github.com/NotAnUser1/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
-- · [johnathon-walnut/Fedoraware](https://github.com/johnathon-walnut/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
-- · [Mixone-FinallyHere/nitroefx](https://github.com/Mixone-FinallyHere/nitroefx) — ⭐0 · C · ← `Fexty12573/nitroefx` · 
+- 🆕 [NotAnUser1/Fedoraware](https://github.com/NotAnUser1/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
+- 🆕 [johnathon-walnut/Fedoraware](https://github.com/johnathon-walnut/Fedoraware) — ⭐0 · C++ · ← `Fedoraware/Fedoraware` · Bad paste
+- 🆕 [Mixone-FinallyHere/nitroefx](https://github.com/Mixone-FinallyHere/nitroefx) — ⭐0 · C · ← `Fexty12573/nitroefx` · 
 - 🆕 [AIRYEAH/SharpPluginLoader](https://github.com/AIRYEAH/SharpPluginLoader) — ⭐0 · C# · ← `Fexty12573/SharpPluginLoader` · A C# plugin loader for Monster Hunter World
 - 🆕 [Pizzabelly/SharpPluginLoader](https://github.com/Pizzabelly/SharpPluginLoader) — ⭐0 · C# · ← `Fexty12573/SharpPluginLoader` · A C# plugin loader for Monster Hunter World
 - 🆕 [jn64/SharpPluginLoader](https://github.com/jn64/SharpPluginLoader) — ⭐0 · C# · ← `Fexty12573/SharpPluginLoader` · A C# plugin loader for Monster Hunter World
-- · [La-DS/Counter-Strike-Nintendo-DS](https://github.com/La-DS/Counter-Strike-Nintendo-DS) — ⭐0 · C · ← `Fewnity/Counter-Strike-Nintendo-DS` · Counter Strike Demake/Remake on Nintendo DS
+- 🆕 [La-DS/Counter-Strike-Nintendo-DS](https://github.com/La-DS/Counter-Strike-Nintendo-DS) — ⭐0 · C · ← `Fewnity/Counter-Strike-Nintendo-DS` · Counter Strike Demake/Remake on Nintendo DS
 - 🆕 [w1259980480/CSGO-hack](https://github.com/w1259980480/CSGO-hack) — ⭐0 · C++ · ← `FiYHer/CSGO-hack` · CSGO - 反恐精英 自瞄透视举报辅助
 - 🆕 [maintell/CSGO-hack](https://github.com/maintell/CSGO-hack) — ⭐0 · C++ · ← `FiYHer/CSGO-hack` · CSGO - 反恐精英 自瞄透视举报辅助
 - 🆕 [asdlei99/CSGO-hack](https://github.com/asdlei99/CSGO-hack) — ⭐0 · C++ · ← `FiYHer/CSGO-hack` · CSGO - 反恐精英 自瞄透视举报辅助
 - 🆕 [fengjixuchui/CSGO-hack](https://github.com/fengjixuchui/CSGO-hack) — ⭐0 · C++ · ← `FiYHer/CSGO-hack` · CSGO的透视辅助
-- · [Agrael1/CherryPip](https://github.com/Agrael1/CherryPip) — ⭐0 · C++ · ← `FionaWright/CherryPip` · Real-Time Path-Tracing Engine using Wisdom API
+- 🆕 [Agrael1/CherryPip](https://github.com/Agrael1/CherryPip) — ⭐0 · C++ · ← `FionaWright/CherryPip` · Real-Time Path-Tracing Engine using Wisdom API
 - · [xiao-mantou/Luma-Framework](https://github.com/xiao-mantou/Luma-Framework) — ⭐0 · HLSL · ← `Filoppi/Luma-Framework` · Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently 
 - · [PEQHUB/Luma-Framework](https://github.com/PEQHUB/Luma-Framework) — ⭐0 · HLSL · ← `Filoppi/Luma-Framework` · Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently 
 - · [garamond13/Luma-Framework](https://github.com/garamond13/Luma-Framework) — ⭐0 · HLSL · ← `Filoppi/Luma-Framework` · Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently 
@@ -3450,9 +3984,9 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Souperman9/Luma-Framework](https://github.com/Souperman9/Luma-Framework) — ⭐0 · C · ← `Filoppi/Luma-Framework` · Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently 
 - · [TheGreatHMMMM/Luma-Framework](https://github.com/TheGreatHMMMM/Luma-Framework) — ⭐0 · C · ← `Filoppi/Luma-Framework` · Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently 
 - · [DanaForever/Luma-Framework](https://github.com/DanaForever/Luma-Framework) — ⭐0 · HLSL · ← `Filoppi/Luma-Framework` · Luma is a ReShade Addon based DX11 games modding framework. Multiple mods are currently included, th
-- · [Wanted9811/mm2hook](https://github.com/Wanted9811/mm2hook) — ⭐0 · C++ · ← `Fireboyd78/mm2hook` · Midtown Madness 2 Hook
-- · [Diatosta/mm2hook](https://github.com/Diatosta/mm2hook) — ⭐0 · C++ · ← `Fireboyd78/mm2hook` · Midtown Madness 2 Hook
-- · [0x1F9F1/mm2hook](https://github.com/0x1F9F1/mm2hook) — ⭐0 · C++ · ← `Fireboyd78/mm2hook` · Midtown Madness 2 Hook
+- 🆕 [Wanted9811/mm2hook](https://github.com/Wanted9811/mm2hook) — ⭐0 · C++ · ← `Fireboyd78/mm2hook` · Midtown Madness 2 Hook
+- 🆕 [Diatosta/mm2hook](https://github.com/Diatosta/mm2hook) — ⭐0 · C++ · ← `Fireboyd78/mm2hook` · Midtown Madness 2 Hook
+- 🆕 [0x1F9F1/mm2hook](https://github.com/0x1F9F1/mm2hook) — ⭐0 · C++ · ← `Fireboyd78/mm2hook` · Midtown Madness 2 Hook
 - 🆕 [Lancelot220/Prism-Menu](https://github.com/Lancelot220/Prism-Menu) — ⭐0 · C++ · ← `FireMario211/Prism-Menu` · Ukrainian Translation for PrismMenu mod for Geometry Dash!
 - 🆕 [Soccera1/Prism-Menu](https://github.com/Soccera1/Prism-Menu) — ⭐0 · C++ · ← `FireMario211/Prism-Menu` · A mod menu made in Geode for Geometry Dash
 - 🆕 [BlackAethxr/Prism-Menu](https://github.com/BlackAethxr/Prism-Menu) — ⭐0 · C++ · ← `FireMario211/Prism-Menu` · A mod menu made in Geode for Geometry Dash
@@ -3466,14 +4000,14 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [gmh5225/Dbg-SDA](https://github.com/gmh5225/Dbg-SDA) — ⭐0 · ? · ← `Fleynaro/SDA` · SDA is a rich cross-platform tool for reverse engineering that focused firstly on analysis of comput
 - · [shonker/SDA](https://github.com/shonker/SDA) — ⭐0 · C++ · ← `Fleynaro/SDA` · SDA is a rich cross-platform tool for reverse engineering that focused firstly on analysis of comput
 - 🆕 [clayne/SDA](https://github.com/clayne/SDA) — ⭐0 · C++ · ← `Fleynaro/SDA` · SDA is a rich cross-platform tool for reverse engineering that focused firstly on analysis of comput
-- · [CollinCodez/ParsecSoda](https://github.com/CollinCodez/ParsecSoda) — ⭐0 · C++ · ← `FlavioFS/ParsecSoda` · 
+- 🆕 [CollinCodez/ParsecSoda](https://github.com/CollinCodez/ParsecSoda) — ⭐0 · C++ · ← `FlavioFS/ParsecSoda` · 
 - · [destroidcustame-dev/WindUI](https://github.com/destroidcustame-dev/WindUI) — ⭐0 · Lua · ← `Footagesuss/WindUI` · WindUI is a open source UI library for Roblox Script Hubs
-- · [luantx/aoe](https://github.com/luantx/aoe) — ⭐0 · C++ · ← `FolkertVanVerseveld/aoe` · Re-implementation of Age of Empires and the Rise of Rome expansion
-- · [kkpan11/aoe](https://github.com/kkpan11/aoe) — ⭐0 · C++ · ← `FolkertVanVerseveld/aoe` · Re-implementation of Age of Empires and the Rise of Rome expansion
+- 🆕 [luantx/aoe](https://github.com/luantx/aoe) — ⭐0 · C++ · ← `FolkertVanVerseveld/aoe` · Re-implementation of Age of Empires and the Rise of Rome expansion
+- 🆕 [kkpan11/aoe](https://github.com/kkpan11/aoe) — ⭐0 · C++ · ← `FolkertVanVerseveld/aoe` · Re-implementation of Age of Empires and the Rise of Rome expansion
 - · [HitalloExiled/glad-net](https://github.com/HitalloExiled/glad-net) — ⭐0 · ? · ← `ForeverZer0/glad-net` · A port of the famous OpenGL loader generator for C#, allowing you to generate OpenGL bindings for yo
-- · [sam-willis/FoveCppSample](https://github.com/sam-willis/FoveCppSample) — ⭐0 · C++ · ← `FoveHMD/FoveCppSample` · A sample program to demonstrate how to work with the Fove SDK in C++
-- · [arminkasibovic-dev/CoD3Rekompiliran](https://github.com/arminkasibovic-dev/CoD3Rekompiliran) — ⭐0 · C++ · ← `FrankHUN88453/CoD3Recomp` · Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes
-- · [ebrooks2002/cod3recomp-macos](https://github.com/ebrooks2002/cod3recomp-macos) — ⭐0 · C++ · ← `FrankHUN88453/CoD3Recomp` · Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes
+- 🆕 [sam-willis/FoveCppSample](https://github.com/sam-willis/FoveCppSample) — ⭐0 · C++ · ← `FoveHMD/FoveCppSample` · A sample program to demonstrate how to work with the Fove SDK in C++
+- 🆕 [arminkasibovic-dev/CoD3Rekompiliran](https://github.com/arminkasibovic-dev/CoD3Rekompiliran) — ⭐0 · C++ · ← `FrankHUN88453/CoD3Recomp` · Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes
+- 🆕 [ebrooks2002/cod3recomp-macos](https://github.com/ebrooks2002/cod3recomp-macos) — ⭐0 · C++ · ← `FrankHUN88453/CoD3Recomp` · Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes
 - · [LimayLimon/SafeHouse](https://github.com/LimayLimon/SafeHouse) — ⭐0 · C++ · ← `FridiNaTor1/SafeHouse` · SafeHouse is a launcher and PC port project for all the Sly Cooper games.
 - · [redlambert/SafeHouse](https://github.com/redlambert/SafeHouse) — ⭐0 · C++ · ← `FridiNaTor1/SafeHouse` · SafeHouse is a launcher and PC port project for all the Sly Cooper games.
 - · [maxigasparini/SafeHouse](https://github.com/maxigasparini/SafeHouse) — ⭐0 · C++ · ← `FridiNaTor1/SafeHouse` · SafeHouse is a launcher and PC port project for all the Sly Cooper games.
@@ -3482,17 +4016,17 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [skowronmateusz/Prey2006](https://github.com/skowronmateusz/Prey2006) — ⭐0 · C · ← `FriskTheFallenHuman/Prey2006` · Prey 2006 SDK integrated with Doom 3 GPL release
 - · [blackletum/Prey2006](https://github.com/blackletum/Prey2006) — ⭐0 · C · ← `FriskTheFallenHuman/Prey2006` · Prey 2006 SDK integrated with Doom 3 GPL release
 - · [m0rb/Prey2006](https://github.com/m0rb/Prey2006) — ⭐0 · C · ← `FriskTheFallenHuman/Prey2006` · Prey 2006 SDK integrated with Doom 3 GPL release
-- · [fpiesche/Prey2006](https://github.com/fpiesche/Prey2006) — ⭐0 · C++ · ← `FriskTheFallenHuman/Prey2006` · Prey 2006 SDK integrated with Doom 3 GPL release
-- · [glKarin/Prey2006](https://github.com/glKarin/Prey2006) — ⭐0 · C++ · ← `FriskTheFallenHuman/Prey2006` · Prey 2006 SDK integrated with Doom 3 GPL release
-- · [KayleMine/spammy](https://github.com/KayleMine/spammy) — ⭐0 · C · ← `FrostAtom/spammy` · Keyboard assistant, gives new possibilities for your keyboard/mouse 
+- 🆕 [fpiesche/Prey2006](https://github.com/fpiesche/Prey2006) — ⭐0 · C++ · ← `FriskTheFallenHuman/Prey2006` · Prey 2006 SDK integrated with Doom 3 GPL release
+- 🆕 [glKarin/Prey2006](https://github.com/glKarin/Prey2006) — ⭐0 · C++ · ← `FriskTheFallenHuman/Prey2006` · Prey 2006 SDK integrated with Doom 3 GPL release
+- 🆕 [KayleMine/spammy](https://github.com/KayleMine/spammy) — ⭐0 · C · ← `FrostAtom/spammy` · Keyboard assistant, gives new possibilities for your keyboard/mouse 
 - · [Ret-HZ/Dragon-Engine-.NET](https://github.com/Ret-HZ/Dragon-Engine-.NET) — ⭐0 · C# · ← `Fronkln/DragonEngine.NET` · .NET library for Dragon Engine
-- · [plyrthn/DragonEngine.NET](https://github.com/plyrthn/DragonEngine.NET) — ⭐0 · C# · ← `Fronkln/DragonEngine.NET` · .NET library for Dragon Engine
-- · [AdrianTatnall/Skyrim-SE-Prosperous-Alchemist](https://github.com/AdrianTatnall/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
-- · [rethesda/Skyrim-SE-Prosperous-Alchemist](https://github.com/rethesda/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
-- · [clayne/Skyrim-SE-Prosperous-Alchemist](https://github.com/clayne/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
-- · [dicecat/Skyrim-SE-Prosperous-Alchemist](https://github.com/dicecat/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
-- · [AllRange1337/Skyrim-SE-Prosperous-Alchemist](https://github.com/AllRange1337/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
-- · [T2SU/Skyrim-SE-Prosperous-Alchemist](https://github.com/T2SU/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
+- 🆕 [plyrthn/DragonEngine.NET](https://github.com/plyrthn/DragonEngine.NET) — ⭐0 · C# · ← `Fronkln/DragonEngine.NET` · .NET library for Dragon Engine
+- 🆕 [AdrianTatnall/Skyrim-SE-Prosperous-Alchemist](https://github.com/AdrianTatnall/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
+- 🆕 [rethesda/Skyrim-SE-Prosperous-Alchemist](https://github.com/rethesda/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
+- 🆕 [clayne/Skyrim-SE-Prosperous-Alchemist](https://github.com/clayne/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
+- 🆕 [dicecat/Skyrim-SE-Prosperous-Alchemist](https://github.com/dicecat/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
+- 🆕 [AllRange1337/Skyrim-SE-Prosperous-Alchemist](https://github.com/AllRange1337/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
+- 🆕 [T2SU/Skyrim-SE-Prosperous-Alchemist](https://github.com/T2SU/Skyrim-SE-Prosperous-Alchemist) — ⭐0 · C++ · ← `FruitsBerriesMelons123/Prosperous-Alchemist-NG` · Shows the ingredients to craft the costliest potion possible from your current ingredients.
 - · [stonex2011/Turbo](https://github.com/stonex2011/Turbo) — ⭐0 · C++ · ← `FuXiii/Turbo` · Turbo is rendering engine base Vulkan
 - · [fengjixuchui/Goose_Goose_Duck_Hack](https://github.com/fengjixuchui/Goose_Goose_Duck_Hack) — ⭐0 · C++ · ← `FrozenFish259/Goose_Goose_Duck_Hack` · External Hack for Goose Goose Duck.  鹅鸭杀外部辅助
 - · [shonker/Goose_Goose_Duck_Hack](https://github.com/shonker/Goose_Goose_Duck_Hack) — ⭐0 · C++ · ← `FrozenFish259/Goose_Goose_Duck_Hack` · External Hack for Goose Goose Duck.  鹅鸭杀外部辅助
@@ -3500,62 +4034,62 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [peapm/Goose_Goose_Duck_Hack](https://github.com/peapm/Goose_Goose_Duck_Hack) — ⭐0 · C++ · ← `FrozenFish259/Goose_Goose_Duck_Hack` · External Hack for Goose Goose Duck
 - 🆕 [uwu-gl/CMaterial](https://github.com/uwu-gl/CMaterial) — ⭐0 · C++ · ← `GADDQ/CMaterial` · A modern cross-platform GUI framework based on ImGui and GLFW, featuring Material Design 3 by defaul
 - 🆕 [YJ-FAKER/Unreal-Internal-Base](https://github.com/YJ-FAKER/Unreal-Internal-Base) — ⭐0 · C++ · ← `GLX-ILLUSION/Unreal-Internal-Base` · Simple internal base using CheatGear SDK`s or Dumper-7
-- · [goosebumpsxx/UFC-3-PS4-PORT-LINUX-WINDOWS](https://github.com/goosebumpsxx/UFC-3-PS4-PORT-LINUX-WINDOWS) — ⭐0 · C++ · ← `GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS` · EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derive
-- · [danwillm/RenderPipelineShaders](https://github.com/danwillm/RenderPipelineShaders) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/RenderPipelineShaders` · Render Pipeline Shaders SDK
-- · [ChemistAion/rps](https://github.com/ChemistAion/rps) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/RenderPipelineShaders` · Render Pipeline Shaders SDK with my patches
-- · [PounceLight/RenderPipelineShaders](https://github.com/PounceLight/RenderPipelineShaders) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/RenderPipelineShaders` · Render Pipeline Shaders SDK
+- 🆕 [goosebumpsxx/UFC-3-PS4-PORT-LINUX-WINDOWS](https://github.com/goosebumpsxx/UFC-3-PS4-PORT-LINUX-WINDOWS) — ⭐0 · C++ · ← `GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS` · EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derive
+- 🆕 [danwillm/RenderPipelineShaders](https://github.com/danwillm/RenderPipelineShaders) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/RenderPipelineShaders` · Render Pipeline Shaders SDK
+- 🆕 [ChemistAion/rps](https://github.com/ChemistAion/rps) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/RenderPipelineShaders` · Render Pipeline Shaders SDK with my patches
+- 🆕 [PounceLight/RenderPipelineShaders](https://github.com/PounceLight/RenderPipelineShaders) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/RenderPipelineShaders` · Render Pipeline Shaders SDK
 - · [ngocnhiem/Cauldron](https://github.com/ngocnhiem/Cauldron) — ⭐0 · ? · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
-- · [Joint-Rendering-Encoding/Cauldron](https://github.com/Joint-Rendering-Encoding/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
-- · [ShinFujieda/Cauldron](https://github.com/ShinFujieda/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
-- · [DecayFang/Cauldron](https://github.com/DecayFang/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
-- · [simsilver/Cauldron](https://github.com/simsilver/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
+- 🆕 [Joint-Rendering-Encoding/Cauldron](https://github.com/Joint-Rendering-Encoding/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
+- 🆕 [ShinFujieda/Cauldron](https://github.com/ShinFujieda/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
+- 🆕 [DecayFang/Cauldron](https://github.com/DecayFang/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
+- 🆕 [simsilver/Cauldron](https://github.com/simsilver/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
 - · [PanGao-h/Cauldron](https://github.com/PanGao-h/Cauldron) — ⭐0 · ? · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
-- · [clayne/Cauldron](https://github.com/clayne/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
+- 🆕 [clayne/Cauldron](https://github.com/clayne/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
 - · [metashade/Cauldron](https://github.com/metashade/Cauldron) — ⭐0 · ? · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
 - · [whatevermarch/Cauldron](https://github.com/whatevermarch/Cauldron) — ⭐0 · ? · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
-- · [p-brain/Cauldron](https://github.com/p-brain/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
-- · [Zakhrov/Cauldron](https://github.com/Zakhrov/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
-- · [D-Tree88/Cauldron](https://github.com/D-Tree88/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
+- 🆕 [p-brain/Cauldron](https://github.com/p-brain/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
+- 🆕 [Zakhrov/Cauldron](https://github.com/Zakhrov/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
+- 🆕 [D-Tree88/Cauldron](https://github.com/D-Tree88/Cauldron) — ⭐0 · C++ · ← `GPUOpen-LibrariesAndSDKs/Cauldron` · A simple framework for rapid prototyping on Vulkan or Direct3D 12
 - · [Jairo-Rodriguez-123/LucarioEngine](https://github.com/Jairo-Rodriguez-123/LucarioEngine) — ⭐0 · ? · ← `GaelJimenezn/WildvineEngine` · Este es un compendio de las clases vistas en la materia de Graficas Computacionales 3D, Generacion 2
 - · [BCGReaver/WildvineEngine](https://github.com/BCGReaver/WildvineEngine) — ⭐0 · ? · ← `GaelJimenezn/WildvineEngine` · Este es un compendio de las clases vistas en la materia de Graficas Computacionales 3D, Generacion 2
 - · [DRMDavid/MinerEngine2](https://github.com/DRMDavid/MinerEngine2) — ⭐0 · ? · ← `GaelJimenezn/WildvineEngine` · Este es un compendio de las clases vistas en la materia de Graficas Computacionales 3D, Generacion 2
-- · [TheStixd23/WildvineEngine](https://github.com/TheStixd23/WildvineEngine) — ⭐0 · C++ · ← `GaelJimenezn/WildvineEngine` · Este es un compendio de las clases vistas en la materia de Graficas Computacionales 3D, Generacion 2
+- 🆕 [TheStixd23/WildvineEngine](https://github.com/TheStixd23/WildvineEngine) — ⭐0 · C++ · ← `GaelJimenezn/WildvineEngine` · Este es un compendio de las clases vistas en la materia de Graficas Computacionales 3D, Generacion 2
 - 🆕 [ChloeZamorano/CruelerThanDAT](https://github.com/ChloeZamorano/CruelerThanDAT) — ⭐0 · C++ · ← `Gaming-With-Portals/CruelerThanDAT` · PlatinumEngine Modding Utility, written in C++ using ImGui
-- · [cherdaq/LDYOM](https://github.com/cherdaq/LDYOM) — ⭐0 · C++ · ← `GeTechG/LDYOM` · 
+- 🆕 [cherdaq/LDYOM](https://github.com/cherdaq/LDYOM) — ⭐0 · C++ · ← `GeTechG/LDYOM` · 
 - 🆕 [nutscheese196-design/GmodLuaInjector](https://github.com/nutscheese196-design/GmodLuaInjector) — ⭐0 · C++ · ← `Gaztoof/GmodLuaInjector` · 
 - 🆕 [HomelabKinau/GMod-SDK](https://github.com/HomelabKinau/GMod-SDK) — ⭐0 · C++ · ← `Gaztoof/GMod-SDK` · A SDK with a built-in cheat for Garry's Mod.
 - · [shonker/GMod-SDK](https://github.com/shonker/GMod-SDK) — ⭐0 · C++ · ← `Gaztoof/GMod-SDK` · A SDK with a built-in cheat for Garry's Mod.
 - · [shiveshhhhsingh1723/hacktoberfest-4](https://github.com/shiveshhhhsingh1723/hacktoberfest-4) — ⭐0 · ? · ← `GeekGiggle/hacktoberfest` · This repository is designed to welcome beginners to open-source by allowing them to contributing tow
 - · [aniketraut16/hacktoberfest](https://github.com/aniketraut16/hacktoberfest) — ⭐0 · JavaScript · ← `GeekGiggle/hacktoberfest` · This repository is designed to welcome beginners to open-source by allowing them to contributing tow
 - · [pranay-gedam/hacktoberfest](https://github.com/pranay-gedam/hacktoberfest) — ⭐0 · Jupyter Notebook · ← `GeekGiggle/hacktoberfest` · This repository is designed to welcome beginners to open-source by allowing them to contributing tow
-- · [Starkshat/Geno](https://github.com/Starkshat/Geno) — ⭐0 · C++ · ← `Geno-IDE/Geno` · IDE for cross-platform C/C++ development
-- · [0xsmft/fork-geno](https://github.com/0xsmft/fork-geno) — ⭐0 · C++ · ← `Geno-IDE/Geno` · IDE for cross-platform native development
-- · [MarcasRealAccount/Geno](https://github.com/MarcasRealAccount/Geno) — ⭐0 · C++ · ← `Geno-IDE/Geno` · IDE for cross-platform native development
-- · [foundseven/SDL_Engine_Emma](https://github.com/foundseven/SDL_Engine_Emma) — ⭐0 · C · ← `GeorgeBrownCollege/SDL_Engine` · A simple Assignment Framework using SDL2 and related libraries
-- · [BusterMcGuy/SDL_Engine-Emory](https://github.com/BusterMcGuy/SDL_Engine-Emory) — ⭐0 · C · ← `GeorgeBrownCollege/SDL_Engine` · A simple Assignment Framework using SDL2 and related libraries
-- · [Niimq/SDL_Engine](https://github.com/Niimq/SDL_Engine) — ⭐0 · C++ · ← `GeorgeBrownCollege/SDL_Engine` · A simple Assignment Framework using SDL2 and related libraries
+- 🆕 [Starkshat/Geno](https://github.com/Starkshat/Geno) — ⭐0 · C++ · ← `Geno-IDE/Geno` · IDE for cross-platform C/C++ development
+- 🆕 [0xsmft/fork-geno](https://github.com/0xsmft/fork-geno) — ⭐0 · C++ · ← `Geno-IDE/Geno` · IDE for cross-platform native development
+- 🆕 [MarcasRealAccount/Geno](https://github.com/MarcasRealAccount/Geno) — ⭐0 · C++ · ← `Geno-IDE/Geno` · IDE for cross-platform native development
+- 🆕 [foundseven/SDL_Engine_Emma](https://github.com/foundseven/SDL_Engine_Emma) — ⭐0 · C · ← `GeorgeBrownCollege/SDL_Engine` · A simple Assignment Framework using SDL2 and related libraries
+- 🆕 [BusterMcGuy/SDL_Engine-Emory](https://github.com/BusterMcGuy/SDL_Engine-Emory) — ⭐0 · C · ← `GeorgeBrownCollege/SDL_Engine` · A simple Assignment Framework using SDL2 and related libraries
+- 🆕 [Niimq/SDL_Engine](https://github.com/Niimq/SDL_Engine) — ⭐0 · C++ · ← `GeorgeBrownCollege/SDL_Engine` · A simple Assignment Framework using SDL2 and related libraries
 - · [nick-oostdyk/Dog-FarFromHome-SDL](https://github.com/nick-oostdyk/Dog-FarFromHome-SDL) — ⭐0 · C · ← `GeorgeBrownCollege/SDL_Engine` · A simple Assignment Framework using SDL2 and related libraries
 - · [TheMemeMeister/SDL_Engine](https://github.com/TheMemeMeister/SDL_Engine) — ⭐0 · C · ← `GeorgeBrownCollege/SDL_Engine` · A simple Assignment Framework using SDL2 and related libraries
 - · [Toefinder/gepetto-viewer](https://github.com/Toefinder/gepetto-viewer) — ⭐0 · ? · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [ymontmarin/gepetto-viewer](https://github.com/ymontmarin/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [yannlabb/gepetto-viewer](https://github.com/yannlabb/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [nim65s/gepetto-viewer](https://github.com/nim65s/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [olivier-stasse/gepetto-viewer](https://github.com/olivier-stasse/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [florent-lamiraux/gepetto-viewer](https://github.com/florent-lamiraux/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [heidydallard/gepetto-viewer](https://github.com/heidydallard/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [anna-seppala/gepetto-viewer](https://github.com/anna-seppala/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [mylene-campana/gepetto-viewer](https://github.com/mylene-campana/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [nassimeblinlaas/gepetto-viewer-vieux](https://github.com/nassimeblinlaas/gepetto-viewer-vieux) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [stonneau/gepetto-viewer](https://github.com/stonneau/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [jcarpent/gepetto-viewer](https://github.com/jcarpent/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [pFernbach/gepetto-viewer](https://github.com/pFernbach/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [mp3butcher/gepetto-viewer](https://github.com/mp3butcher/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
-- · [jmirabel/gepetto-viewer](https://github.com/jmirabel/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [ymontmarin/gepetto-viewer](https://github.com/ymontmarin/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [yannlabb/gepetto-viewer](https://github.com/yannlabb/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [nim65s/gepetto-viewer](https://github.com/nim65s/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [olivier-stasse/gepetto-viewer](https://github.com/olivier-stasse/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [florent-lamiraux/gepetto-viewer](https://github.com/florent-lamiraux/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [heidydallard/gepetto-viewer](https://github.com/heidydallard/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [anna-seppala/gepetto-viewer](https://github.com/anna-seppala/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [mylene-campana/gepetto-viewer](https://github.com/mylene-campana/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [nassimeblinlaas/gepetto-viewer-vieux](https://github.com/nassimeblinlaas/gepetto-viewer-vieux) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [stonneau/gepetto-viewer](https://github.com/stonneau/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [jcarpent/gepetto-viewer](https://github.com/jcarpent/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [pFernbach/gepetto-viewer](https://github.com/pFernbach/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [mp3butcher/gepetto-viewer](https://github.com/mp3butcher/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
+- 🆕 [jmirabel/gepetto-viewer](https://github.com/jmirabel/gepetto-viewer) — ⭐0 · C++ · ← `Gepetto/gepetto-viewer` · Graphical Interface for Pinocchio and HPP.
 - · [mohammednabarawy/CTR-NitroFueled-PC](https://github.com/mohammednabarawy/CTR-NitroFueled-PC) — ⭐0 · ? · ← `GetLostIn/CTR-NitroFueled-PC` · Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire,
 - · [zamkara/CTR-NitroFueled](https://github.com/zamkara/CTR-NitroFueled) — ⭐0 · ? · ← `GetLostIn/CTR-NitroFueled-PC` · Native Arch Linux / Omarchy packages for Crash Team Racing: Nitro-Fueled, with automatic upstream sy
-- · [JohnTheFarm3r/CTR-NitroFueled-PC](https://github.com/JohnTheFarm3r/CTR-NitroFueled-PC) — ⭐0 · C++ · ← `GetLostIn/CTR-NitroFueled-PC` · Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire,
+- 🆕 [JohnTheFarm3r/CTR-NitroFueled-PC](https://github.com/JohnTheFarm3r/CTR-NitroFueled-PC) — ⭐0 · C++ · ← `GetLostIn/CTR-NitroFueled-PC` · Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire,
 - · [immaculatevibes2025/CTR-NitroFueled-PC](https://github.com/immaculatevibes2025/CTR-NitroFueled-PC) — ⭐0 · ? · ← `GetLostIn/CTR-NitroFueled-PC` · Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire,
-- · [SrLink16/CTR-NitroFueled-PC](https://github.com/SrLink16/CTR-NitroFueled-PC) — ⭐0 · C++ · ← `GetLostIn/CTR-NitroFueled-PC` · Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire,
+- 🆕 [SrLink16/CTR-NitroFueled-PC](https://github.com/SrLink16/CTR-NitroFueled-PC) — ⭐0 · C++ · ← `GetLostIn/CTR-NitroFueled-PC` · Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire,
 - · [7PXS/ESP-Library](https://github.com/7PXS/ESP-Library) — ⭐0 · Lua · ← `GhostDuckyy/ESP-Library` · Roblox esp library
 - · [nichtmonti/GiroCrab](https://github.com/nichtmonti/GiroCrab) — ⭐0 · Rust · ← `GiroCrab/GiroCrab` · Local-first, privacy-focused open-source banking app for macOS and iOS (FinTS/HBCI, PSD2, SEPA) buil
 - · [adahmen/GiroCrab](https://github.com/adahmen/GiroCrab) — ⭐0 · ? · ← `GiroCrab/GiroCrab` · Local-first, privacy-focused open-source banking app for macOS and iOS (FinTS/HBCI, PSD2, SEPA) buil
@@ -3583,7 +4117,7 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [robertoschwald/GiroCrab](https://github.com/robertoschwald/GiroCrab) — ⭐0 · Rust · ← `GiroCrab/GiroCrab` · Local-first, privacy-focused macOS banking app for German banks (FinTS/HBCI, Trade Republic, comdire
 - · [24unix/GiroCrab](https://github.com/24unix/GiroCrab) — ⭐0 · Rust · ← `GiroCrab/GiroCrab` · Local-first, privacy-focused macOS banking app for German banks (FinTS/HBCI, Trade Republic, comdire
 - · [ilyaonoff/ample](https://github.com/ilyaonoff/ample) — ⭐0 · C++ · ← `Glebanister/ample` · game engine & framework
-- · [alex999990009/ample](https://github.com/alex999990009/ample) — ⭐0 · C++ · ← `Glebanister/ample` · game engine & framework
+- 🆕 [alex999990009/ample](https://github.com/alex999990009/ample) — ⭐0 · C++ · ← `Glebanister/ample` · game engine & framework
 - · [Framework-Forge/glitch-minigames](https://github.com/Framework-Forge/glitch-minigames) — ⭐0 · JavaScript · ← `Gl1tchStudios/glitch-minigames` · A complete collection of unique and interactive minigames for FiveM. Fully standalone, customizable,
 - · [error3011/glitch-minigames](https://github.com/error3011/glitch-minigames) — ⭐0 · JavaScript · ← `Gl1tchStudios/glitch-minigames` · A complete collection of unique and interactive minigames for FiveM. Fully standalone, customizable,
 - · [ajay2188/glitch-minigames](https://github.com/ajay2188/glitch-minigames) — ⭐0 · Lua · ← `Gl1tchStudios/glitch-minigames` · A complete collection of unique and interactive minigames for FiveM. Fully standalone, customizable,
@@ -3593,8 +4127,8 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [parhelia512/ArcGameEngine](https://github.com/parhelia512/ArcGameEngine) — ⭐0 · ? · ← `GloriousPtr/ArcGameEngine` · AGE: Arc Game Engine is an open-source engine for building 2D & 3D real-time rendering and interacti
 - · [sarvex/ArcGameEngine](https://github.com/sarvex/ArcGameEngine) — ⭐0 · ? · ← `GloriousPtr/ArcGameEngine` · AGE: Arc Game Engine is an open-source engine for building 2D & 3D real-time rendering and interacti
 - · [ubicaale/ArcGameEngine](https://github.com/ubicaale/ArcGameEngine) — ⭐0 · C++ · ← `GloriousPtr/ArcGameEngine` · AGE: Arc Game Engine is an open-source engine for building 2D & 3D real-time rendering and interacti
-- · [CORKY7412/ClassDumper3](https://github.com/CORKY7412/ClassDumper3) — ⭐0 · C++ · ← `GrandpaGameHacker/ClassDumper3` · External version of my class dumper tool :) no injection needed
-- · [clayne/ClassDumper3](https://github.com/clayne/ClassDumper3) — ⭐0 · C++ · ← `GrandpaGameHacker/ClassDumper3` · External version of my class dumper tool :) no injection needed
+- 🆕 [CORKY7412/ClassDumper3](https://github.com/CORKY7412/ClassDumper3) — ⭐0 · C++ · ← `GrandpaGameHacker/ClassDumper3` · External version of my class dumper tool :) no injection needed
+- 🆕 [clayne/ClassDumper3](https://github.com/clayne/ClassDumper3) — ⭐0 · C++ · ← `GrandpaGameHacker/ClassDumper3` · External version of my class dumper tool :) no injection needed
 - 🆕 [JamalHackCOM/csgo_sdkv2](https://github.com/JamalHackCOM/csgo_sdkv2) — ⭐0 · C++ · ← `Grazyyt/csgo_sdkv2` · upgraded version of csgosimple
 - · [tsuji3325/DSVita](https://github.com/tsuji3325/DSVita) — ⭐0 · ? · ← `Grarak/DSVita` · Extremely fast NDS Emulator for ARM32/PSVita
 - · [stanley-fork/DSVita](https://github.com/stanley-fork/DSVita) — ⭐0 · Rust · ← `Grarak/DSVita` · Fast NDS Emulator for ARM32/PSVita
@@ -3602,28 +4136,28 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Schluss-S/DSVita](https://github.com/Schluss-S/DSVita) — ⭐0 · Rust · ← `Grarak/DSVita` · Fast NDS Emulator for ARM32/PSVita
 - · [Pedrocasf/DSVita](https://github.com/Pedrocasf/DSVita) — ⭐0 · Rust · ← `Grarak/DSVita` · Experimental NDS Emulator for ARM32/PSVita
 - · [neighbor-bear/DSVita](https://github.com/neighbor-bear/DSVita) — ⭐0 · Rust · ← `Grarak/DSVita` · Experimental NDS Emulator for ARM32/PSVita
-- · [psyinf/miniTD](https://github.com/psyinf/miniTD) — ⭐0 · C++ · ← `Green-Sky/miniTD` · minimalistic TowerDefense
+- 🆕 [psyinf/miniTD](https://github.com/psyinf/miniTD) — ⭐0 · C++ · ← `Green-Sky/miniTD` · minimalistic TowerDefense
 - 🆕 [sarvex/imgui_entt_entity_editor](https://github.com/sarvex/imgui_entt_entity_editor) — ⭐0 · C++ · ← `Green-Sky/imgui_entt_entity_editor` · A drop-in entity editor for EnTT with Dear ImGui
 - · [Certurix/guthscpbase](https://github.com/Certurix/guthscpbase) — ⭐0 · Lua · ← `Guthen/guthscpbase` · Fork of guthscpbase to implement the Pixel UI Derma (Test)
 - · [TomasWildhaber/imsearch](https://github.com/TomasWildhaber/imsearch) — ⭐0 · ? · ← `GuusKemperman/imsearch` · Immediate mode searching, an extension for Dear ImGui
 - 🆕 [Aritile/imsearch](https://github.com/Aritile/imsearch) — ⭐0 · C++ · ← `GuusKemperman/imsearch` · Immediate mode searching, an extension for Dear ImGui
-- · [miwwow/openFVeiD](https://github.com/miwwow/openFVeiD) — ⭐0 · C++ · ← `H27CK/openFVeiD` · 
-- · [mariethepolarfox/openFVeiD](https://github.com/mariethepolarfox/openFVeiD) — ⭐0 · C++ · ← `H27CK/openFVeiD` · 
-- · [xwaldo/openFVeiD](https://github.com/xwaldo/openFVeiD) — ⭐0 · C++ · ← `H27CK/openFVeiD` · 
-- · [tofuuu67/COMP3271_Computer_Graphics_Copy](https://github.com/tofuuu67/COMP3271_Computer_Graphics_Copy) — ⭐0 · C++ · ← `HKU-CG/COMP3271_Computer_Graphics` · 
-- · [martinareganit/COMP3271_Computer_Graphics](https://github.com/martinareganit/COMP3271_Computer_Graphics) — ⭐0 · C++ · ← `HKU-CG/COMP3271_Computer_Graphics` · 
+- 🆕 [miwwow/openFVeiD](https://github.com/miwwow/openFVeiD) — ⭐0 · C++ · ← `H27CK/openFVeiD` · 
+- 🆕 [mariethepolarfox/openFVeiD](https://github.com/mariethepolarfox/openFVeiD) — ⭐0 · C++ · ← `H27CK/openFVeiD` · 
+- 🆕 [xwaldo/openFVeiD](https://github.com/xwaldo/openFVeiD) — ⭐0 · C++ · ← `H27CK/openFVeiD` · 
+- 🆕 [tofuuu67/COMP3271_Computer_Graphics_Copy](https://github.com/tofuuu67/COMP3271_Computer_Graphics_Copy) — ⭐0 · C++ · ← `HKU-CG/COMP3271_Computer_Graphics` · 
+- 🆕 [martinareganit/COMP3271_Computer_Graphics](https://github.com/martinareganit/COMP3271_Computer_Graphics) — ⭐0 · C++ · ← `HKU-CG/COMP3271_Computer_Graphics` · 
 - · [Azuelle/COMP3271-CG](https://github.com/Azuelle/COMP3271-CG) — ⭐0 · HTML · ← `HKU-CG/COMP3271_Computer_Graphics` · 
 - · [Luo-Z-Y/COMP3271_Computer_Graphics](https://github.com/Luo-Z-Y/COMP3271_Computer_Graphics) — ⭐0 · HTML · ← `HKU-CG/COMP3271_Computer_Graphics` · 
-- · [DaNGoiz/COMP3271_Computer_Graphics](https://github.com/DaNGoiz/COMP3271_Computer_Graphics) — ⭐0 · C++ · ← `HKU-CG/COMP3271_Computer_Graphics` · 
+- 🆕 [DaNGoiz/COMP3271_Computer_Graphics](https://github.com/DaNGoiz/COMP3271_Computer_Graphics) — ⭐0 · C++ · ← `HKU-CG/COMP3271_Computer_Graphics` · 
 - · [NickMC05/COMP3271_Computer_Graphics](https://github.com/NickMC05/COMP3271_Computer_Graphics) — ⭐0 · HTML · ← `HKU-CG/COMP3271_Computer_Graphics` · 
 - · [Aritile/StarEngine](https://github.com/Aritile/StarEngine) — ⭐0 · C++ · ← `HODAKdev/StarEngine` · An Advanced C++ DirectX 11 Game Engine.
 - 🆕 [Thexiaoyuqaq/HTML-Sky-Yu](https://github.com/Thexiaoyuqaq/HTML-Sky-Yu) — ⭐0 · C++ · ← `HTMonkeyG/HTML-Sky` · A general mod/cheat loader for reverse engineering.
 - · [pebeigi/CCAT_ILQgames](https://github.com/pebeigi/CCAT_ILQgames) — ⭐0 · Python · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
-- · [xzh888/ilqgames](https://github.com/xzh888/ilqgames) — ⭐0 · C++ · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
-- · [JRL-CARI-CNR-UNIBS/ilqgames](https://github.com/JRL-CARI-CNR-UNIBS/ilqgames) — ⭐0 · C++ · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
+- 🆕 [xzh888/ilqgames](https://github.com/xzh888/ilqgames) — ⭐0 · C++ · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
+- 🆕 [JRL-CARI-CNR-UNIBS/ilqgames](https://github.com/JRL-CARI-CNR-UNIBS/ilqgames) — ⭐0 · C++ · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
 - · [maulikbhatt585/ilqgames](https://github.com/maulikbhatt585/ilqgames) — ⭐0 · Jupyter Notebook · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
-- · [anjianli21/ilqgames](https://github.com/anjianli21/ilqgames) — ⭐0 · C++ · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
-- · [bryantzhou/ilqgames](https://github.com/bryantzhou/ilqgames) — ⭐0 · C++ · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
+- 🆕 [anjianli21/ilqgames](https://github.com/anjianli21/ilqgames) — ⭐0 · C++ · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
+- 🆕 [bryantzhou/ilqgames](https://github.com/bryantzhou/ilqgames) — ⭐0 · C++ · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
 - · [alonamid/ilqgames](https://github.com/alonamid/ilqgames) — ⭐0 · ? · ← `HJReachability/ilqgames` · Iterative Linear-Quadratic Games!
 - · [SuperCocoPower/jomidar-admin](https://github.com/SuperCocoPower/jomidar-admin) — ⭐0 · CSS · ← `Haaasib/jomidar-admin` · V4 Inspired Admine Menu Script For QBCore
 - · [LoyaltyDeadShot/jomidar-admin](https://github.com/LoyaltyDeadShot/jomidar-admin) — ⭐0 · CSS · ← `Haaasib/jomidar-admin` · V4 Inspired Admine Menu Script For QBCore
@@ -3632,75 +4166,75 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [cuijian2b/Video-ImGuiSample](https://github.com/cuijian2b/Video-ImGuiSample) — ⭐0 · C++ · ← `Half-People/Video-ImGuiCode` · 
 - · [Gofrettin/HImGuiEditor](https://github.com/Gofrettin/HImGuiEditor) — ⭐0 · C++ · ← `Half-People/HImGuiEditor` · ImGuiEditor, The purpose is to make editing ImGui clearer and easier for users. thus speeding up dev
 - · [lfelipe/pyrite64](https://github.com/lfelipe/pyrite64) — ⭐0 · ? · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [boricuapab/pyrite64mia](https://github.com/boricuapab/pyrite64mia) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [KevinLKs/pyrite64](https://github.com/KevinLKs/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [chrisgliddon/binface64](https://github.com/chrisgliddon/binface64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · An N64 Game-Engine and Editor using libdragon & tiny3d, extended to fully maximize agentic workflows
-- · [lndpj/pyrite64](https://github.com/lndpj/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [Zindaist/pyrite64](https://github.com/Zindaist/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [Aaronmac64/pyrite64](https://github.com/Aaronmac64/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [jasondesante/pyrite64](https://github.com/jasondesante/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [Prazon/pyrite64](https://github.com/Prazon/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [andmatand/pyrite64](https://github.com/andmatand/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [MoisesMlg/pyrite64](https://github.com/MoisesMlg/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [RetroZelda/pyrite64](https://github.com/RetroZelda/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [wallmasterr/pyrite64PC](https://github.com/wallmasterr/pyrite64PC) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [AceyT/pyrite64](https://github.com/AceyT/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [feiyunwill/pyrite64](https://github.com/feiyunwill/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [SHKBRD/pyrite64](https://github.com/SHKBRD/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [seacat17/pyrite64](https://github.com/seacat17/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [Cookiezikse/pyrite64](https://github.com/Cookiezikse/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [Q-Bert-Reynolds/pyrite64](https://github.com/Q-Bert-Reynolds/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [ngocnhiem/pyrite64](https://github.com/ngocnhiem/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [boricuapab/pyrite64mia](https://github.com/boricuapab/pyrite64mia) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [KevinLKs/pyrite64](https://github.com/KevinLKs/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [chrisgliddon/binface64](https://github.com/chrisgliddon/binface64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · An N64 Game-Engine and Editor using libdragon & tiny3d, extended to fully maximize agentic workflows
+- 🆕 [lndpj/pyrite64](https://github.com/lndpj/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [Zindaist/pyrite64](https://github.com/Zindaist/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [Aaronmac64/pyrite64](https://github.com/Aaronmac64/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [jasondesante/pyrite64](https://github.com/jasondesante/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [Prazon/pyrite64](https://github.com/Prazon/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [andmatand/pyrite64](https://github.com/andmatand/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [MoisesMlg/pyrite64](https://github.com/MoisesMlg/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [RetroZelda/pyrite64](https://github.com/RetroZelda/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [wallmasterr/pyrite64PC](https://github.com/wallmasterr/pyrite64PC) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [AceyT/pyrite64](https://github.com/AceyT/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [feiyunwill/pyrite64](https://github.com/feiyunwill/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [SHKBRD/pyrite64](https://github.com/SHKBRD/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [seacat17/pyrite64](https://github.com/seacat17/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [Cookiezikse/pyrite64](https://github.com/Cookiezikse/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [Q-Bert-Reynolds/pyrite64](https://github.com/Q-Bert-Reynolds/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [ngocnhiem/pyrite64](https://github.com/ngocnhiem/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
 - · [thekovic/pyrite64](https://github.com/thekovic/pyrite64) — ⭐0 · ? · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [Farioto/pyrite64](https://github.com/Farioto/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
-- · [Byterset/pyrite64](https://github.com/Byterset/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · 
-- · [outusuke/Ghostship](https://github.com/outusuke/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [quarrel07/Ghostship](https://github.com/quarrel07/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [Farioto/pyrite64](https://github.com/Farioto/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · N64 Game-Engine and Editor using libdragon & tiny3d
+- 🆕 [Byterset/pyrite64](https://github.com/Byterset/pyrite64) — ⭐0 · C++ · ← `HailToDodongo/pyrite64` · 
+- 🆕 [outusuke/Ghostship](https://github.com/outusuke/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [quarrel07/Ghostship](https://github.com/quarrel07/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
 - · [Kenix3/Ghostship](https://github.com/Kenix3/Ghostship) — ⭐0 · ? · ← `HarbourMasters/Ghostship` · 
-- · [paradox-ng/Ghostship](https://github.com/paradox-ng/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [tailscreatesstuff32/Ghostship](https://github.com/tailscreatesstuff32/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [OtherBlue/Ghostship](https://github.com/OtherBlue/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [paradox-ng/Ghostship](https://github.com/paradox-ng/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [tailscreatesstuff32/Ghostship](https://github.com/tailscreatesstuff32/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [OtherBlue/Ghostship](https://github.com/OtherBlue/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
 - · [wdiasjunior/Ghostship](https://github.com/wdiasjunior/Ghostship) — ⭐0 · ? · ← `HarbourMasters/Ghostship` · 
 - · [billsix/Ghostship](https://github.com/billsix/Ghostship) — ⭐0 · ? · ← `HarbourMasters/Ghostship` · 
-- · [PurpleHato/Ghostship](https://github.com/PurpleHato/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [stratomaster64/Ghostship](https://github.com/stratomaster64/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [tortugaveloz/Ghostship](https://github.com/tortugaveloz/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [Spodi/Ghostship](https://github.com/Spodi/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [PurpleHato/Ghostship](https://github.com/PurpleHato/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [stratomaster64/Ghostship](https://github.com/stratomaster64/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [tortugaveloz/Ghostship](https://github.com/tortugaveloz/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [Spodi/Ghostship](https://github.com/Spodi/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
 - · [KiritoDv/Ghostship](https://github.com/KiritoDv/Ghostship) — ⭐0 · ? · ← `HarbourMasters/Ghostship` · 
-- · [JeodC/Ghostship](https://github.com/JeodC/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [mckinlee/Ghostship](https://github.com/mckinlee/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [xdccrlz/Ghostship_origin](https://github.com/xdccrlz/Ghostship_origin) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [Caladius/Ghostship](https://github.com/Caladius/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
-- · [SternXD/Ghostship](https://github.com/SternXD/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [JeodC/Ghostship](https://github.com/JeodC/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [mckinlee/Ghostship](https://github.com/mckinlee/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [xdccrlz/Ghostship_origin](https://github.com/xdccrlz/Ghostship_origin) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [Caladius/Ghostship](https://github.com/Caladius/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [SternXD/Ghostship](https://github.com/SternXD/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
 - · [Alto1772/Ghostship](https://github.com/Alto1772/Ghostship) — ⭐0 · ? · ← `HarbourMasters/Ghostship` · 
-- · [Malkierian/Ghostship](https://github.com/Malkierian/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
+- 🆕 [Malkierian/Ghostship](https://github.com/Malkierian/Ghostship) — ⭐0 · C · ← `HarbourMasters/Ghostship` · 
 - · [RookXR/PaperBoat](https://github.com/RookXR/PaperBoat) — ⭐0 · ? · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
-- · [Windstarry/PaperBoat](https://github.com/Windstarry/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
-- · [tailscreatesstuff32/PaperBoat](https://github.com/tailscreatesstuff32/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
-- · [MasterNyborg/PaperBoat](https://github.com/MasterNyborg/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
-- · [bluexephops/PaperBoat](https://github.com/bluexephops/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
-- · [acoston822/PaperBoat](https://github.com/acoston822/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
-- · [McFr05ty/MFsPaperBoat](https://github.com/McFr05ty/MFsPaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · McFr05ty's PaperBoat Fork
+- 🆕 [Windstarry/PaperBoat](https://github.com/Windstarry/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
+- 🆕 [tailscreatesstuff32/PaperBoat](https://github.com/tailscreatesstuff32/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
+- 🆕 [MasterNyborg/PaperBoat](https://github.com/MasterNyborg/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
+- 🆕 [bluexephops/PaperBoat](https://github.com/bluexephops/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
+- 🆕 [acoston822/PaperBoat](https://github.com/acoston822/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
+- 🆕 [McFr05ty/MFsPaperBoat](https://github.com/McFr05ty/MFsPaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · McFr05ty's PaperBoat Fork
 - · [KiritoDv/PaperBoat](https://github.com/KiritoDv/PaperBoat) — ⭐0 · ? · ← `HarbourMasters/PaperBoat` · Paper Mario 64 port based on the Paper Mario DX decompilation
-- · [theofficialgman/PaperBoat](https://github.com/theofficialgman/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
-- · [taylorjohannsen/PaperBoat](https://github.com/taylorjohannsen/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
-- · [bass3l/PaperBoatX](https://github.com/bass3l/PaperBoatX) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
+- 🆕 [theofficialgman/PaperBoat](https://github.com/theofficialgman/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
+- 🆕 [taylorjohannsen/PaperBoat](https://github.com/taylorjohannsen/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
+- 🆕 [bass3l/PaperBoatX](https://github.com/bass3l/PaperBoatX) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
 - · [chrissotraidis/PaperBoat](https://github.com/chrissotraidis/PaperBoat) — ⭐0 · ? · ← `HarbourMasters/PaperBoat` · 
-- · [JeodC/_PaperBoat](https://github.com/JeodC/_PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
-- · [Project516/PaperBoat](https://github.com/Project516/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
+- 🆕 [JeodC/_PaperBoat](https://github.com/JeodC/_PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
+- 🆕 [Project516/PaperBoat](https://github.com/Project516/PaperBoat) — ⭐0 · C · ← `HarbourMasters/PaperBoat` · 
 - 🆕 [rddery/Lighthouse](https://github.com/rddery/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in 
 - 🆕 [stavrin/Lighthouse-MouseLook](https://github.com/stavrin/Lighthouse-MouseLook) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in 
 - 🆕 [quarrel07/Lighthouse](https://github.com/quarrel07/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in 
 - 🆕 [outusuke/Lighthouse](https://github.com/outusuke/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in 
-- · [JeodC/Lighthouse](https://github.com/JeodC/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
+- 🆕 [JeodC/Lighthouse](https://github.com/JeodC/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
 - · [Cogential/Lighthouse](https://github.com/Cogential/Lighthouse) — ⭐0 · ? · ← `HarbourMasters/Lighthouse` · 
 - · [Pizzabucket/Lighthouse](https://github.com/Pizzabucket/Lighthouse) — ⭐0 · ? · ← `HarbourMasters/Lighthouse` · 
 - · [mattman107/Lighthouse](https://github.com/mattman107/Lighthouse) — ⭐0 · ? · ← `HarbourMasters/Lighthouse` · 
-- · [tailscreatesstuff32/Lighthouse](https://github.com/tailscreatesstuff32/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
-- · [Caladius/Lighthouse](https://github.com/Caladius/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
-- · [aMannus/Lighthouse](https://github.com/aMannus/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
-- · [Malkierian/Lighthouse](https://github.com/Malkierian/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
-- · [venztt/CinematicTools](https://github.com/venztt/CinematicTools) — ⭐0 · C++ · ← `Hattiwatti/CinematicTools` · A tool for moving around the camera in different games to take pretty pictures
+- 🆕 [tailscreatesstuff32/Lighthouse](https://github.com/tailscreatesstuff32/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
+- 🆕 [Caladius/Lighthouse](https://github.com/Caladius/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
+- 🆕 [aMannus/Lighthouse](https://github.com/aMannus/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
+- 🆕 [Malkierian/Lighthouse](https://github.com/Malkierian/Lighthouse) — ⭐0 · C · ← `HarbourMasters/Lighthouse` · 
+- 🆕 [venztt/CinematicTools](https://github.com/venztt/CinematicTools) — ⭐0 · C++ · ← `Hattiwatti/CinematicTools` · A tool for moving around the camera in different games to take pretty pictures
 - 🆕 [Baedrick/imgui_impl_rgfw.h](https://github.com/Baedrick/imgui_impl_rgfw.h) — ⭐0 · C++ · ← `Hedgehogsoft/imgui_impl_rgfw.h` · RGFW platform backend for Dear ImGUI
 - 🆕 [meshula/imgui_imp_rgfw.h](https://github.com/meshula/imgui_imp_rgfw.h) — ⭐0 · C++ · ← `Hedgehogsoft/imgui_impl_rgfw.h` · RGFW platform backend for Dear ImGUI
 - · [kurorisu522/2Months](https://github.com/kurorisu522/2Months) — ⭐0 · ? · ← `Hein727/2Months` · 
@@ -3714,62 +4248,62 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [souljadragon/Nocturne-of-Time](https://github.com/souljadragon/Nocturne-of-Time) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
 - · [JackTriton/Shipwright](https://github.com/JackTriton/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
 - · [Dustimus/Nightmareverse](https://github.com/Dustimus/Nightmareverse) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [kentgran/Shipwright](https://github.com/kentgran/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [kentgran/Shipwright](https://github.com/kentgran/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [Surdjak/Shipwright](https://github.com/Surdjak/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [Gdpro835/Shipwright](https://github.com/Gdpro835/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [Gdpro835/Shipwright](https://github.com/Gdpro835/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [BaiterYamato/Shipwright](https://github.com/BaiterYamato/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [horrible/Shipwright](https://github.com/horrible/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [neoszdk/Shipwright](https://github.com/neoszdk/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [Neekocat1/Reel-Fishing-3](https://github.com/Neekocat1/Reel-Fishing-3) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [CrushTimeXD/Shipwright](https://github.com/CrushTimeXD/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Please be nice :) 
+- 🆕 [horrible/Shipwright](https://github.com/horrible/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [neoszdk/Shipwright](https://github.com/neoszdk/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [Neekocat1/Reel-Fishing-3](https://github.com/Neekocat1/Reel-Fishing-3) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [CrushTimeXD/Shipwright](https://github.com/CrushTimeXD/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Please be nice :) 
 - · [sjhogge/ShipwrightPassthrough](https://github.com/sjhogge/ShipwrightPassthrough) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · A passthrough version to connect to other games
 - · [ChocoChopin/Shipwright](https://github.com/ChocoChopin/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [awest813/Shipwright](https://github.com/awest813/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [sharpmantis/Shipwright_horse_skin_interpolation](https://github.com/sharpmantis/Shipwright_horse_skin_interpolation) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Fork destined to apply interpolation to horse skin so that their limbs no longer fly in the air and 
+- 🆕 [awest813/Shipwright](https://github.com/awest813/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [sharpmantis/Shipwright_horse_skin_interpolation](https://github.com/sharpmantis/Shipwright_horse_skin_interpolation) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Fork destined to apply interpolation to horse skin so that their limbs no longer fly in the air and 
 - · [Chrscool8/Shipwright](https://github.com/Chrscool8/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [silentshey/ShipCrew](https://github.com/silentshey/ShipCrew) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Local 4 player coop support for my own personal use
-- · [DanaTheElf/Shipwright](https://github.com/DanaTheElf/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [Glitchtopher/Shipwright](https://github.com/Glitchtopher/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [Project516/Shipwright](https://github.com/Project516/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Shipwright for the web
-- · [buddingmonkey/Shipwright](https://github.com/buddingmonkey/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Mobile and XR port of Ship of Harkinian
-- · [theofficialgman/Shipwright](https://github.com/theofficialgman/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [Lexharden/Shipwright-HiveShock](https://github.com/Lexharden/Shipwright-HiveShock) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Fork para integrar HiveShock al port
-- · [kamisou/Shipwright](https://github.com/kamisou/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [kaoriinacio/Shipwright](https://github.com/kaoriinacio/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [Gerardo-Hub17/Shipwright-4-Riivolution-Wii](https://github.com/Gerardo-Hub17/Shipwright-4-Riivolution-Wii) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [silentshey/ShipCrew](https://github.com/silentshey/ShipCrew) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Local 4 player coop support for my own personal use
+- 🆕 [DanaTheElf/Shipwright](https://github.com/DanaTheElf/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [Glitchtopher/Shipwright](https://github.com/Glitchtopher/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [Project516/Shipwright](https://github.com/Project516/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Shipwright for the web
+- 🆕 [buddingmonkey/Shipwright](https://github.com/buddingmonkey/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Mobile and XR port of Ship of Harkinian
+- 🆕 [theofficialgman/Shipwright](https://github.com/theofficialgman/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [Lexharden/Shipwright-HiveShock](https://github.com/Lexharden/Shipwright-HiveShock) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Fork para integrar HiveShock al port
+- 🆕 [kamisou/Shipwright](https://github.com/kamisou/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [kaoriinacio/Shipwright](https://github.com/kaoriinacio/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [Gerardo-Hub17/Shipwright-4-Riivolution-Wii](https://github.com/Gerardo-Hub17/Shipwright-4-Riivolution-Wii) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [TOFenrir/Shipwright](https://github.com/TOFenrir/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [giraffekey/Shipwright](https://github.com/giraffekey/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [040medien/Shipwright-WiiU](https://github.com/040medien/Shipwright-WiiU) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Unofficial external Wii U / Aroma port of current Shipwright, maintained separately from upstream su
+- 🆕 [giraffekey/Shipwright](https://github.com/giraffekey/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [040medien/Shipwright-WiiU](https://github.com/040medien/Shipwright-WiiU) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Unofficial external Wii U / Aroma port of current Shipwright, maintained separately from upstream su
 - · [OttoApocalypse69/Shipwright-Ryan-Edition](https://github.com/OttoApocalypse69/Shipwright-Ryan-Edition) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [Aelbannan/Shipwright-local-server](https://github.com/Aelbannan/Shipwright-local-server) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
 - · [MiyuEnjoyer/ShipwrightMiyu](https://github.com/MiyuEnjoyer/ShipwrightMiyu) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [herringms/Shipwright](https://github.com/herringms/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [MrEveryDay98/Shipwright-perpixel-lighting](https://github.com/MrEveryDay98/Shipwright-perpixel-lighting) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [herringms/Shipwright](https://github.com/herringms/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [MrEveryDay98/Shipwright-perpixel-lighting](https://github.com/MrEveryDay98/Shipwright-perpixel-lighting) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [AndrewGDX/Shipwright-stereoscopic](https://github.com/AndrewGDX/Shipwright-stereoscopic) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · Fork for stereoscopic 3D mode support
 - · [PatFromSplatt/Shipwright](https://github.com/PatFromSplatt/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · Unofficial iOS port of Ship of Harkinian (Ocarina of Time) — in progress, built on the same iOS engi
-- · [OotMM-PC/Shipwright](https://github.com/OotMM-PC/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [AgitationSkeleton/soh_fd](https://github.com/AgitationSkeleton/soh_fd) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Ship of Harkinian with the Fierce Deity's Mask
+- 🆕 [OotMM-PC/Shipwright](https://github.com/OotMM-PC/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [AgitationSkeleton/soh_fd](https://github.com/AgitationSkeleton/soh_fd) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Ship of Harkinian with the Fierce Deity's Mask
 - · [hamptont2010/Shipwright](https://github.com/hamptont2010/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [SlimyGooblin/Shipwright](https://github.com/SlimyGooblin/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [TorjeAmundsen/Shipwright](https://github.com/TorjeAmundsen/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [paradox-ng/Shipwright](https://github.com/paradox-ng/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [djevangelia/Shipwright](https://github.com/djevangelia/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [angelorendon/Shipwright](https://github.com/angelorendon/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [FantaTanked/Shipwright](https://github.com/FantaTanked/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [jdperos/Shipwright](https://github.com/jdperos/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [TaCqz/ShipwreckCombo](https://github.com/TaCqz/ShipwreckCombo) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [nullhaunt/Shipwright](https://github.com/nullhaunt/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [SlimyGooblin/Shipwright](https://github.com/SlimyGooblin/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [TorjeAmundsen/Shipwright](https://github.com/TorjeAmundsen/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [paradox-ng/Shipwright](https://github.com/paradox-ng/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [djevangelia/Shipwright](https://github.com/djevangelia/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [angelorendon/Shipwright](https://github.com/angelorendon/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [FantaTanked/Shipwright](https://github.com/FantaTanked/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [jdperos/Shipwright](https://github.com/jdperos/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [TaCqz/ShipwreckCombo](https://github.com/TaCqz/ShipwreckCombo) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [nullhaunt/Shipwright](https://github.com/nullhaunt/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [orbisai0security/Shipwright](https://github.com/orbisai0security/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
 - · [brandonrjguth/Shipwright](https://github.com/brandonrjguth/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [pheintz/Shipwright](https://github.com/pheintz/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [pheintz/Shipwright](https://github.com/pheintz/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [Jacobwasbeast/Shipwright](https://github.com/Jacobwasbeast/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [bassdr/Shipwright](https://github.com/bassdr/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [JD-Spencer/Shipwright](https://github.com/JD-Spencer/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Custom SoH
+- 🆕 [bassdr/Shipwright](https://github.com/bassdr/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [JD-Spencer/Shipwright](https://github.com/JD-Spencer/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · Custom SoH
 - · [Qshadow/Shipwright](https://github.com/Qshadow/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [ParchmentWolf/Shipwright](https://github.com/ParchmentWolf/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [ParchmentWolf/Shipwright](https://github.com/ParchmentWolf/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [banteg/Shipwright](https://github.com/banteg/Shipwright) — ⭐0 · ? · ← `HarbourMasters/Shipwright` · 
-- · [sigseg1v/Shipwright](https://github.com/sigseg1v/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
-- · [JeodC/Shipwright](https://github.com/JeodC/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [sigseg1v/Shipwright](https://github.com/sigseg1v/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
+- 🆕 [JeodC/Shipwright](https://github.com/JeodC/Shipwright) — ⭐0 · C · ← `HarbourMasters/Shipwright` · 
 - · [Duox29/SkyLoader](https://github.com/Duox29/SkyLoader) — ⭐0 · Go · ← `HerokeyVN/SkyLoader` · 
 - · [yougame-co/melee-unlocked-pr](https://github.com/yougame-co/melee-unlocked-pr) — ⭐0 · ? · ← `Hero88go/melee-unlocked` · Super Smash Bros. Melee for Windows as a true Source Port: the game compiled natively from its decom
 - · [beammeupscottyyy/melee-unlocked](https://github.com/beammeupscottyyy/melee-unlocked) — ⭐0 · C++ · ← `Hero88go/melee-unlocked` · Super Smash Bros. Melee for Windows as a true Source Port: the game compiled natively from its decom
@@ -3777,13 +4311,13 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [houndsolo/melee-unlocked](https://github.com/houndsolo/melee-unlocked) — ⭐0 · ? · ← `Hero88go/melee-unlocked` · Super Smash Bros. Melee for Windows as a true Source Port: the game compiled natively from its decom
 - 🆕 [IvanKr08/cimgui_impl_static_wasm](https://github.com/IvanKr08/cimgui_impl_static_wasm) — ⭐0 · C · ← `HexaEngine/cimgui_impl` · Build as static lib + wasm support
 - 🆕 [ret2end/cimgui_impl](https://github.com/ret2end/cimgui_impl) — ⭐0 · C · ← `HexaEngine/cimgui_impl` · 
-- · [Griselda-droid/M](https://github.com/Griselda-droid/M) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "园什“
-- · [Roly-lol/Minty](https://github.com/Roly-lol/Minty) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "园什“
-- · [KMohZaid/M-RE-Edu](https://github.com/KMohZaid/M-RE-Edu) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading (RE education tool) for "园什“
-- · [Deuteriunt/Minty-src](https://github.com/Deuteriunt/Minty-src) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "原神“
-- · [shengwang52005/M](https://github.com/shengwang52005/M) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "园什“
-- · [sasha2002/M](https://github.com/sasha2002/M) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "园什“
-- · [djdoolky76/Minty-backup](https://github.com/djdoolky76/Minty-backup) — ⭐0 · C · ← `Hetchell/GI-Minty` · This is backup repository for dynamically-loading tool for "园什“
+- 🆕 [Griselda-droid/M](https://github.com/Griselda-droid/M) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "园什“
+- 🆕 [Roly-lol/Minty](https://github.com/Roly-lol/Minty) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "园什“
+- 🆕 [KMohZaid/M-RE-Edu](https://github.com/KMohZaid/M-RE-Edu) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading (RE education tool) for "园什“
+- 🆕 [Deuteriunt/Minty-src](https://github.com/Deuteriunt/Minty-src) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "原神“
+- 🆕 [shengwang52005/M](https://github.com/shengwang52005/M) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "园什“
+- 🆕 [sasha2002/M](https://github.com/sasha2002/M) — ⭐0 · C · ← `Hetchell/GI-Minty` · new dynamically-loading tool for "园什“
+- 🆕 [djdoolky76/Minty-backup](https://github.com/djdoolky76/Minty-backup) — ⭐0 · C · ← `Hetchell/GI-Minty` · This is backup repository for dynamically-loading tool for "园什“
 - · [RoccoZero/Hexa.NET.ImGui](https://github.com/RoccoZero/Hexa.NET.ImGui) — ⭐0 · C# · ← `HexaEngine/Hexa.NET.ImGui` · A .NET wrapper for the Dear ImGui.
 - · [matt-edmondson/Hexa.NET.ImGui](https://github.com/matt-edmondson/Hexa.NET.ImGui) — ⭐0 · C# · ← `HexaEngine/Hexa.NET.ImGui` · A .NET wrapper for the Dear ImGui.
 - · [Theome/Hexa.NET.ImGui](https://github.com/Theome/Hexa.NET.ImGui) — ⭐0 · ? · ← `HexaEngine/Hexa.NET.ImGui` · A .NET wrapper for the Dear ImGui.
@@ -3793,9 +4327,9 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [stallratte/Hexa.NET.ImGui](https://github.com/stallratte/Hexa.NET.ImGui) — ⭐0 · C# · ← `HexaEngine/Hexa.NET.ImGui` · A .NET wrapper for the Dear ImGui.
 - · [sneusse/Hexa.NET.ImGui](https://github.com/sneusse/Hexa.NET.ImGui) — ⭐0 · C# · ← `HexaEngine/Hexa.NET.ImGui` · A .NET wrapper for the Dear ImGui.
 - · [AhmedZero/Hexa.NET.ImGui](https://github.com/AhmedZero/Hexa.NET.ImGui) — ⭐0 · C# · ← `HexaEngine/Hexa.NET.ImGui` · A .NET wrapper for the Dear ImGui.
-- · [sEmreCaNw/FarcryVVR](https://github.com/sEmreCaNw/FarcryVVR) — ⭐0 · C++ · ← `Homflattovr/FarcryVVR_Release` · VR mod for Far Cry V
+- 🆕 [sEmreCaNw/FarcryVVR](https://github.com/sEmreCaNw/FarcryVVR) — ⭐0 · C++ · ← `Homflattovr/FarcryVVR_Release` · VR mod for Far Cry V
 - · [LovedeHua/Super-Earth-Armory-Forge](https://github.com/LovedeHua/Super-Earth-Armory-Forge) — ⭐0 · Lua · ← `Hung1510/Super-Earth-Armory-Forge` · Super Earth Armory Forge: in-game armor passive editor for Helldivers 2
-- · [forkProj/rust-ages-ice-archive](https://github.com/forkProj/rust-ages-ice-archive) — ⭐0 · C++ · ← `HybridEidolon/rust-ages-ice-archive` · Types for loading and writing ICE archives.
+- 🆕 [forkProj/rust-ages-ice-archive](https://github.com/forkProj/rust-ages-ice-archive) — ⭐0 · C++ · ← `HybridEidolon/rust-ages-ice-archive` · Types for loading and writing ICE archives.
 - 🆕 [billw2012/UnrealImGui](https://github.com/billw2012/UnrealImGui) — ⭐0 · C++ · ← `IDI-Systems/UnrealImGui` · Unreal plug-in that integrates Dear ImGui framework into Unreal Engine 4/5.
 - 🆕 [kuafu/UnrealImGui](https://github.com/kuafu/UnrealImGui) — ⭐0 · C++ · ← `IDI-Systems/UnrealImGui` · Unreal plug-in that integrates Dear ImGui framework into Unreal Engine 4/5.
 - 🆕 [taylorhadden/UnrealImGui](https://github.com/taylorhadden/UnrealImGui) — ⭐0 · C++ · ← `IDI-Systems/UnrealImGui` · Unreal plug-in that integrates Dear ImGui framework into Unreal Engine 4/5.
@@ -3815,29 +4349,29 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [trentpolack/UnrealImGui](https://github.com/trentpolack/UnrealImGui) — ⭐0 · C++ · ← `IDI-Systems/UnrealImGui` · Unreal plug-in that integrates Dear ImGui framework into Unreal Engine 4/5.
 - · [Yetta-Spider-Man/2Take1-Moist-Script](https://github.com/Yetta-Spider-Man/2Take1-Moist-Script) — ⭐0 · Lua · ← `IN2-Moist/2Take1-Moist-Script` · GTAV Script for 2Take1's lua Engine by -IN2-Moist-
 - · [mxk62/ILLIXR](https://github.com/mxk62/ILLIXR) — ⭐0 · ? · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [wing0529/ILLIXR](https://github.com/wing0529/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [4piu/ILLIXR](https://github.com/4piu/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [AniketD23/illixr_cs534](https://github.com/AniketD23/illixr_cs534) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · CS 534 IC Project
+- 🆕 [wing0529/ILLIXR](https://github.com/wing0529/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [4piu/ILLIXR](https://github.com/4piu/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [AniketD23/illixr_cs534](https://github.com/AniketD23/illixr_cs534) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · CS 534 IC Project
 - · [crispy2008/ILLIXR](https://github.com/crispy2008/ILLIXR) — ⭐0 · ? · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [e3m3/ILLIXR](https://github.com/e3m3/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [ssorbetto/ILLIXR-eye](https://github.com/ssorbetto/ILLIXR-eye) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [zekailin00/ILLIXR](https://github.com/zekailin00/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [izenderi/ILLIXR](https://github.com/izenderi/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [pcg108/ILLIXR](https://github.com/pcg108/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [e3m3/ILLIXR](https://github.com/e3m3/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [ssorbetto/ILLIXR-eye](https://github.com/ssorbetto/ILLIXR-eye) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [zekailin00/ILLIXR](https://github.com/zekailin00/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [izenderi/ILLIXR](https://github.com/izenderi/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [pcg108/ILLIXR](https://github.com/pcg108/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
 - · [zl-cs/ILLIXR](https://github.com/zl-cs/ILLIXR) — ⭐0 · ? · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [wermos/ILLIXR](https://github.com/wermos/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [goldbattle/ILLIXR](https://github.com/goldbattle/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [seconrg/ILLIXR](https://github.com/seconrg/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [shg8/ILLIXR](https://github.com/shg8/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [wermos/ILLIXR](https://github.com/wermos/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [goldbattle/ILLIXR](https://github.com/goldbattle/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [seconrg/ILLIXR](https://github.com/seconrg/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [shg8/ILLIXR](https://github.com/shg8/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
 - · [wsherman64/ILLIXR](https://github.com/wsherman64/ILLIXR) — ⭐0 · ? · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [JRPan/ILLIXR](https://github.com/JRPan/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [JRPan/ILLIXR](https://github.com/JRPan/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
 - · [K-Wu/ILLIXR](https://github.com/K-Wu/ILLIXR) — ⭐0 · ? · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [ltstein/ILLIXR](https://github.com/ltstein/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [ltstein/ILLIXR](https://github.com/ltstein/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
 - · [immanuelsavio/ILLIXR](https://github.com/immanuelsavio/ILLIXR) — ⭐0 · ? · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
-- · [DhairyaBahl/ILLIXR](https://github.com/DhairyaBahl/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
+- 🆕 [DhairyaBahl/ILLIXR](https://github.com/DhairyaBahl/ILLIXR) — ⭐0 · C++ · ← `ILLIXR/ILLIXR` · ILLIXR: Illinois Extended Reality Testbed
 - 🆕 [Muppetsg2/ImGuiFileDialog](https://github.com/Muppetsg2/ImGuiFileDialog) — ⭐0 · C++ · ← `Iam1337/ImGui-FileDialog` · A simple and lightweight file dialog for Dear ImGui, based on L2DFileDialog.
-- · [LONGGE322/PLand](https://github.com/LONGGE322/PLand) — ⭐0 · C++ · ← `IceBlcokMC/PLand` · High-performance territory plugin developed based on the LeviLamina ecosystem | 基于 LeviLamina 生态开发的高
-- · [yangyangzhong82/PLand](https://github.com/yangyangzhong82/PLand) — ⭐0 · C++ · ← `IceBlcokMC/PLand` · 基于 LeviLamina 的领地系统
+- 🆕 [LONGGE322/PLand](https://github.com/LONGGE322/PLand) — ⭐0 · C++ · ← `IceBlcokMC/PLand` · High-performance territory plugin developed based on the LeviLamina ecosystem | 基于 LeviLamina 生态开发的高
+- 🆕 [yangyangzhong82/PLand](https://github.com/yangyangzhong82/PLand) — ⭐0 · C++ · ← `IceBlcokMC/PLand` · 基于 LeviLamina 的领地系统
 - · [sensor0x0/cs2-external-esp](https://github.com/sensor0x0/cs2-external-esp) — ⭐0 · ? · ← `IMXNOOBX/cs2-external-esp` · Simple external ESP for Counter-Strike 2, after many years, the codebase has been modernized for cla
 - 🆕 [Keydak/cs2-external-esp](https://github.com/Keydak/cs2-external-esp) — ⭐0 · C++ · ← `IMXNOOBX/cs2-external-esp` · Simple external ESP for Counter-Strike 2, after many years, the codebase has been modernized for cla
 - 🆕 [GNWilber/cs2-external-esp](https://github.com/GNWilber/cs2-external-esp) — ⭐0 · C++ · ← `IMXNOOBX/cs2-external-esp` · Fork with keybinds changes
@@ -3855,9 +4389,9 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [joms09/cs2-external-esp](https://github.com/joms09/cs2-external-esp) — ⭐0 · C++ · ← `IMXNOOBX/cs2-external-esp` · Simple external esp using discord's/gdi overlay to render a box-esp on top of Counter-Strike 2, high
 - 🆕 [neylove03/cs2-external-esp](https://github.com/neylove03/cs2-external-esp) — ⭐0 · C++ · ← `IMXNOOBX/cs2-external-esp` · Simple external esp using discord's/gdi overlay to render a box-esp on top of Counter-Strike 2, high
 - · [mxmstr/ProtoInput](https://github.com/mxmstr/ProtoInput) — ⭐0 · ? · ← `Ilyaki/ProtoInput` · Proto Input enables split screen on PC games by hooking Windows functions and redirecting input from
-- · [JamesCaldon/ProtoInput](https://github.com/JamesCaldon/ProtoInput) — ⭐0 · C · ← `Ilyaki/ProtoInput` · Proto Input enables split screen on PC games by hooking Windows functions and redirecting input from
-- · [jpdck/jcan](https://github.com/jpdck/jcan) — ⭐0 · C++ · ← `ImArjunJ/jcan` · open-source cross-platform can bus diagnostic tool
-- · [lolitsanub/IWindow](https://github.com/lolitsanub/IWindow) — ⭐0 · C · ← `Immanuel-C/IWindow` · A simple windowing library meant to be used with Vulkan, OpenGL or Direct3D.
+- 🆕 [JamesCaldon/ProtoInput](https://github.com/JamesCaldon/ProtoInput) — ⭐0 · C · ← `Ilyaki/ProtoInput` · Proto Input enables split screen on PC games by hooking Windows functions and redirecting input from
+- 🆕 [jpdck/jcan](https://github.com/jpdck/jcan) — ⭐0 · C++ · ← `ImArjunJ/jcan` · open-source cross-platform can bus diagnostic tool
+- 🆕 [lolitsanub/IWindow](https://github.com/lolitsanub/IWindow) — ⭐0 · C · ← `Immanuel-C/IWindow` · A simple windowing library meant to be used with Vulkan, OpenGL or Direct3D.
 - · [Adnini983/stabledecompile](https://github.com/Adnini983/stabledecompile) — ⭐0 · C · ← `InLiothixi/stabledecompile` · 
 - · [Coolythecoder/pvzstabledecompile](https://github.com/Coolythecoder/pvzstabledecompile) — ⭐0 · C · ← `InLiothixi/stabledecompile` · 
 - · [Dicot0721/Stable-Decompile](https://github.com/Dicot0721/Stable-Decompile) — ⭐0 · C · ← `InLiothixi/stabledecompile` · 
@@ -3871,14 +4405,14 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [guapi456/RustDMACheat](https://github.com/guapi456/RustDMACheat) — ⭐0 · C++ · ← `IntelSDM/RustDMACheat` · Small DMA Cheat For Rust
 - 🆕 [Bix3/RustDMACheat](https://github.com/Bix3/RustDMACheat) — ⭐0 · C++ · ← `IntelSDM/RustDMACheat` · Small DMA Cheat For Rust
 - 🆕 [maoxian123/RustDmaCheat](https://github.com/maoxian123/RustDmaCheat) — ⭐0 · C++ · ← `IntelSDM/RustDMACheat` · Small DMA Cheat For Rust
-- · [angellam278/PBRPathTracer](https://github.com/angellam278/PBRPathTracer) — ⭐0 · C++ · ← `JCSaltFish/PBRPathTracer` · C++ OpenGL Physical Based Rendering Path Tracer
+- 🆕 [angellam278/PBRPathTracer](https://github.com/angellam278/PBRPathTracer) — ⭐0 · C++ · ← `JCSaltFish/PBRPathTracer` · C++ OpenGL Physical Based Rendering Path Tracer
 - · [peterebden/UQM-MegaMod](https://github.com/peterebden/UQM-MegaMod) — ⭐0 · ? · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters + HD-mod that remasters the HD graphics with a veritable smorgasbord o
 - · [GreenFuze/UQM-MegaMod](https://github.com/GreenFuze/UQM-MegaMod) — ⭐0 · ? · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters + HD-mod that remasters the HD graphics with a veritable smorgasbord o
-- · [BradWS4EVA/UQM-MegaMod](https://github.com/BradWS4EVA/UQM-MegaMod) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters + HD-mod that remasters the HD graphics with a veritable smorgasbord o
-- · [shogeki/UQM-MegaMod](https://github.com/shogeki/UQM-MegaMod) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters + HD-mod that remasters the HD graphics with a veritable smorgasbord o
-- · [HimoriK/UQM-MegaMod](https://github.com/HimoriK/UQM-MegaMod) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters that remasters the HD mod with a veritable smorgasbord of extra featur
-- · [jorisvddonk/megamod-project6014](https://github.com/jorisvddonk/megamod-project6014) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters that remasters the HD mod with a veritable smorgasbord of extra featur
-- · [Ala-lala/UQM-MegaMod](https://github.com/Ala-lala/UQM-MegaMod) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters that continues the HD mod with a veritable smorgasbord of extra featur
+- 🆕 [BradWS4EVA/UQM-MegaMod](https://github.com/BradWS4EVA/UQM-MegaMod) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters + HD-mod that remasters the HD graphics with a veritable smorgasbord o
+- 🆕 [shogeki/UQM-MegaMod](https://github.com/shogeki/UQM-MegaMod) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters + HD-mod that remasters the HD graphics with a veritable smorgasbord o
+- 🆕 [HimoriK/UQM-MegaMod](https://github.com/HimoriK/UQM-MegaMod) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters that remasters the HD mod with a veritable smorgasbord of extra featur
+- 🆕 [jorisvddonk/megamod-project6014](https://github.com/jorisvddonk/megamod-project6014) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters that remasters the HD mod with a veritable smorgasbord of extra featur
+- 🆕 [Ala-lala/UQM-MegaMod](https://github.com/Ala-lala/UQM-MegaMod) — ⭐0 · C · ← `JHGuitarFreak/UQM-MegaMod` · A fork of The Ur-Quan Masters that continues the HD mod with a veritable smorgasbord of extra featur
 - · [kalmancito/AOS](https://github.com/kalmancito/AOS) — ⭐0 · C++ · ← `JKU-ICG/AOS` · Airborne Optical Sectioning
 - · [aryanTUE/AOS-Daedalus](https://github.com/aryanTUE/AOS-Daedalus) — ⭐0 · C++ · ← `JKU-ICG/AOS` · Airborne Optical Sectioning
 - · [lis-epfl/AOS](https://github.com/lis-epfl/AOS) — ⭐0 · ? · ← `JKU-ICG/AOS` · Airborne Optical Sectioning
@@ -3887,27 +4421,27 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [tensorware/aos](https://github.com/tensorware/aos) — ⭐0 · C++ · ← `JKU-ICG/AOS` · Airborne Optical Sectioning
 - · [locsim-ag/libImGui](https://github.com/locsim-ag/libImGui) — ⭐0 · ? · ← `JPGygax68/libImGui` · My attempt at providing an easy-to-use, CMake-enabled wrapper for Dear ImGui.
 - 🆕 [flystar0526/AlphaZero-Gomoku](https://github.com/flystar0526/AlphaZero-Gomoku) — ⭐0 · C++ · ← `JTtNinjaCode/gomoku` · Two-player Gomoku with ImGui GUI — real-time timer, mouse input, black/white stone rendering.
-- · [philosoraptor64/BattleShip](https://github.com/philosoraptor64/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [NecroArchive/BattleShip](https://github.com/NecroArchive/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [tailscreatesstuff32/BattleShip](https://github.com/tailscreatesstuff32/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [alesanfe/frameshift64](https://github.com/alesanfe/frameshift64) — ⭐0 · C++ · ← `JRickey/BattleShip` · Super Smash Bros. 64 native PC port (BattleShip fork) with rollback netcode and room-code online pla
+- 🆕 [philosoraptor64/BattleShip](https://github.com/philosoraptor64/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [NecroArchive/BattleShip](https://github.com/NecroArchive/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [tailscreatesstuff32/BattleShip](https://github.com/tailscreatesstuff32/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [alesanfe/frameshift64](https://github.com/alesanfe/frameshift64) — ⭐0 · C++ · ← `JRickey/BattleShip` · Super Smash Bros. 64 native PC port (BattleShip fork) with rollback netcode and room-code online pla
 - · [nicolasfrechette91/BattleShip](https://github.com/nicolasfrechette91/BattleShip) — ⭐0 · Python · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [FabPL-62/BattleShip](https://github.com/FabPL-62/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [DropSonic0/BattleShip](https://github.com/DropSonic0/BattleShip) — ⭐0 · C · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [quarrel07/BattleShip](https://github.com/quarrel07/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [wpumacay/BattleShip](https://github.com/wpumacay/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [Mickemoose/BattleShip](https://github.com/Mickemoose/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [MichaelCarpenzano/BattleShip](https://github.com/MichaelCarpenzano/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [the-outcaster/BattleShip](https://github.com/the-outcaster/BattleShip) — ⭐0 · C · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [Jameriquiah/BattleShip](https://github.com/Jameriquiah/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [whisperglen/battleship](https://github.com/whisperglen/battleship) — ⭐0 · C · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [wel97459/BattleShip](https://github.com/wel97459/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
-- · [ichlubna/AvocadoLKG](https://github.com/ichlubna/AvocadoLKG) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · 🥑 PlayStation 1 emulator
-- · [RainbowTaro2022/Avocado](https://github.com/RainbowTaro2022/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · 🥑 PlayStation 1 emulator
-- · [verycumbersome/Avocado](https://github.com/verycumbersome/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · 🥑 PlayStation 1 emulator
-- · [Satanachia/Avocado](https://github.com/Satanachia/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · 🥑 Playstation 1 emulator
-- · [mewbak/Avocado](https://github.com/mewbak/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · Playstation 1 emulator
-- · [literalmente-game/Avocado](https://github.com/literalmente-game/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · Playstation 1 emulator
+- 🆕 [FabPL-62/BattleShip](https://github.com/FabPL-62/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [DropSonic0/BattleShip](https://github.com/DropSonic0/BattleShip) — ⭐0 · C · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [quarrel07/BattleShip](https://github.com/quarrel07/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [wpumacay/BattleShip](https://github.com/wpumacay/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [Mickemoose/BattleShip](https://github.com/Mickemoose/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [MichaelCarpenzano/BattleShip](https://github.com/MichaelCarpenzano/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [the-outcaster/BattleShip](https://github.com/the-outcaster/BattleShip) — ⭐0 · C · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [Jameriquiah/BattleShip](https://github.com/Jameriquiah/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [whisperglen/battleship](https://github.com/whisperglen/battleship) — ⭐0 · C · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [wel97459/BattleShip](https://github.com/wel97459/BattleShip) — ⭐0 · C++ · ← `JRickey/BattleShip` · A smashin' port for PC, Mac, and Linux!
+- 🆕 [ichlubna/AvocadoLKG](https://github.com/ichlubna/AvocadoLKG) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · 🥑 PlayStation 1 emulator
+- 🆕 [RainbowTaro2022/Avocado](https://github.com/RainbowTaro2022/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · 🥑 PlayStation 1 emulator
+- 🆕 [verycumbersome/Avocado](https://github.com/verycumbersome/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · 🥑 PlayStation 1 emulator
+- 🆕 [Satanachia/Avocado](https://github.com/Satanachia/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · 🥑 Playstation 1 emulator
+- 🆕 [mewbak/Avocado](https://github.com/mewbak/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · Playstation 1 emulator
+- 🆕 [literalmente-game/Avocado](https://github.com/literalmente-game/Avocado) — ⭐0 · C++ · ← `JaCzekanski/Avocado` · Playstation 1 emulator
 - 🆕 [chenTom2016/JackalClient](https://github.com/chenTom2016/JackalClient) — ⭐0 · C · ← `JackalClient/JackalClient` · a free Hacker Client for WINDOWS (Partial Source Code, esp. UI)  [NOT MINECRAFT]
 - 🆕 [fengjixuchui/ApexStuff](https://github.com/fengjixuchui/ApexStuff) — ⭐0 · C++ · ← `JakeDahl/ApexStuff` · Apex Legends ESP + Aimbot using kernel driver to access game.
 - · [3a1b2c3/blender-ngp](https://github.com/3a1b2c3/blender-ngp) — ⭐0 · Cuda · ← `JamesPerlman/blender-ngp` · NVIDIA's Instant-NeRF for Blender!
@@ -3920,15 +4454,15 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Tiamat-Tech/TerraForge3D](https://github.com/Tiamat-Tech/TerraForge3D) — ⭐0 · C++ · ← `Jaysmito101/TerraForge3D` · 3D Procedural Modelling and Texturing Tool in OpenGL/C++
 - · [ExcitedElf/TerraForge3D](https://github.com/ExcitedElf/TerraForge3D) — ⭐0 · C++ · ← `Jaysmito101/TerraForge3D` · 3D Procedural Terrain Generation and Texturing Tool in OpenGL/C++
 - · [Hengle/TerraGen3D](https://github.com/Hengle/TerraGen3D) — ⭐0 · C++ · ← `Jaysmito101/TerraForge3D` · 3D Procedural Terrain Generation Tool in OpenGL/C++
-- · [Mu-L/Jenova-Runtime](https://github.com/Mu-L/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · A Godot Engine component that brings fully-featured C++ scripting directly into the engine, along wi
-- · [Scarnyx/Jenova-Runtime](https://github.com/Scarnyx/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · A Godot Engine component that brings fully-featured C++ scripting directly into the engine, along wi
-- · [krystek1994/Jenova-Runtime](https://github.com/krystek1994/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · Jenova Runtime is a component for the Godot Engine that brings fully-featured C++ scripting directly
+- 🆕 [Mu-L/Jenova-Runtime](https://github.com/Mu-L/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · A Godot Engine component that brings fully-featured C++ scripting directly into the engine, along wi
+- 🆕 [Scarnyx/Jenova-Runtime](https://github.com/Scarnyx/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · A Godot Engine component that brings fully-featured C++ scripting directly into the engine, along wi
+- 🆕 [krystek1994/Jenova-Runtime](https://github.com/krystek1994/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · Jenova Runtime is a component for the Godot Engine that brings fully-featured C++ scripting directly
 - · [Ughuuu/Jenova-Runtime](https://github.com/Ughuuu/Jenova-Runtime) — ⭐0 · ? · ← `Jenova-Framework/Jenova-Runtime` · Jenova Runtime is an extension library for the Godot 4 Game Engine that brings fully-featured C++ sc
 - · [zhangjiangen11/Jenova-Runtime](https://github.com/zhangjiangen11/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · 大约 Jenova Runtime 是 Godot 4 游戏引擎的扩展库，它将功能齐全的 C++ 脚本直接引入 Godot 编辑器。
-- · [ForceQuady/Jenova-Runtime](https://github.com/ForceQuady/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · Jenova Runtime is an extension library for the Godot 4 Game Engine that brings fully-featured C++ sc
+- 🆕 [ForceQuady/Jenova-Runtime](https://github.com/ForceQuady/Jenova-Runtime) — ⭐0 · C++ · ← `Jenova-Framework/Jenova-Runtime` · Jenova Runtime is an extension library for the Godot 4 Game Engine that brings fully-featured C++ sc
 - · [SAY-5/dynamic-neural-field-composer](https://github.com/SAY-5/dynamic-neural-field-composer) — ⭐0 · ? · ← `Jgocunha/dynamic-neural-field-composer` · A C++20 library and interactive application for building and simulating Dynamic Neural Field (DNF) a
 - · [TessaJ25/dynamic-neural-field-composer](https://github.com/TessaJ25/dynamic-neural-field-composer) — ⭐0 · ? · ← `Jgocunha/dynamic-neural-field-composer` · Dynamic Neural Field Composer is a C++ application designed for developing Dynamic Neural Field Arch
-- · [hugotorres08/dynamic-neural-field-composer](https://github.com/hugotorres08/dynamic-neural-field-composer) — ⭐0 · C++ · ← `Jgocunha/dynamic-neural-field-composer` · Dynamic Neural Field Composer is a C++ application designed for developing Dynamic Neural Field Arch
+- 🆕 [hugotorres08/dynamic-neural-field-composer](https://github.com/hugotorres08/dynamic-neural-field-composer) — ⭐0 · C++ · ← `Jgocunha/dynamic-neural-field-composer` · Dynamic Neural Field Composer is a C++ application designed for developing Dynamic Neural Field Arch
 - · [ifazral/KDE-Windows-Modern](https://github.com/ifazral/KDE-Windows-Modern) — ⭐0 · QML · ← `Jeysef/KDE-Windows-Modern` · A complete Windows 11-inspired theme pack for KDE Plasma 6 — global themes, window decorations, Kvan
 - · [zuerchet/KDE-Windows-Modern](https://github.com/zuerchet/KDE-Windows-Modern) — ⭐0 · ? · ← `Jeysef/KDE-Windows-Modern` · A complete Windows 11-inspired theme pack for KDE Plasma 6 — global themes, window decorations, Kvan
 - · [VedantMadane/Jgocunha-imgui-platform-kit](https://github.com/VedantMadane/Jgocunha-imgui-platform-kit) — ⭐0 · ? · ← `Jgocunha/imgui-platform-kit` · Cross-platform toolkit designed to facilitate the development of user interfaces using Dear ImGui, I
@@ -3937,16 +4471,16 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [kenshi84/HairStrandsRendering](https://github.com/kenshi84/HairStrandsRendering) — ⭐0 · C++ · ← `Jhonve/HairStrandsRendering` · A hair strand rendering tool using the Dear ImGui.
 - 🆕 [Hetols/OS-ImGui-Android](https://github.com/Hetols/OS-ImGui-Android) — ⭐0 · C · ← `Jiang-Night/OS-ImGui-Android` · Android Platform Rapid Development ImGui.
 - 🆕 [Familyye/OS-ImGui-Android](https://github.com/Familyye/OS-ImGui-Android) — ⭐0 · C · ← `Jiang-Night/OS-ImGui-Android` · Android Platform Rapid Development ImGui.
-- · [Jiawei-Shao/aquarium-test](https://github.com/Jiawei-Shao/aquarium-test) — ⭐0 · C++ · ← `JiangYizhou/aquarium-test` · 
-- · [nagy/emacs-gl](https://github.com/nagy/emacs-gl) — ⭐0 · C++ · ← `Jimx-/emacs-gl` · OpenGL bindings for Emacs Lisp
+- 🆕 [Jiawei-Shao/aquarium-test](https://github.com/Jiawei-Shao/aquarium-test) — ⭐0 · C++ · ← `JiangYizhou/aquarium-test` · 
+- 🆕 [nagy/emacs-gl](https://github.com/nagy/emacs-gl) — ⭐0 · C++ · ← `Jimx-/emacs-gl` · OpenGL bindings for Emacs Lisp
 - · [godwers/JP_BR](https://github.com/godwers/JP_BR) — ⭐0 · C++ · ← `Joaopaulopadilha/JP_BR` · 
-- · [marklove5102/S-inject](https://github.com/marklove5102/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具，支持图形化界面
-- · [mssky9527/S-inject](https://github.com/mssky9527/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具，支持图形化界面
+- 🆕 [marklove5102/S-inject](https://github.com/marklove5102/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具，支持图形化界面
+- 🆕 [mssky9527/S-inject](https://github.com/mssky9527/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具，支持图形化界面
 - · [virtualesp/S-inject](https://github.com/virtualesp/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具，支持图形化界面
 - · [cossinadevil2k/S-inject](https://github.com/cossinadevil2k/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具，支持图形化界面
-- · [fckoo/S-inject](https://github.com/fckoo/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具
-- · [H1d3r/S-inject](https://github.com/H1d3r/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具
-- · [CrackerCat/S-inject](https://github.com/CrackerCat/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具
+- 🆕 [fckoo/S-inject](https://github.com/fckoo/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具
+- 🆕 [H1d3r/S-inject](https://github.com/H1d3r/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具
+- 🆕 [CrackerCat/S-inject](https://github.com/CrackerCat/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具
 - · [Phuong39/S-inject](https://github.com/Phuong39/S-inject) — ⭐0 · C++ · ← `Joe1sn/S-inject` · 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具
 - · [goolic/ZT](https://github.com/goolic/ZT) — ⭐0 · Zig · ← `JonSnowbd/ZT` · A zig based Imgui Application framework
 - · [linuxy/ZT](https://github.com/linuxy/ZT) — ⭐0 · Zig · ← `JonSnowbd/ZT` · A zig based Imgui Application framework
@@ -3957,73 +4491,73 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Lon-ami/GuildWarsMapBrowser](https://github.com/Lon-ami/GuildWarsMapBrowser) — ⭐0 · C++ · ← `Jonathan-Greve/GuildWarsMapBrowser` · Browse the Guild Wars maps using your .dat file.
 - · [Aelthien/GuildWarsMapBrowser](https://github.com/Aelthien/GuildWarsMapBrowser) — ⭐0 · C++ · ← `Jonathan-Greve/GuildWarsMapBrowser` · Browse the Guild Wars maps using your .dat file.
 - · [PaxPlay/gaussian-point-splatting](https://github.com/PaxPlay/gaussian-point-splatting) — ⭐0 · ? · ← `JorisAR/gaussian-point-splatting` · Official implementation of Gaussian point splatting (SIGGRAPH'26)
-- · [JackZhouSz/gaussian-point-splatting](https://github.com/JackZhouSz/gaussian-point-splatting) — ⭐0 · C++ · ← `JorisAR/gaussian-point-splatting` · Official implementation of Gaussian point splatting (SIGGRAPH'26)
-- · [PeterZs/gaussian-point-splatting](https://github.com/PeterZs/gaussian-point-splatting) — ⭐0 · C++ · ← `JorisAR/gaussian-point-splatting` · Official implementation of Gaussian point splatting (SIGGRAPH'26)
-- · [zhangzongshuaiqi/apex_dma_kvm_pub](https://github.com/zhangzongshuaiqi/apex_dma_kvm_pub) — ⭐0 · C++ · ← `Jotalz/apex_dma_kvm_pub` · fork by chettoy
-- · [sdgmlyh/apex_dma_kvm_pub](https://github.com/sdgmlyh/apex_dma_kvm_pub) — ⭐0 · C++ · ← `Jotalz/apex_dma_kvm_pub` · fork by chettoy
-- · [WolFyCrinos/TPRendering](https://github.com/WolFyCrinos/TPRendering) — ⭐0 · C++ · ← `JulesFouchy/Simple-ImGui-Setup` · 
-- · [MarechalKop/Chess-projet](https://github.com/MarechalKop/Chess-projet) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
-- · [sarah-bjt/projet_cpp_echec](https://github.com/sarah-bjt/projet_cpp_echec) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
+- 🆕 [JackZhouSz/gaussian-point-splatting](https://github.com/JackZhouSz/gaussian-point-splatting) — ⭐0 · C++ · ← `JorisAR/gaussian-point-splatting` · Official implementation of Gaussian point splatting (SIGGRAPH'26)
+- 🆕 [PeterZs/gaussian-point-splatting](https://github.com/PeterZs/gaussian-point-splatting) — ⭐0 · C++ · ← `JorisAR/gaussian-point-splatting` · Official implementation of Gaussian point splatting (SIGGRAPH'26)
+- 🆕 [zhangzongshuaiqi/apex_dma_kvm_pub](https://github.com/zhangzongshuaiqi/apex_dma_kvm_pub) — ⭐0 · C++ · ← `Jotalz/apex_dma_kvm_pub` · fork by chettoy
+- 🆕 [sdgmlyh/apex_dma_kvm_pub](https://github.com/sdgmlyh/apex_dma_kvm_pub) — ⭐0 · C++ · ← `Jotalz/apex_dma_kvm_pub` · fork by chettoy
+- 🆕 [WolFyCrinos/TPRendering](https://github.com/WolFyCrinos/TPRendering) — ⭐0 · C++ · ← `JulesFouchy/Simple-ImGui-Setup` · 
+- 🆕 [MarechalKop/Chess-projet](https://github.com/MarechalKop/Chess-projet) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
+- 🆕 [sarah-bjt/projet_cpp_echec](https://github.com/sarah-bjt/projet_cpp_echec) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
 - · [LisonKas/projet_echec](https://github.com/LisonKas/projet_echec) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
-- · [Nolanbrrl/Projet_Echecs_BOURREL_DOUET](https://github.com/Nolanbrrl/Projet_Echecs_BOURREL_DOUET) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
+- 🆕 [Nolanbrrl/Projet_Echecs_BOURREL_DOUET](https://github.com/Nolanbrrl/Projet_Echecs_BOURREL_DOUET) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
 - · [AnassDoublal/Chess-Game](https://github.com/AnassDoublal/Chess-Game) — ⭐0 · ? · ← `JulesFouchy/imgui-template` · 
-- · [eleaacrt/chess3D](https://github.com/eleaacrt/chess3D) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
+- 🆕 [eleaacrt/chess3D](https://github.com/eleaacrt/chess3D) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
 - · [Lililica/EchecProj-2025](https://github.com/Lililica/EchecProj-2025) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
-- · [Guilhem-Poties/chess-game](https://github.com/Guilhem-Poties/chess-game) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
+- 🆕 [Guilhem-Poties/chess-game](https://github.com/Guilhem-Poties/chess-game) — ⭐0 · C++ · ← `JulesFouchy/imgui-template` · 
 - · [DanteRedrum/jl-carboost](https://github.com/DanteRedrum/jl-carboost) — ⭐0 · Lua · ← `JustLazzy/jl-carboost` · Fivem car boosting script with laptop ui
 - · [byHWKX/jl-carboost](https://github.com/byHWKX/jl-carboost) — ⭐0 · Lua · ← `JustLazzy/jl-carboost` · Fivem car boosting script with laptop ui
 - · [KrnkTV/jl-carboost](https://github.com/KrnkTV/jl-carboost) — ⭐0 · Lua · ← `JustLazzy/jl-carboost` · Fivem car boosting script with laptop ui
 - · [D40G/jl-carboost](https://github.com/D40G/jl-carboost) — ⭐0 · Lua · ← `JustLazzy/jl-carboost` · Fivem car boosting script with laptop ui
-- · [Hengle/VulkanToyPathtracer](https://github.com/Hengle/VulkanToyPathtracer) — ⭐0 · C++ · ← `Ka1serM/NoorRay` · A real time Monte Carlo Pathtracer written in C++ and Vulkan with minimal dependencies. Support for 
+- 🆕 [Hengle/VulkanToyPathtracer](https://github.com/Hengle/VulkanToyPathtracer) — ⭐0 · C++ · ← `Ka1serM/NoorRay` · A real time Monte Carlo Pathtracer written in C++ and Vulkan with minimal dependencies. Support for 
 - 🆕 [hartmannathan/ImViewGuizmo](https://github.com/hartmannathan/ImViewGuizmo) — ⭐0 · C++ · ← `Ka1serM/ImViewGuizmo` · An immediate-mode 3D view gizmo for Dear ImGui, inspired by the navigation widgets found in Blender 
 - 🆕 [Mario1159/ImViewGuizmo](https://github.com/Mario1159/ImViewGuizmo) — ⭐0 · C++ · ← `Ka1serM/ImViewGuizmo` · An immediate-mode 3D view gizmo for Dear ImGui, inspired by the navigation widgets found in Blender 
 - 🆕 [M3dry/ImViewGuizmo](https://github.com/M3dry/ImViewGuizmo) — ⭐0 · C++ · ← `Ka1serM/ImViewGuizmo` · An immediate-mode 3D view gizmo for Dear ImGui, inspired by the navigation widgets found in Blender 
 - 🆕 [marklove5102/ImViewGuizmo](https://github.com/marklove5102/ImViewGuizmo) — ⭐0 · C++ · ← `Ka1serM/ImViewGuizmo` · An immediate-mode 3D view gizmo for Dear ImGui, inspired by the navigation widgets found in Blender 
 - 🆕 [Hengle/ImViewGuizmo](https://github.com/Hengle/ImViewGuizmo) — ⭐0 · C++ · ← `Ka1serM/ImViewGuizmo` · An immediate-mode 3D view gizmo for Dear ImGui, inspired by the navigation widgets found in Blender 
 - · [sikuaiwuBoy/cs2kz-metamod](https://github.com/sikuaiwuBoy/cs2kz-metamod) — ⭐0 · ? · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [7yPh00N/cs2kz-metamod](https://github.com/7yPh00N/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [LaplaceTor/cs2kz-metamod](https://github.com/LaplaceTor/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [7yPh00N/cs2kz-metamod](https://github.com/7yPh00N/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [LaplaceTor/cs2kz-metamod](https://github.com/LaplaceTor/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
 - · [hmerrors/cs2kz-metamod](https://github.com/hmerrors/cs2kz-metamod) — ⭐0 · ? · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [EriKa-Laser/cs2kz-metamod](https://github.com/EriKa-Laser/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [Nyano1337/cs2kz-metamod](https://github.com/Nyano1337/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [EriKa-Laser/cs2kz-metamod](https://github.com/EriKa-Laser/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [Nyano1337/cs2kz-metamod](https://github.com/Nyano1337/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
 - · [lam1nO/cs2kz-metamod](https://github.com/lam1nO/cs2kz-metamod) — ⭐0 · ? · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [jotaefe373/cs2kz-metamod](https://github.com/jotaefe373/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [M-archand/cs2kz-metamod](https://github.com/M-archand/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [fsynr/cs2kz-metamod](https://github.com/fsynr/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [jotaefe373/cs2kz-metamod](https://github.com/jotaefe373/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [M-archand/cs2kz-metamod](https://github.com/M-archand/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [fsynr/cs2kz-metamod](https://github.com/fsynr/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
 - · [marqdevx/cs2kz-metamod](https://github.com/marqdevx/cs2kz-metamod) — ⭐0 · ? · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [ay-gitgud/cs2kz-metamod](https://github.com/ay-gitgud/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [jakkekz/cs2kz-metamod](https://github.com/jakkekz/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [rcnoob/cs2kz-metamod](https://github.com/rcnoob/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [ay-gitgud/cs2kz-metamod](https://github.com/ay-gitgud/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [jakkekz/cs2kz-metamod](https://github.com/jakkekz/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [rcnoob/cs2kz-metamod](https://github.com/rcnoob/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
 - · [A1r77/cs2kz-metamod](https://github.com/A1r77/cs2kz-metamod) — ⭐0 · ? · ← `KZGlobalTeam/cs2kz-metamod` · WIP
-- · [qq410525209/cs2kz-metamod](https://github.com/qq410525209/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [darichey/cs2kz-metamod](https://github.com/darichey/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
-- · [rainstorm-9/cs2kz-metamod](https://github.com/rainstorm-9/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [akappakappa/cs2kz-metamod](https://github.com/akappakappa/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [8tnc/cs2kz-metamod](https://github.com/8tnc/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [qq410525209/cs2kz-metamod](https://github.com/qq410525209/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [darichey/cs2kz-metamod](https://github.com/darichey/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2KZ
+- 🆕 [rainstorm-9/cs2kz-metamod](https://github.com/rainstorm-9/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [akappakappa/cs2kz-metamod](https://github.com/akappakappa/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [8tnc/cs2kz-metamod](https://github.com/8tnc/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
 - · [zer0k-z/cs2kz-metamod](https://github.com/zer0k-z/cs2kz-metamod) — ⭐0 · ? · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [kralgorkem/cs2kz-metamod](https://github.com/kralgorkem/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [jonassjoh/cs2kz-metamod](https://github.com/jonassjoh/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [laazzee/cs2kz-metamod](https://github.com/laazzee/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [FemboyKZ/cs2kz-metamod](https://github.com/FemboyKZ/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ - FKZ Ver
+- 🆕 [kralgorkem/cs2kz-metamod](https://github.com/kralgorkem/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [jonassjoh/cs2kz-metamod](https://github.com/jonassjoh/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [laazzee/cs2kz-metamod](https://github.com/laazzee/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [FemboyKZ/cs2kz-metamod](https://github.com/FemboyKZ/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ - FKZ Ver
 - · [gosh5557/cs2kz-metamod](https://github.com/gosh5557/cs2kz-metamod) — ⭐0 · ? · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [skayee/cs2kz-metamod](https://github.com/skayee/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [ipsvn/cs2kz-metamod](https://github.com/ipsvn/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [tatuaua/cs2kz-metamod](https://github.com/tatuaua/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
-- · [MatthewNeko/cs2kz-metamod](https://github.com/MatthewNeko/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ (WIP).
-- · [AlphaKeks/cs2kz-metamod](https://github.com/AlphaKeks/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod plugin for CS2 KZ
-- · [rcon420/cs2kz_metamod](https://github.com/rcon420/cs2kz_metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod plugin for CS2 KZ
-- · [updeshxp/wwe-svr2011-pc](https://github.com/updeshxp/wwe-svr2011-pc) — ⭐0 · C++ · ← `KaikoClanworth1/wwe-svr2011-pc` · Unofficial native PC port of WWE SmackDown vs. Raw 2011 (Xbox 360). Bring your own disc.
+- 🆕 [skayee/cs2kz-metamod](https://github.com/skayee/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [ipsvn/cs2kz-metamod](https://github.com/ipsvn/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [tatuaua/cs2kz-metamod](https://github.com/tatuaua/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ
+- 🆕 [MatthewNeko/cs2kz-metamod](https://github.com/MatthewNeko/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod Plugin for CS2 KZ (WIP).
+- 🆕 [AlphaKeks/cs2kz-metamod](https://github.com/AlphaKeks/cs2kz-metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod plugin for CS2 KZ
+- 🆕 [rcon420/cs2kz_metamod](https://github.com/rcon420/cs2kz_metamod) — ⭐0 · C++ · ← `KZGlobalTeam/cs2kz-metamod` · Metamod plugin for CS2 KZ
+- 🆕 [updeshxp/wwe-svr2011-pc](https://github.com/updeshxp/wwe-svr2011-pc) — ⭐0 · C++ · ← `KaikoClanworth1/wwe-svr2011-pc` · Unofficial native PC port of WWE SmackDown vs. Raw 2011 (Xbox 360). Bring your own disc.
 - 🆕 [sysfce2/SFML_SpaceCraft](https://github.com/sysfce2/SFML_SpaceCraft) — ⭐0 · C++ · ← `KamiLuc/SpaceCraft` · Space simulation created with C++, OpenGL, SFML and Dear Imgui.
-- · [redstrike/FAR](https://github.com/redstrike/FAR) — ⭐0 · C++ · ← `Kaldaien/FAR` · Fix (NieR) Automata Resolution
-- · [zerokn/FAR](https://github.com/zerokn/FAR) — ⭐0 · C++ · ← `Kaldaien/FAR` · Fix (NieR) Automata Resolution
+- 🆕 [redstrike/FAR](https://github.com/redstrike/FAR) — ⭐0 · C++ · ← `Kaldaien/FAR` · Fix (NieR) Automata Resolution
+- 🆕 [zerokn/FAR](https://github.com/zerokn/FAR) — ⭐0 · C++ · ← `Kaldaien/FAR` · Fix (NieR) Automata Resolution
 - 🆕 [StarlitLuna/sa2-practice-mod](https://github.com/StarlitLuna/sa2-practice-mod) — ⭐0 · C++ · ← `Katie4A/sa2-practice-mod` · A practice mod for SA2 built on ImGui.
 - · [Usernamemp44/Project-NaClv2333](https://github.com/Usernamemp44/Project-NaClv2333) — ⭐0 · C++ · ← `KaylinOwO/projectnacl` · Normal unorganized paste but better
-- · [user23333/r5raped](https://github.com/user23333/r5raped) — ⭐0 · C++ · ← `KaylinOwO/r5raped` · 
-- · [JaviCervera/bounce](https://github.com/JaviCervera/bounce) — ⭐0 · C · ← `Kazade/bounce` · Bounce is a 3D physics engine for games.
-- · [sansbruhgaming/KBotExt](https://github.com/sansbruhgaming/KBotExt) — ⭐0 · C++ · ← `KebsCS/KBotExt` · All-in-one application that sends custom requests to League of Legends LCU api
+- 🆕 [user23333/r5raped](https://github.com/user23333/r5raped) — ⭐0 · C++ · ← `KaylinOwO/r5raped` · 
+- 🆕 [JaviCervera/bounce](https://github.com/JaviCervera/bounce) — ⭐0 · C · ← `Kazade/bounce` · Bounce is a 3D physics engine for games.
+- 🆕 [sansbruhgaming/KBotExt](https://github.com/sansbruhgaming/KBotExt) — ⭐0 · C++ · ← `KebsCS/KBotExt` · All-in-one application that sends custom requests to League of Legends LCU api
 - · [shonker/KBotExt](https://github.com/shonker/KBotExt) — ⭐0 · C++ · ← `KebsCS/KBotExt` · Application that sends custom requests to League of Legends LCU api
-- · [prpjzz/KBotExt](https://github.com/prpjzz/KBotExt) — ⭐0 · C++ · ← `KebsCS/KBotExt` · Application that sends custom requests to League of Legends LCU api
-- · [CyberneticTurtle/SotN-Editor](https://github.com/CyberneticTurtle/SotN-Editor) — ⭐0 · C++ · ← `KernelEquinox/SotN-Editor` · Mod tool for Castlevania: Symphony of the Night
+- 🆕 [prpjzz/KBotExt](https://github.com/prpjzz/KBotExt) — ⭐0 · C++ · ← `KebsCS/KBotExt` · Application that sends custom requests to League of Legends LCU api
+- 🆕 [CyberneticTurtle/SotN-Editor](https://github.com/CyberneticTurtle/SotN-Editor) — ⭐0 · C++ · ← `KernelEquinox/SotN-Editor` · Mod tool for Castlevania: Symphony of the Night
 - · [Rothfeld/WoWee](https://github.com/Rothfeld/WoWee) — ⭐0 · C++ · ← `Kelsidavis/WoWee` · World of Warcraft Engine Experiment - a custom opensource client.
 - · [tkulpa/WoWee](https://github.com/tkulpa/WoWee) — ⭐0 · C++ · ← `Kelsidavis/WoWee` · World of Warcraft Engine Experiment - a custom opensource client.
 - · [alestanga/WoWee](https://github.com/alestanga/WoWee) — ⭐0 · C++ · ← `Kelsidavis/WoWee` · World of Warcraft Engine Experiment - a custom opensource client.
@@ -4081,61 +4615,61 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [HeitorBarella/keyauth-cpp-library](https://github.com/HeitorBarella/keyauth-cpp-library) — ⭐0 · C++ · ← `KeyAuth/keyauth-cpp-library-1.3API` · KeyAuth C++ Library
 - 🆕 [OverDrivePrivate/keyauth-cpp-library](https://github.com/OverDrivePrivate/keyauth-cpp-library) — ⭐0 · C++ · ← `KeyAuth/keyauth-cpp-library-1.3API` · KeyAuth C++ Library
 - · [Sunday111/Vulkan-Hpp](https://github.com/Sunday111/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [voidSOLID-dev/Vulkan-Hpp](https://github.com/voidSOLID-dev/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [18163623522/Vulkan-Hpp](https://github.com/18163623522/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [danyalahmed1995/Vulkan-Hpp](https://github.com/danyalahmed1995/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [stripe2933/Vulkan-Hpp](https://github.com/stripe2933/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [heisejason-png/vulkan-hpp](https://github.com/heisejason-png/vulkan-hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [voidSOLID-dev/Vulkan-Hpp](https://github.com/voidSOLID-dev/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [18163623522/Vulkan-Hpp](https://github.com/18163623522/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [danyalahmed1995/Vulkan-Hpp](https://github.com/danyalahmed1995/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [stripe2933/Vulkan-Hpp](https://github.com/stripe2933/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [heisejason-png/vulkan-hpp](https://github.com/heisejason-png/vulkan-hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [agamache/Vulkan-Hpp](https://github.com/agamache/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [artyjay/Vulkan-Hpp](https://github.com/artyjay/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [chizkiyahu/Vulkan-Hpp](https://github.com/chizkiyahu/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [chizkiyahu/Vulkan-Hpp](https://github.com/chizkiyahu/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [vigine-dev/Vulkan-Hpp](https://github.com/vigine-dev/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [marklove5102/Vulkan-Hpp](https://github.com/marklove5102/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [creijon/Vulkan-Hpp](https://github.com/creijon/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [M2-TE/Vulkan-Hpp](https://github.com/M2-TE/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [marklove5102/Vulkan-Hpp](https://github.com/marklove5102/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [creijon/Vulkan-Hpp](https://github.com/creijon/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [M2-TE/Vulkan-Hpp](https://github.com/M2-TE/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [kpet/Vulkan-Hpp](https://github.com/kpet/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [btmxh/Vulkan-Hpp](https://github.com/btmxh/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [XsAndre-L/Vulkan-Hpp](https://github.com/XsAndre-L/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [lukem570/Vulkan-Hpp](https://github.com/lukem570/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [btmxh/Vulkan-Hpp](https://github.com/btmxh/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [XsAndre-L/Vulkan-Hpp](https://github.com/XsAndre-L/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [lukem570/Vulkan-Hpp](https://github.com/lukem570/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [intelavargas/Vulkan-Hpp](https://github.com/intelavargas/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [qbojj/Vulkan-Hpp](https://github.com/qbojj/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [umbral-software/Vulkan-Hpp](https://github.com/umbral-software/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [tomatih/Vulkan-Hpp](https://github.com/tomatih/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [ahcox/Khronos-Vulkan-Hpp](https://github.com/ahcox/Khronos-Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · For contributing to Vulkan C++ API headers
+- 🆕 [qbojj/Vulkan-Hpp](https://github.com/qbojj/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [umbral-software/Vulkan-Hpp](https://github.com/umbral-software/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [tomatih/Vulkan-Hpp](https://github.com/tomatih/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [ahcox/Khronos-Vulkan-Hpp](https://github.com/ahcox/Khronos-Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · For contributing to Vulkan C++ API headers
 - · [d235j/Vulkan-Hpp](https://github.com/d235j/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [Ludsfer/Vulkan-Hpp](https://github.com/Ludsfer/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [oahc09/Vulkan-Hpp](https://github.com/oahc09/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [Ludsfer/Vulkan-Hpp](https://github.com/Ludsfer/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [oahc09/Vulkan-Hpp](https://github.com/oahc09/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [MaximillianCassin/Vulkan-Hpp](https://github.com/MaximillianCassin/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [Agrael1/Vulkan-Hpp](https://github.com/Agrael1/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [sharadhr/Vulkan-Hpp](https://github.com/sharadhr/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [2kyan/Vulkan-Hpp](https://github.com/2kyan/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [Game-Challenge/Vulkan-Hpp](https://github.com/Game-Challenge/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [Mu-L/Vulkan-Hpp](https://github.com/Mu-L/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [Agrael1/Vulkan-Hpp](https://github.com/Agrael1/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [sharadhr/Vulkan-Hpp](https://github.com/sharadhr/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [2kyan/Vulkan-Hpp](https://github.com/2kyan/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [Game-Challenge/Vulkan-Hpp](https://github.com/Game-Challenge/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [Mu-L/Vulkan-Hpp](https://github.com/Mu-L/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [phire/Vulkan-Hpp](https://github.com/phire/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [liudeyuan2021/Vulkan-Hpp](https://github.com/liudeyuan2021/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [ylz-at/Vulkan-Hpp](https://github.com/ylz-at/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [YaaZ/Vulkan-Hpp](https://github.com/YaaZ/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [liudeyuan2021/Vulkan-Hpp](https://github.com/liudeyuan2021/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [ylz-at/Vulkan-Hpp](https://github.com/ylz-at/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [YaaZ/Vulkan-Hpp](https://github.com/YaaZ/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [flygod1159/Vulkan-Hpp](https://github.com/flygod1159/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [sshyran/Vulkan-Hpp](https://github.com/sshyran/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [amaiorano/Vulkan-Hpp](https://github.com/amaiorano/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [theHamsta/Vulkan-Hpp](https://github.com/theHamsta/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [videcode/Vulkan-Hpp](https://github.com/videcode/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [zhangjiangen/Vulkan-Hpp](https://github.com/zhangjiangen/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [kkhomyakov3d/Vulkan-Hpp](https://github.com/kkhomyakov3d/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [asuessenbach/Vulkan-Hpp](https://github.com/asuessenbach/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [theHamsta/Vulkan-Hpp](https://github.com/theHamsta/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [videcode/Vulkan-Hpp](https://github.com/videcode/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [zhangjiangen/Vulkan-Hpp](https://github.com/zhangjiangen/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [kkhomyakov3d/Vulkan-Hpp](https://github.com/kkhomyakov3d/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [asuessenbach/Vulkan-Hpp](https://github.com/asuessenbach/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [Cvelth/vkma_vulkan_hpp_fork](https://github.com/Cvelth/vkma_vulkan_hpp_fork) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Vulkan-HPP generator fork with improved non-Vulkan xml support
 - · [xantares/Vulkan-Hpp](https://github.com/xantares/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [jbauman42/Vulkan-Hpp](https://github.com/jbauman42/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [xdumsidedx/Vulkan-Hpp](https://github.com/xdumsidedx/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [rosasco-wk/Vulkan-Hpp](https://github.com/rosasco-wk/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [rosasco-wk/Vulkan-Hpp](https://github.com/rosasco-wk/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [jackoalan/Vulkan-Hpp](https://github.com/jackoalan/Vulkan-Hpp) — ⭐0 · ? · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
-- · [tomilov/Vulkan-Hpp](https://github.com/tomilov/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
+- 🆕 [tomilov/Vulkan-Hpp](https://github.com/tomilov/Vulkan-Hpp) — ⭐0 · C++ · ← `KhronosGroup/Vulkan-Hpp` · Open-Source Vulkan C++ API
 - · [Kaoz625/Dantes-Inferno-PS5-Port](https://github.com/Kaoz625/Dantes-Inferno-PS5-Port) — ⭐0 · ? · ← `KongaTime/Dantes-Inferno-PS5-Port` · 
 - 🆕 [marklove5102/C4USMultiHack-Metin2](https://github.com/marklove5102/C4USMultiHack-Metin2) — ⭐0 · C++ · ← `KoMaR1911/C4USMultiHack-Metin2` · Self Leaked
-- · [PatronuMiu/C4US](https://github.com/PatronuMiu/C4US) — ⭐0 · C++ · ← `KoMaR1911/C4USMultiHack-Metin2` · Self Leaked
+- 🆕 [PatronuMiu/C4US](https://github.com/PatronuMiu/C4US) — ⭐0 · C++ · ← `KoMaR1911/C4USMultiHack-Metin2` · Self Leaked
 - 🆕 [CORKY7412/C4USMultiHack-Metin2](https://github.com/CORKY7412/C4USMultiHack-Metin2) — ⭐0 · C++ · ← `KoMaR1911/C4USMultiHack-Metin2` · Self Leaked
 - 🆕 [ASIKOO/C4USMultiHack-Metin2](https://github.com/ASIKOO/C4USMultiHack-Metin2) — ⭐0 · C++ · ← `KoMaR1911/C4USMultiHack-Metin2` · Self Leaked
-- · [althaafsn/Kolosal-server-play](https://github.com/althaafsn/Kolosal-server-play) — ⭐0 · C++ · ← `KolosalAI/Kolosal` · Kolosal AI is an OpenSource and Lightweight alternative to LM Studio to run LLMs 100% offline on you
+- 🆕 [althaafsn/Kolosal-server-play](https://github.com/althaafsn/Kolosal-server-play) — ⭐0 · C++ · ← `KolosalAI/Kolosal` · Kolosal AI is an OpenSource and Lightweight alternative to LM Studio to run LLMs 100% offline on you
 - · [bitpredator/krz_personalmenu](https://github.com/bitpredator/krz_personalmenu) — ⭐0 · Lua · ← `Korioz/krz_personalmenu` · 🎓 ESX PersonalMenu by Korioz
 - · [Xxpromw3mtxX/krz_personalmenu](https://github.com/Xxpromw3mtxX/krz_personalmenu) — ⭐0 · Lua · ← `Korioz/krz_personalmenu` · 🎓 ESX PersonalMenu by Korioz
 - · [K0nIZE3R/krz_personalmenu](https://github.com/K0nIZE3R/krz_personalmenu) — ⭐0 · Lua · ← `Korioz/krz_personalmenu` · 🎓 ESX PersonalMenu by Korioz
@@ -4143,17 +4677,17 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [7loud/krz_personalmenu](https://github.com/7loud/krz_personalmenu) — ⭐0 · Lua · ← `Korioz/krz_personalmenu` · 🎓 ESX PersonalMenu by Korioz
 - · [BeyondEarthRP/krz_personalmenu](https://github.com/BeyondEarthRP/krz_personalmenu) — ⭐0 · Lua · ← `Korioz/krz_personalmenu` · 🎓 ESX PersonalMenu by Korioz
 - · [fulara/ei-universal-mod](https://github.com/fulara/ei-universal-mod) — ⭐0 · C++ · ← `Kyr4l/ei-universal-mod` · A Multiplayer mod for Evil Islands : Curse of the Lost Soul
-- · [akbarazimifar/SageStreaming](https://github.com/akbarazimifar/SageStreaming) — ⭐0 · C++ · ← `L0rd1k/SageStreaming` · Video streaming utility 
+- 🆕 [akbarazimifar/SageStreaming](https://github.com/akbarazimifar/SageStreaming) — ⭐0 · C++ · ← `L0rd1k/SageStreaming` · Video streaming utility 
 - 🆕 [vanessaruiva404-rgb/L2AntiCheat](https://github.com/vanessaruiva404-rgb/L2AntiCheat) — ⭐0 · C++ · ← `L2JPremium-stack/L2AntiCheat` · 
-- · [boreals-back-again/PCKPP](https://github.com/boreals-back-again/PCKPP) — ⭐0 · C++ · ← `LCERD/Quiver` · A C++ Rewrite of PCK Studio, a tool to edit Minecraft Legacy Console Edition file formats. Not affil
+- 🆕 [boreals-back-again/PCKPP](https://github.com/boreals-back-again/PCKPP) — ⭐0 · C++ · ← `LCERD/Quiver` · A C++ Rewrite of PCK Studio, a tool to edit Minecraft Legacy Console Edition file formats. Not affil
 - · [namkaizhe/xGPU](https://github.com/namkaizhe/xGPU) — ⭐0 · C++ · ← `LIONant-depot/xGPU` · A modern low level graphics API
-- · [srishamharan/xGPU](https://github.com/srishamharan/xGPU) — ⭐0 · C++ · ← `LIONant-depot/xGPU` · A modern low level graphics API
-- · [42Bastian/VkHandybug](https://github.com/42Bastian/VkHandybug) — ⭐0 · C++ · ← `LLeny/VkHandybug` · Atari lynx debugger
+- 🆕 [srishamharan/xGPU](https://github.com/srishamharan/xGPU) — ⭐0 · C++ · ← `LIONant-depot/xGPU` · A modern low level graphics API
+- 🆕 [42Bastian/VkHandybug](https://github.com/42Bastian/VkHandybug) — ⭐0 · C++ · ← `LLeny/VkHandybug` · Atari lynx debugger
 - · [amathew4538/Advancely](https://github.com/amathew4538/Advancely) — ⭐0 · C++ · ← `LNXSeus/Advancely` · A highly customizable and interactive tool to track Minecraft progress beyond just Advancements.
 - · [DFA-G/Advancely](https://github.com/DFA-G/Advancely) — ⭐0 · C++ · ← `LNXSeus/Advancely` · A highly customizable and interactive tool to track Minecraft progress beyond just Advancements.
 - · [Qemu-Gang/Reap-Process-Memory](https://github.com/Qemu-Gang/Reap-Process-Memory) — ⭐0 · C++ · ← `LWSS/Ape-ex-Abominations` · WIP tool framework
-- · [florian-hamberger/VulkanPBRT](https://github.com/florian-hamberger/VulkanPBRT) — ⭐0 · C++ · ← `Lachei/VulkanPBRT` · Vulkan physically based raytracer including denoising
-- · [ohomburg/VulkanPBRT](https://github.com/ohomburg/VulkanPBRT) — ⭐0 · C++ · ← `Lachei/VulkanPBRT` · Vulkan physically based raytracer including denoising
+- 🆕 [florian-hamberger/VulkanPBRT](https://github.com/florian-hamberger/VulkanPBRT) — ⭐0 · C++ · ← `Lachei/VulkanPBRT` · Vulkan physically based raytracer including denoising
+- 🆕 [ohomburg/VulkanPBRT](https://github.com/ohomburg/VulkanPBRT) — ⭐0 · C++ · ← `Lachei/VulkanPBRT` · Vulkan physically based raytracer including denoising
 - 🆕 [NRGJobro/BlueFirePaladinsHack](https://github.com/NRGJobro/BlueFirePaladinsHack) — ⭐0 · C++ · ← `LagradOst/BlueFirePaladinsHack` · 
 - 🆕 [mucski/BlueFirePaladinsHack](https://github.com/mucski/BlueFirePaladinsHack) — ⭐0 · C++ · ← `LagradOst/BlueFirePaladinsHack` · 
 - · [Kaminate/DXE](https://github.com/Kaminate/DXE) — ⭐0 · C++ · ← `LanLou123/DXE` · A voxel cone traced realtime Global Illumination rendering engine in dx12, wip
@@ -4164,9 +4698,9 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [naumazeredo/dear-imgui-rs](https://github.com/naumazeredo/dear-imgui-rs) — ⭐0 · Rust · ← `Latias94/dear-imgui-rs` · dear-imgui-rs is a Rust bindings ecosystem for Dear ImGui, featuring docking support, WGPU/GL backen
 - · [ShabbirHasan1/dear-imgui-rs](https://github.com/ShabbirHasan1/dear-imgui-rs) — ⭐0 · Rust · ← `Latias94/dear-imgui-rs` · dear-imgui-rs is a Rust bindings ecosystem for Dear ImGui, featuring docking support, WGPU/GL backen
 - · [OpenLLT/dear-imgui-rs](https://github.com/OpenLLT/dear-imgui-rs) — ⭐0 · Rust · ← `Latias94/dear-imgui-rs` · dear-imgui-rs is a Rust bindings ecosystem for Dear ImGui, featuring docking support, WGPU/GL backen
-- · [SpoiledUnknown/Lazap](https://github.com/SpoiledUnknown/Lazap) — ⭐0 · C++ · ← `Lazap-Development/Lazap` · A native-like attempt to unify your clients with one fast, modern, and cross-platform solution
-- · [p0ryae/Lazap](https://github.com/p0ryae/Lazap) — ⭐0 · C++ · ← `Lazap-Development/Lazap` · Lightweight cross-platform software, unifying games into a single, modern library  🎮
-- · [voidedlegacy/Lazap](https://github.com/voidedlegacy/Lazap) — ⭐0 · C++ · ← `Lazap-Development/Lazap` · Lightweight cross-platform client, unifying games into a single, modern library  🎮. With extended su
+- 🆕 [SpoiledUnknown/Lazap](https://github.com/SpoiledUnknown/Lazap) — ⭐0 · C++ · ← `Lazap-Development/Lazap` · A native-like attempt to unify your clients with one fast, modern, and cross-platform solution
+- 🆕 [p0ryae/Lazap](https://github.com/p0ryae/Lazap) — ⭐0 · C++ · ← `Lazap-Development/Lazap` · Lightweight cross-platform software, unifying games into a single, modern library  🎮
+- 🆕 [voidedlegacy/Lazap](https://github.com/voidedlegacy/Lazap) — ⭐0 · C++ · ← `Lazap-Development/Lazap` · Lightweight cross-platform client, unifying games into a single, modern library  🎮. With extended su
 - · [Assassin-1234/lazap](https://github.com/Assassin-1234/lazap) — ⭐0 · JavaScript · ← `Lazap-Development/Lazap` · Lazap, a cross platform launcher. All your games at one library with a modernish look and experience
 - · [NightMasterX/lazap](https://github.com/NightMasterX/lazap) — ⭐0 · Vue · ← `Lazap-Development/Lazap` · Lazap, a cross-platform Games Client/Launcher - All your games at one library
 - · [ChaoticNebula5/lazap-2](https://github.com/ChaoticNebula5/lazap-2) — ⭐0 · CSS · ← `Lazap-Development/Lazap` · Lazap, a cross-platform games Client - All your games at one library
@@ -4184,16 +4718,16 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [NuclearC/Fuzion](https://github.com/NuclearC/Fuzion) — ⭐0 · C · ← `LWSS/Fuzion` · Fuzion is a free-as-in-freedom CSGO cheat
 - 🆕 [StefanGamerHD/Fuzion](https://github.com/StefanGamerHD/Fuzion) — ⭐0 · C · ← `LWSS/Fuzion` · Fuzion is a free-as-in-freedom CSGO cheat
 - 🆕 [anarh1st47/Fuzion](https://github.com/anarh1st47/Fuzion) — ⭐0 · C · ← `LWSS/Fuzion` · Fuzion is a free-as-in-freedom CSGO cheat
-- · [0xE232FE/Confusion](https://github.com/0xE232FE/Confusion) — ⭐0 · C · ← `LWSS/Fuzion` · Confusion
-- · [Nord1cWarr1or/Amxx-Module-CSWM](https://github.com/Nord1cWarr1or/Amxx-Module-CSWM) — ⭐0 · C · ← `AoiKagase/Amxx-Module-CSWM` · Counter-Strike Weapon Mod
-- · [thedudewhomods/Saturn](https://github.com/thedudewhomods/Saturn) — ⭐0 · C · ← `Llennpie/Saturn` · A multi-platform, all-in-one machinima studio for Super Mario 64.
+- 🆕 [0xE232FE/Confusion](https://github.com/0xE232FE/Confusion) — ⭐0 · C · ← `LWSS/Fuzion` · Confusion
+- 🆕 [Nord1cWarr1or/Amxx-Module-CSWM](https://github.com/Nord1cWarr1or/Amxx-Module-CSWM) — ⭐0 · C · ← `AoiKagase/Amxx-Module-CSWM` · Counter-Strike Weapon Mod
+- 🆕 [thedudewhomods/Saturn](https://github.com/thedudewhomods/Saturn) — ⭐0 · C · ← `Llennpie/Saturn` · A multi-platform, all-in-one machinima studio for Super Mario 64.
 - · [supramario11-maker/Saturn](https://github.com/supramario11-maker/Saturn) — ⭐0 · C · ← `Llennpie/Saturn` · A multi-platform, all-in-one machinima studio for Super Mario 64.
-- · [OH-9876/Saturn](https://github.com/OH-9876/Saturn) — ⭐0 · C · ← `Llennpie/Saturn` · A multi-platform, all-in-one machinima studio for Super Mario 64.
+- 🆕 [OH-9876/Saturn](https://github.com/OH-9876/Saturn) — ⭐0 · C · ← `Llennpie/Saturn` · A multi-platform, all-in-one machinima studio for Super Mario 64.
 - · [rlyriley/Saturn](https://github.com/rlyriley/Saturn) — ⭐0 · ? · ← `Llennpie/Saturn` · A cross-platform, all-in-one machinima studio for Super Mario 64.
-- · [yuptune/Saturn-Moon-Edition-CC100-edition](https://github.com/yuptune/Saturn-Moon-Edition-CC100-edition) — ⭐0 · C · ← `Llennpie/Saturn` · Hey peter what are you doing? Crack. WHAT THE FU
+- 🆕 [yuptune/Saturn-Moon-Edition-CC100-edition](https://github.com/yuptune/Saturn-Moon-Edition-CC100-edition) — ⭐0 · C · ← `Llennpie/Saturn` · Hey peter what are you doing? Crack. WHAT THE FU
 - · [BigSmoke2T1/Apex](https://github.com/BigSmoke2T1/Apex) — ⭐0 · Lua · ← `Loled69/Apex` · Collection of cheats & scripts for games.
-- · [astroptics/ice_halo_sim](https://github.com/astroptics/ice_halo_sim) — ⭐0 · C++ · ← `LoveDaisy/Lumice` · A ray-tracing based simulation program for ice halos.
-- · [handgunsoldier/ice_halo_sim](https://github.com/handgunsoldier/ice_halo_sim) — ⭐0 · C++ · ← `LoveDaisy/Lumice` · A ray-tracing based simulation program for ice halos.
+- 🆕 [astroptics/ice_halo_sim](https://github.com/astroptics/ice_halo_sim) — ⭐0 · C++ · ← `LoveDaisy/Lumice` · A ray-tracing based simulation program for ice halos.
+- 🆕 [handgunsoldier/ice_halo_sim](https://github.com/handgunsoldier/ice_halo_sim) — ⭐0 · C++ · ← `LoveDaisy/Lumice` · A ray-tracing based simulation program for ice halos.
 - · [Shunikai972/Tempest](https://github.com/Shunikai972/Tempest) — ⭐0 · ? · ← `LowRezStudio/Tempest` · Monorepo for Tempest containing the launcher, studio, the CLI, MarshalLib and more.
 - · [MehmetZorlu07/Tempest](https://github.com/MehmetZorlu07/Tempest) — ⭐0 · ? · ← `LowRezStudio/Tempest` · Monorepo for Tempest including MarshalLib, the launcher, the API and the CLI
 - · [andreiBe/Tempest](https://github.com/andreiBe/Tempest) — ⭐0 · TypeScript · ← `LowRezStudio/Tempest` · Monorepo for Tempest including MarshalLib, the launcher, the API and the CLI
@@ -4203,62 +4737,62 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [feiyunwill/gravityrush_pc](https://github.com/feiyunwill/gravityrush_pc) — ⭐0 · C++ · ← `LucaPazienza/gravityrush_pc` · Gravity Rush PC Native Port A community-driven project aiming to bring Gravity Rush to PC as a nativ
 - · [jahziel1/gravityrush_pc](https://github.com/jahziel1/gravityrush_pc) — ⭐0 · ? · ← `LucaPazienza/gravityrush_pc` · Gravity Rush PC Native Port A community-driven project aiming to bring Gravity Rush to PC as a nativ
 - 🆕 [MotherSphere/gravityrush_pc](https://github.com/MotherSphere/gravityrush_pc) — ⭐0 · C++ · ← `LucaPazienza/gravityrush_pc` · Gravity Rush PC Native Port A community-driven project aiming to bring Gravity Rush to PC as a nativ
-- · [tlmn2008/LuisaCompute](https://github.com/tlmn2008/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [kuriishi/LuisaCompute](https://github.com/kuriishi/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [tlmn2008/LuisaCompute](https://github.com/tlmn2008/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [kuriishi/LuisaCompute](https://github.com/kuriishi/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [sleeplessai/LuisaCompute](https://github.com/sleeplessai/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [seph14/LuisaCompute](https://github.com/seph14/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [seph14/LuisaCompute](https://github.com/seph14/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [buggy213/LuisaCompute](https://github.com/buggy213/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [ChengzhuUwU/LuisaCompute](https://github.com/ChengzhuUwU/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [zerobut1/LuisaCompute](https://github.com/zerobut1/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [ChengzhuUwU/LuisaCompute](https://github.com/ChengzhuUwU/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [zerobut1/LuisaCompute](https://github.com/zerobut1/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [Ligo04/LuisaCompute](https://github.com/Ligo04/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [hugooole/LuisaCompute](https://github.com/hugooole/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [Taoweihe/LuisaCompute](https://github.com/Taoweihe/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [hugooole/LuisaCompute](https://github.com/hugooole/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [Taoweihe/LuisaCompute](https://github.com/Taoweihe/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [Dimension-5-Legacy/LuisaCompute](https://github.com/Dimension-5-Legacy/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [star-hengxing/LuisaCompute](https://github.com/star-hengxing/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [FongZiSing/LuisaCompute](https://github.com/FongZiSing/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [DsoTsin/LuisaCompute](https://github.com/DsoTsin/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [xiaohunqupo/LuisaCompute](https://github.com/xiaohunqupo/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [yy6768/LuisaCompute](https://github.com/yy6768/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [through-blackhole/LuisaCompute](https://github.com/through-blackhole/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [Learning-Ray-Tracing-From-Zero/LuisaCompute](https://github.com/Learning-Ray-Tracing-From-Zero/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [marklove5102/LuisaCompute](https://github.com/marklove5102/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [JasonLannel/LuisaCompute](https://github.com/JasonLannel/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [ShiinaRinne/LuisaCompute](https://github.com/ShiinaRinne/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [swfly/LuisaCompute](https://github.com/swfly/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [DsoTsin/LuisaCompute](https://github.com/DsoTsin/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [xiaohunqupo/LuisaCompute](https://github.com/xiaohunqupo/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [yy6768/LuisaCompute](https://github.com/yy6768/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [through-blackhole/LuisaCompute](https://github.com/through-blackhole/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [Learning-Ray-Tracing-From-Zero/LuisaCompute](https://github.com/Learning-Ray-Tracing-From-Zero/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [marklove5102/LuisaCompute](https://github.com/marklove5102/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [JasonLannel/LuisaCompute](https://github.com/JasonLannel/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [ShiinaRinne/LuisaCompute](https://github.com/ShiinaRinne/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [swfly/LuisaCompute](https://github.com/swfly/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [wrvsrx/LuisaCompute](https://github.com/wrvsrx/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [AirGuanZ/LuisaCompute](https://github.com/AirGuanZ/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [AirGuanZ/LuisaCompute](https://github.com/AirGuanZ/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [liameitimie/LuisaCompute](https://github.com/liameitimie/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [entropylost/LuisaCompute](https://github.com/entropylost/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [Hengle/LuisaCompute2](https://github.com/Hengle/LuisaCompute2) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [ACMLCZH/LuisaCompute](https://github.com/ACMLCZH/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [ZiXuanVickyLu/LuisaCompute](https://github.com/ZiXuanVickyLu/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [gaoxinge/LuisaCompute](https://github.com/gaoxinge/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [Hengle/LuisaCompute2](https://github.com/Hengle/LuisaCompute2) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [ACMLCZH/LuisaCompute](https://github.com/ACMLCZH/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [ZiXuanVickyLu/LuisaCompute](https://github.com/ZiXuanVickyLu/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- 🆕 [gaoxinge/LuisaCompute](https://github.com/gaoxinge/LuisaCompute) — ⭐0 · C++ · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
 - · [Sondro/LuisaCompute](https://github.com/Sondro/LuisaCompute) — ⭐0 · ? · ← `LuisaGroup/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
-- · [marklove5102/Samidare](https://github.com/marklove5102/Samidare) — ⭐0 · C++ · ← `M3351AN/Samidare` · CS2 external pen-test. (WIP)
+- 🆕 [marklove5102/Samidare](https://github.com/marklove5102/Samidare) — ⭐0 · C++ · ← `M3351AN/Samidare` · CS2 external pen-test. (WIP)
 - 🆕 [fxm20/Rensen](https://github.com/fxm20/Rensen) — ⭐0 · C++ · ← `M3351AN/Rensen` · CS2 External Cheat Rensen with EasyGUI
 - · [Metastem/Skysense](https://github.com/Metastem/Skysense) — ⭐0 · C++ · ← `M3351AN/Rensen` · Get Good Get Skysense
-- · [CodeRedacted/128912asdniasdjnasd812812](https://github.com/CodeRedacted/128912asdniasdjnasd812812) — ⭐0 · C++ · ← `MHSPlay/DMA-WarThunder-SDK` · 
+- 🆕 [CodeRedacted/128912asdniasdjnasd812812](https://github.com/CodeRedacted/128912asdniasdjnasd812812) — ⭐0 · C++ · ← `MHSPlay/DMA-WarThunder-SDK` · 
 - · [dhauer/mx-multicharacter](https://github.com/dhauer/mx-multicharacter) — ⭐0 · Lua · ← `MOXHARTZ/mx-multicharacter` · 
 - · [powershello/NSudo](https://github.com/powershello/NSudo) — ⭐0 · Batchfile · ← `M2TeamArchived/NSudo` · System Administration Toolkit
-- · [mshakurov/NSudo](https://github.com/mshakurov/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · [Deprecated, work in progress alternative: https://github.com/M2Team/NanaRun] Series of System Admin
+- 🆕 [mshakurov/NSudo](https://github.com/mshakurov/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · [Deprecated, work in progress alternative: https://github.com/M2Team/NanaRun] Series of System Admin
 - · [A-Archives-and-Forks/NSudo](https://github.com/A-Archives-and-Forks/NSudo) — ⭐0 · ? · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
-- · [Watch-Later/NSudo](https://github.com/Watch-Later/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
-- · [Blueberryy/NSudo](https://github.com/Blueberryy/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
-- · [VoidDel/NSudo](https://github.com/VoidDel/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
+- 🆕 [Watch-Later/NSudo](https://github.com/Watch-Later/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
+- 🆕 [Blueberryy/NSudo](https://github.com/Blueberryy/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
+- 🆕 [VoidDel/NSudo](https://github.com/VoidDel/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
 - · [velotoxicsounds/NSudo](https://github.com/velotoxicsounds/NSudo) — ⭐0 · ? · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
-- · [obando777/NSudo](https://github.com/obando777/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
-- · [sec-js/NSudo](https://github.com/sec-js/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · A Powerful System Administration Tool
-- · [samjaninf/NSudo](https://github.com/samjaninf/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
-- · [fengjixuchui/NSudo](https://github.com/fengjixuchui/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
-- · [piaoye2019/NSudo](https://github.com/piaoye2019/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
-- · [nakatsusizuru/NSudo](https://github.com/nakatsusizuru/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
-- · [myfreeer/NSudo](https://github.com/myfreeer/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - 一个强大的系统管理工具
+- 🆕 [obando777/NSudo](https://github.com/obando777/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · Series of System Administration Tools
+- 🆕 [sec-js/NSudo](https://github.com/sec-js/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · A Powerful System Administration Tool
+- 🆕 [samjaninf/NSudo](https://github.com/samjaninf/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
+- 🆕 [fengjixuchui/NSudo](https://github.com/fengjixuchui/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
+- 🆕 [piaoye2019/NSudo](https://github.com/piaoye2019/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
+- 🆕 [nakatsusizuru/NSudo](https://github.com/nakatsusizuru/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - A Powerful System Administration Tool
+- 🆕 [myfreeer/NSudo](https://github.com/myfreeer/NSudo) — ⭐0 · C++ · ← `M2TeamArchived/NSudo` · NSudo - 一个强大的系统管理工具
 - 🆕 [marcmaravall/sol2_ImGui_Bindings](https://github.com/marcmaravall/sol2_ImGui_Bindings) — ⭐0 · C++ · ← `MSeys/sol2_ImGui_Bindings` · These are the ImGui bindings for sol2 (https://github.com/ThePhD/sol2/)
 - · [o-yale-o/MTT-File-Manager-RUST](https://github.com/o-yale-o/MTT-File-Manager-RUST) — ⭐0 · Rust · ← `MTTamurex/MTT-File-Manager-RUST` · MTT File Manager is a Rust-based Windows file manager with tabbed navigation, rich media previews, d
 - · [oguzokdotdev/arizona-helper](https://github.com/oguzokdotdev/arizona-helper) — ⭐0 · Lua · ← `MTGMODS/arizona-helper` · Cross-platform Lua helper with ImGui UI and backend-powered analytics for Arizona Online & Rodina On
 - · [mjrjj10/GameServer](https://github.com/mjrjj10/GameServer) — ⭐0 · C++ · ← `MXM-Engineers/GameServer` · Gateway and Game server
 - 🆕 [kweak1157/MenyooSP](https://github.com/kweak1157/MenyooSP) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · [or Menyoo PC] - Trainer/mod menu for Grand Theft Auto V (single-player).
-- · [Dax2t/Menyoo-2Take1-Gift-Vehicle](https://github.com/Dax2t/Menyoo-2Take1-Gift-Vehicle) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · 
+- 🆕 [Dax2t/Menyoo-2Take1-Gift-Vehicle](https://github.com/Dax2t/Menyoo-2Take1-Gift-Vehicle) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · 
 - 🆕 [metoxys/MenyooSP](https://github.com/metoxys/MenyooSP) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · [or Menyoo PC] - Trainer/mod menu for Grand Theft Auto V (single-player).
 - 🆕 [tupoy-ya/MenyooMP](https://github.com/tupoy-ya/MenyooMP) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · [or Menyoo PC] - Trainer/mod menu for Grand Theft Auto V.
 - 🆕 [Blue-Flag-666/MenyooSP](https://github.com/Blue-Flag-666/MenyooSP) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · [or Menyoo PC] - Trainer/mod menu for Grand Theft Auto V (single-player).
@@ -4266,30 +4800,30 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [CONIGUERO/MenyooSP](https://github.com/CONIGUERO/MenyooSP) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · [or Menyoo PC] - Trainer/mod menu for Grand Theft Auto V (single-player).
 - 🆕 [adversaru/MenyooSP](https://github.com/adversaru/MenyooSP) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · [or Menyoo PC] - Trainer/mod menu for Grand Theft Auto V (single-player).
 - 🆕 [ramanveerji/MenyooSP](https://github.com/ramanveerji/MenyooSP) — ⭐0 · C++ · ← `MAFINS/MenyooSP` · [or Menyoo PC] - Trainer/mod menu for Grand Theft Auto V (single-player).
-- · [UltimateRemaster/FF8_Eden_Demaster](https://github.com/UltimateRemaster/FF8_Eden_Demaster) — ⭐0 · C · ← `MaKiPL/FF8_demaster` · Unofficial Final Fantasy VIII Remastered core mod based on import-dependency DLL that updates the ga
-- · [crashGG/FF8_demastered](https://github.com/crashGG/FF8_demastered) — ⭐0 · C · ← `MaKiPL/FF8_demaster` · Unofficial Final Fantasy VIII Remastered patch based on import-dependency DLL that updates the gamec
-- · [mcindusmods/FF8_demastered_2](https://github.com/mcindusmods/FF8_demastered_2) — ⭐0 · C++ · ← `MaKiPL/FF8_demaster` · Unofficial Final Fantasy VIII Remastered patch based on import-dependency DLL that updates the gamec
-- · [Sebanisu/FF8_demastered](https://github.com/Sebanisu/FF8_demastered) — ⭐0 · C · ← `MaKiPL/FF8_demaster` · This is injectable DLL that acts as an import-dependency for FFVIII_EFIGS.dll hot-patching the gamec
-- · [hmpthcs/UntitledIBusHandwriting](https://github.com/hmpthcs/UntitledIBusHandwriting) — ⭐0 · C++ · ← `MadLadSquad/UntitledIBusHandwriting` · Hanzi and Kanji handwriting IM for IBus
+- 🆕 [UltimateRemaster/FF8_Eden_Demaster](https://github.com/UltimateRemaster/FF8_Eden_Demaster) — ⭐0 · C · ← `MaKiPL/FF8_demaster` · Unofficial Final Fantasy VIII Remastered core mod based on import-dependency DLL that updates the ga
+- 🆕 [crashGG/FF8_demastered](https://github.com/crashGG/FF8_demastered) — ⭐0 · C · ← `MaKiPL/FF8_demaster` · Unofficial Final Fantasy VIII Remastered patch based on import-dependency DLL that updates the gamec
+- 🆕 [mcindusmods/FF8_demastered_2](https://github.com/mcindusmods/FF8_demastered_2) — ⭐0 · C++ · ← `MaKiPL/FF8_demaster` · Unofficial Final Fantasy VIII Remastered patch based on import-dependency DLL that updates the gamec
+- 🆕 [Sebanisu/FF8_demastered](https://github.com/Sebanisu/FF8_demastered) — ⭐0 · C · ← `MaKiPL/FF8_demaster` · This is injectable DLL that acts as an import-dependency for FFVIII_EFIGS.dll hot-patching the gamec
+- 🆕 [hmpthcs/UntitledIBusHandwriting](https://github.com/hmpthcs/UntitledIBusHandwriting) — ⭐0 · C++ · ← `MadLadSquad/UntitledIBusHandwriting` · Hanzi and Kanji handwriting IM for IBus
 - · [Gofrettin/UntitledImGuiFramework](https://github.com/Gofrettin/UntitledImGuiFramework) — ⭐0 · C++ · ← `MadLadSquad/UntitledImGuiFramework` · A desktop software framework that uses OpenGL, Vulkan and Dear imgui as its UI and Rendering librari
 - 🆕 [mfkiwl/UntitledImGuiFramework](https://github.com/mfkiwl/UntitledImGuiFramework) — ⭐0 · C++ · ← `MadLadSquad/UntitledImGuiFramework` · A desktop software framework that uses OpenGL and Dear imgui as its UI and Rendering libraries
 - · [Gofrettin/UntitledImGuiTheme](https://github.com/Gofrettin/UntitledImGuiTheme) — ⭐0 · C++ · ← `MadLadSquad/UntitledImGuiTheme` · A library for using themes in YAML format for styling dear imgui
-- · [mfkiwl/UntitledVulkanGameEngine](https://github.com/mfkiwl/UntitledVulkanGameEngine) — ⭐0 · C++ · ← `MadLadSquad/UntitledVulkanGameEngineOld` · Cross-platform game engine
-- · [phlip9/hadesmem](https://github.com/phlip9/hadesmem) — ⭐0 · C++ · ← `Maktm/hadesmem` · HadesMem is a C++-based memory editing library for Windows based applications, with the goal of prov
+- 🆕 [mfkiwl/UntitledVulkanGameEngine](https://github.com/mfkiwl/UntitledVulkanGameEngine) — ⭐0 · C++ · ← `MadLadSquad/UntitledVulkanGameEngineOld` · Cross-platform game engine
+- 🆕 [phlip9/hadesmem](https://github.com/phlip9/hadesmem) — ⭐0 · C++ · ← `Maktm/hadesmem` · HadesMem is a C++-based memory editing library for Windows based applications, with the goal of prov
 - · [LucaIaccio1/Game-Engines-25-26-Ionix-2](https://github.com/LucaIaccio1/Game-Engines-25-26-Ionix-2) — ⭐0 · ? · ← `ManMetGames/Game-Engines-25-26-Ionix-2` · 
-- · [jackireland12/Game-Engines-25-26-Ionix-2](https://github.com/jackireland12/Game-Engines-25-26-Ionix-2) — ⭐0 · C · ← `ManMetGames/Game-Engines-25-26-Ionix-2` · 
+- 🆕 [jackireland12/Game-Engines-25-26-Ionix-2](https://github.com/jackireland12/Game-Engines-25-26-Ionix-2) — ⭐0 · C · ← `ManMetGames/Game-Engines-25-26-Ionix-2` · 
 - · [Glowflye/Game-Engines-25-26-Ionix-2](https://github.com/Glowflye/Game-Engines-25-26-Ionix-2) — ⭐0 · ? · ← `ManMetGames/Game-Engines-25-26-Ionix-2` · 
 - · [Michalowsk1/Game-Engines-25-26-Ionix-2](https://github.com/Michalowsk1/Game-Engines-25-26-Ionix-2) — ⭐0 · ? · ← `ManMetGames/Game-Engines-25-26-Ionix-2` · 
 - · [N0-M-4D/Game-Engines-25-26-Ionix-2](https://github.com/N0-M-4D/Game-Engines-25-26-Ionix-2) — ⭐0 · ? · ← `ManMetGames/Game-Engines-25-26-Ionix-2` · 
 - · [alttobypassstuff/Neverlose-UI](https://github.com/alttobypassstuff/Neverlose-UI) — ⭐0 · Lua · ← `Mana42138/Neverlose-UI` · 
-- · [PaGaQi/CBT-Engine](https://github.com/PaGaQi/CBT-Engine) — ⭐0 · C++ · ← `MarcFly/3DEngines-Follow` · deprengine for class ver 2.0
+- 🆕 [PaGaQi/CBT-Engine](https://github.com/PaGaQi/CBT-Engine) — ⭐0 · C++ · ← `MarcFly/3DEngines-Follow` · deprengine for class ver 2.0
 - · [AlCh440/Fountain-Engine-Fork](https://github.com/AlCh440/Fountain-Engine-Fork) — ⭐0 · C++ · ← `MarcFly/3DEngines-Follow` · Week by week followup on 3D
-- · [carlosarnau/NormalEngine](https://github.com/carlosarnau/NormalEngine) — ⭐0 · C · ← `MarcFly/3DEngines-Follow` · Just a Normal Engine.
-- · [DANamic/GW2-ArcDPS-Mechanics-Log](https://github.com/DANamic/GW2-ArcDPS-Mechanics-Log) — ⭐0 · C++ · ← `MarsEdge/GW2-ArcDPS-Mechanics-Log` · 
-- · [MerlinAesalon/GW2-ArcDPS-Mechanics-Log](https://github.com/MerlinAesalon/GW2-ArcDPS-Mechanics-Log) — ⭐0 · C++ · ← `MarsEdge/GW2-ArcDPS-Mechanics-Log` · 
+- 🆕 [carlosarnau/NormalEngine](https://github.com/carlosarnau/NormalEngine) — ⭐0 · C · ← `MarcFly/3DEngines-Follow` · Just a Normal Engine.
+- 🆕 [DANamic/GW2-ArcDPS-Mechanics-Log](https://github.com/DANamic/GW2-ArcDPS-Mechanics-Log) — ⭐0 · C++ · ← `MarsEdge/GW2-ArcDPS-Mechanics-Log` · 
+- 🆕 [MerlinAesalon/GW2-ArcDPS-Mechanics-Log](https://github.com/MerlinAesalon/GW2-ArcDPS-Mechanics-Log) — ⭐0 · C++ · ← `MarsEdge/GW2-ArcDPS-Mechanics-Log` · 
 - · [andgeno/cpp-gui-template-sdl2-opengl](https://github.com/andgeno/cpp-gui-template-sdl2-opengl) — ⭐0 · ? · ← `MartinHelmut/cpp-gui-template-sdl2-opengl` · C++ gui project template with Dear ImGui, SDL2, and OpenGL 4.1
 - 🆕 [BraMurgas/cpp-gui-template-sdl2](https://github.com/BraMurgas/cpp-gui-template-sdl2) — ⭐0 · C++ · ← `MartinHelmut/cpp-gui-template-sdl2` · C++ GUI starter project template with CMake and Cpack, Dear ImGui, and SDL2.
-- · [niknaylos/AvengersTool](https://github.com/niknaylos/AvengersTool) — ⭐0 · C · ← `Martind180/AvengersTool` · 
+- 🆕 [niknaylos/AvengersTool](https://github.com/niknaylos/AvengersTool) — ⭐0 · C · ← `Martind180/AvengersTool` · 
 - 🆕 [JARVIS-AI/2BHook](https://github.com/JARVIS-AI/2BHook) — ⭐0 · C++ · ← `Martymoose98/2BHook` · A Mod Menu For NieR:Automata
 - · [Caliel666/neural-amd-opti](https://github.com/Caliel666/neural-amd-opti) — ⭐0 · C++ · ← `MatheusFerreiraS/OpenNR-OptiScaler` · Modified OptiScaler focused on adding neural-rendering and a bridge between Ray-Reconstruction and R
 - · [Ixeuticus/OpenCAGE](https://github.com/Ixeuticus/OpenCAGE) — ⭐0 · C# · ← `MattFiler/OpenCAGE` · A modding toolkit for Alien: Isolation that gives access to scripting, assets, configurations, and b
@@ -4297,31 +4831,31 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [KennyG1990/kotor-coop-player2](https://github.com/KennyG1990/kotor-coop-player2) — ⭐0 · ? · ← `McChaffeeFAF/kotor-coop` · KotOR: Unscripted (Knights of the Old Republic: Unscripted): a Player2 AI companion who never read t
 - 🆕 [igromanru/Sea-of-Gods](https://github.com/igromanru/Sea-of-Gods) — ⭐0 · C++ · ← `McDaived/Sea-of-Gods` · Internal hack for sea of thieves based on minhook
 - 🆕 [neko-org/Sea-of-Gods](https://github.com/neko-org/Sea-of-Gods) — ⭐0 · C++ · ← `McDaived/Sea-of-Gods` · Internal hack for sea of thieves based on minhook
-- · [tordona/MegaBoy](https://github.com/tordona/MegaBoy) — ⭐0 · C · ← `MeGaL0DoN/MegaBoy` · Unofficial Builds Windows ARM64  - MegaBoy - Cross-platform Gameboy/Color Emulator made in C++
+- 🆕 [tordona/MegaBoy](https://github.com/tordona/MegaBoy) — ⭐0 · C · ← `MeGaL0DoN/MegaBoy` · Unofficial Builds Windows ARM64  - MegaBoy - Cross-platform Gameboy/Color Emulator made in C++
 - · [ngocnhiem/Snowstorm-Engine](https://github.com/ngocnhiem/Snowstorm-Engine) — ⭐0 · C++ · ← `MegatronJeremy/Snowstorm-Engine` · Game engine that supports multiple rendering backends
-- · [Nic-Usor1488/ThMouseX](https://github.com/Nic-Usor1488/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
-- · [rabbit-breeder/ThMouseX](https://github.com/rabbit-breeder/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
-- · [eulenk0pf/ThMouseX](https://github.com/eulenk0pf/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
-- · [MantissaOverflow/ThMouseX](https://github.com/MantissaOverflow/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
-- · [nthung-2k5/ThMouseX](https://github.com/nthung-2k5/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
+- 🆕 [Nic-Usor1488/ThMouseX](https://github.com/Nic-Usor1488/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
+- 🆕 [rabbit-breeder/ThMouseX](https://github.com/rabbit-breeder/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
+- 🆕 [eulenk0pf/ThMouseX](https://github.com/eulenk0pf/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
+- 🆕 [MantissaOverflow/ThMouseX](https://github.com/MantissaOverflow/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
+- 🆕 [nthung-2k5/ThMouseX](https://github.com/nthung-2k5/ThMouseX) — ⭐0 · C++ · ← `Meigyoku-Thmn/ThMouseX` · A piece of software that enables mouse control in Touhou Project series.
 - · [nrps9909/NTNU-GameDesign](https://github.com/nrps9909/NTNU-GameDesign) — ⭐0 · C++ · ← `Mes0903/NTNU-GameDesign` · 
 - · [ImperatorPrime/prime-practice-native](https://github.com/ImperatorPrime/prime-practice-native) — ⭐0 · ? · ← `MetroidPrimeModding/prime-practice-native` · Prime practice mod
 - · [henriquegemignani/prime-practice-native](https://github.com/henriquegemignani/prime-practice-native) — ⭐0 · ? · ← `MetroidPrimeModding/prime-practice-native` · Prime practice mod
 - · [alanswx/Apple-IIgs_MiSTer](https://github.com/alanswx/Apple-IIgs_MiSTer) — ⭐0 · ? · ← `MiSTer-devel/Apple-IIgs_MiSTer` · Apple IIgs core for the MiSTer
-- · [MiSTer-DB9/AcornElectron_MiSTer](https://github.com/MiSTer-DB9/AcornElectron_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/AcornElectron_MiSTer` · Acorn Electron port for MiSTer
+- 🆕 [MiSTer-DB9/AcornElectron_MiSTer](https://github.com/MiSTer-DB9/AcornElectron_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/AcornElectron_MiSTer` · Acorn Electron port for MiSTer
 - · [jackyangantelope/AcornElectron_MiSTer](https://github.com/jackyangantelope/AcornElectron_MiSTer) — ⭐0 · VHDL · ← `MiSTer-devel/AcornElectron_MiSTer` · Acorn Electron port for MiSTer
 - · [turri21/AcornElectron_Senhor](https://github.com/turri21/AcornElectron_Senhor) — ⭐0 · VHDL · ← `MiSTer-devel/AcornElectron_MiSTer` · Acorn Electron port for Senhor
-- · [MiSTer-unstable-nightlies/AcornElectron_MiSTer](https://github.com/MiSTer-unstable-nightlies/AcornElectron_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/AcornElectron_MiSTer` · Acorn Electron port for MiSTer
-- · [MiSTer-DB9/Arcade-TaitoF2_MiSTer](https://github.com/MiSTer-DB9/Arcade-TaitoF2_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-TaitoF2_MiSTer` · 
-- · [0skarzer0/Arcade-TaitoF2_MiSTer](https://github.com/0skarzer0/Arcade-TaitoF2_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-TaitoF2_MiSTer` · 
-- · [turri21/Arcade-TaitoF2_Senhor](https://github.com/turri21/Arcade-TaitoF2_Senhor) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-TaitoF2_MiSTer` · 
+- 🆕 [MiSTer-unstable-nightlies/AcornElectron_MiSTer](https://github.com/MiSTer-unstable-nightlies/AcornElectron_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/AcornElectron_MiSTer` · Acorn Electron port for MiSTer
+- 🆕 [MiSTer-DB9/Arcade-TaitoF2_MiSTer](https://github.com/MiSTer-DB9/Arcade-TaitoF2_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-TaitoF2_MiSTer` · 
+- 🆕 [0skarzer0/Arcade-TaitoF2_MiSTer](https://github.com/0skarzer0/Arcade-TaitoF2_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-TaitoF2_MiSTer` · 
+- 🆕 [turri21/Arcade-TaitoF2_Senhor](https://github.com/turri21/Arcade-TaitoF2_Senhor) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-TaitoF2_MiSTer` · 
 - · [kuzearcade/Arcade-IGSPGMPlus_MiSTer](https://github.com/kuzearcade/Arcade-IGSPGMPlus_MiSTer) — ⭐0 · ? · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master Plus MiSTer FPGA core
-- · [turri21/Arcade-IGSPGM_Senhor](https://github.com/turri21/Arcade-IGSPGM_Senhor) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master Senhor FPGA core
-- · [nekrondev/Arcade-IGSPGM_MiSTer](https://github.com/nekrondev/Arcade-IGSPGM_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master MiSTer FPGA core
-- · [MiSTer-DB9/Arcade-IGSPGM_MiSTer](https://github.com/MiSTer-DB9/Arcade-IGSPGM_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master MiSTer FPGA core
-- · [TheJesusFish/Arcade-IGSPGM_MiSTer](https://github.com/TheJesusFish/Arcade-IGSPGM_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master MiSTer FPGA core
+- 🆕 [turri21/Arcade-IGSPGM_Senhor](https://github.com/turri21/Arcade-IGSPGM_Senhor) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master Senhor FPGA core
+- 🆕 [nekrondev/Arcade-IGSPGM_MiSTer](https://github.com/nekrondev/Arcade-IGSPGM_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master MiSTer FPGA core
+- 🆕 [MiSTer-DB9/Arcade-IGSPGM_MiSTer](https://github.com/MiSTer-DB9/Arcade-IGSPGM_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master MiSTer FPGA core
+- 🆕 [TheJesusFish/Arcade-IGSPGM_MiSTer](https://github.com/TheJesusFish/Arcade-IGSPGM_MiSTer) — ⭐0 · C++ · ← `MiSTer-devel/Arcade-IGSPGM_MiSTer` · IGS PolyGame Master MiSTer FPGA core
 - 🆕 [Noksek2/imgui-gdi](https://github.com/Noksek2/imgui-gdi) — ⭐0 · C++ · ← `MickeyMeowMeowHouse/imgui-gdi` · Dear ImGui with Windows GDI Renderer
-- · [Veedus/T_TApe](https://github.com/Veedus/T_TApe) — ⭐0 · C++ · ← `MidTano/T_TApe` · T_TApe
+- 🆕 [Veedus/T_TApe](https://github.com/Veedus/T_TApe) — ⭐0 · C++ · ← `MidTano/T_TApe` · T_TApe
 - · [Irbis888/Multi-GPU-Render-DX12](https://github.com/Irbis888/Multi-GPU-Render-DX12) — ⭐0 · C++ · ← `Mikhanil/Multi-GPU-Render-DX12` · Here I'm working on a study related on reflections rendering with Multi-GPU system
 - · [ravilkooo/Multi-GPU-Render-DX12-Sky](https://github.com/ravilkooo/Multi-GPU-Render-DX12-Sky) — ⭐0 · ? · ← `Mikhanil/Multi-GPU-Render-DX12` · Multi GPU render with Sky atmosphere
 - · [Maria-Miroshnikova/MGPU-Motion-Blur](https://github.com/Maria-Miroshnikova/MGPU-Motion-Blur) — ⭐0 · C++ · ← `Mikhanil/Multi-GPU-Render-DX12` · 
@@ -4330,20 +4864,20 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [WhoLeb/Multi-GPU-Render-DX12](https://github.com/WhoLeb/Multi-GPU-Render-DX12) — ⭐0 · C++ · ← `Mikhanil/Multi-GPU-Render-DX12` · A fork for my masters' thesis on Particle Fluid Simulation for systems with a multi-GPU setup.
 - · [A-661/Multi-GPU-Render-DX12](https://github.com/A-661/Multi-GPU-Render-DX12) — ⭐0 · C++ · ← `Mikhanil/Multi-GPU-Render-DX12` · 
 - · [Zakgard/Multi-GPU-Render-DX12](https://github.com/Zakgard/Multi-GPU-Render-DX12) — ⭐0 · C++ · ← `Mikhanil/Multi-GPU-Render-DX12` · Multy GPU UI
-- · [ameegus/Universal-Walking-Simulator](https://github.com/ameegus/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · S1-S19 Fortnite Multiplayer
-- · [silverxd/Universal-Walking-Simulator](https://github.com/silverxd/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · S1-S19 Fortnite Multiplayer
-- · [RyanZuZi/Universal-Walking-Simulator](https://github.com/RyanZuZi/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · S1-S19 Fortnite Multiplayer
-- · [Jurij15/Universal-Walking-Simulator](https://github.com/Jurij15/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · 4-18.40 Fortnite Multiplayer
-- · [akos0511/Universal-Walking-Simulator](https://github.com/akos0511/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · 4-15.50 Fortnite Multiplayer
-- · [DatreRSX/Universal-Walking-Simulator](https://github.com/DatreRSX/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · Servidor Multijugador  de Fortnite S4-s10 ch1
-- · [uwu2025/Project-Reboot](https://github.com/uwu2025/Project-Reboot) — ⭐0 · C++ · ← `Milxnor/Project-Reboot` · S3-S19
-- · [aqua96/Project-Reboot](https://github.com/aqua96/Project-Reboot) — ⭐0 · C++ · ← `Milxnor/Project-Reboot` · S3-S19
+- 🆕 [ameegus/Universal-Walking-Simulator](https://github.com/ameegus/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · S1-S19 Fortnite Multiplayer
+- 🆕 [silverxd/Universal-Walking-Simulator](https://github.com/silverxd/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · S1-S19 Fortnite Multiplayer
+- 🆕 [RyanZuZi/Universal-Walking-Simulator](https://github.com/RyanZuZi/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · S1-S19 Fortnite Multiplayer
+- 🆕 [Jurij15/Universal-Walking-Simulator](https://github.com/Jurij15/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · 4-18.40 Fortnite Multiplayer
+- 🆕 [akos0511/Universal-Walking-Simulator](https://github.com/akos0511/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · 4-15.50 Fortnite Multiplayer
+- 🆕 [DatreRSX/Universal-Walking-Simulator](https://github.com/DatreRSX/Universal-Walking-Simulator) — ⭐0 · C++ · ← `Milxnor/Universal-Walking-Simulator` · Servidor Multijugador  de Fortnite S4-s10 ch1
+- 🆕 [uwu2025/Project-Reboot](https://github.com/uwu2025/Project-Reboot) — ⭐0 · C++ · ← `Milxnor/Project-Reboot` · S3-S19
+- 🆕 [aqua96/Project-Reboot](https://github.com/aqua96/Project-Reboot) — ⭐0 · C++ · ← `Milxnor/Project-Reboot` · S3-S19
 - · [silverxd/Project-Reboot](https://github.com/silverxd/Project-Reboot) — ⭐0 · ? · ← `Milxnor/Project-Reboot` · S3-S19
-- · [AlexDev404/Project-Reboot](https://github.com/AlexDev404/Project-Reboot) — ⭐0 · C++ · ← `Milxnor/Project-Reboot` · S3-S18
-- · [Jurij15/Project-Reboot](https://github.com/Jurij15/Project-Reboot) — ⭐0 · C++ · ← `Milxnor/Project-Reboot` · S3-S18
+- 🆕 [AlexDev404/Project-Reboot](https://github.com/AlexDev404/Project-Reboot) — ⭐0 · C++ · ← `Milxnor/Project-Reboot` · S3-S18
+- 🆕 [Jurij15/Project-Reboot](https://github.com/Jurij15/Project-Reboot) — ⭐0 · C++ · ← `Milxnor/Project-Reboot` · S3-S18
 - · [ChachizR/scopes_plusplus](https://github.com/ChachizR/scopes_plusplus) — ⭐0 · ? · ← `MindStudioOfficial/scopes_plusplus` · Realitme waveform vectorscopes video analyzer - Linux PORT
 - 🆕 [marklove5102/CS2-Internal-Cheat](https://github.com/marklove5102/CS2-Internal-Cheat) — ⭐0 · C++ · ← `MitilcC/CS2-Internal-Cheat` · Free and open-source internal cheat for CS2, written in C++, working on Windows
-- · [yiixianx-ux/mcgg](https://github.com/yiixianx-ux/mcgg) — ⭐0 · C# · ← `Miyan-Mei/MagicChessGoGo` · A high-performance native modding library for Magic Chess: Go Go, written in C++26 and built with th
+- 🆕 [yiixianx-ux/mcgg](https://github.com/yiixianx-ux/mcgg) — ⭐0 · C# · ← `Miyan-Mei/MagicChessGoGo` · A high-performance native modding library for Magic Chess: Go Go, written in C++26 and built with th
 - 🆕 [Superoldman96/apex_dma_kvm_pub](https://github.com/Superoldman96/apex_dma_kvm_pub) — ⭐0 · C++ · ← `MisterY52/apex_dma_kvm_pub` · Apex Legends QEMU/KVM hack
 - · [AmatoGiulio/apex_dma_kvm_pub](https://github.com/AmatoGiulio/apex_dma_kvm_pub) — ⭐0 · ? · ← `MisterY52/apex_dma_kvm_pub` · Apex Legends QEMU/KVM hack
 - 🆕 [storypanda/dma_me](https://github.com/storypanda/dma_me) — ⭐0 · C++ · ← `MisterY52/apex_dma_kvm_pub` · Apex Legends QEMU/KVM hack
@@ -4361,17 +4895,17 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [RickIsNotMyRealName/apex_dma_kvm_pub](https://github.com/RickIsNotMyRealName/apex_dma_kvm_pub) — ⭐0 · C++ · ← `MisterY52/apex_dma_kvm_pub` · Apex Legends QEMU/KVM hack
 - 🆕 [GamesRelated/apex_dma_kvm_pub](https://github.com/GamesRelated/apex_dma_kvm_pub) — ⭐0 · C++ · ← `MisterY52/apex_dma_kvm_pub` · Apex Legends QEMU/KVM hack
 - 🆕 [CrackerCat/apex_dma_kvm_pub](https://github.com/CrackerCat/apex_dma_kvm_pub) — ⭐0 · C++ · ← `MisterY52/apex_dma_kvm_pub` · Apex Legends QEMU/KVM hack
-- · [FlixEarth/xap-client](https://github.com/FlixEarth/xap-client) — ⭐0 · C++ · ← `Moepu/xap-client` · what if T_Tape and grinder had a child?
-- · [outl4wz/xap-client](https://github.com/outl4wz/xap-client) — ⭐0 · C++ · ← `Moepu/xap-client` · what if T_Tape and grinder had a child?
-- · [rummer999/xap-client](https://github.com/rummer999/xap-client) — ⭐0 · C++ · ← `Moepu/xap-client` · what if T_Tape and grinder had a child?
+- 🆕 [FlixEarth/xap-client](https://github.com/FlixEarth/xap-client) — ⭐0 · C++ · ← `Moepu/xap-client` · what if T_Tape and grinder had a child?
+- 🆕 [outl4wz/xap-client](https://github.com/outl4wz/xap-client) — ⭐0 · C++ · ← `Moepu/xap-client` · what if T_Tape and grinder had a child?
+- 🆕 [rummer999/xap-client](https://github.com/rummer999/xap-client) — ⭐0 · C++ · ← `Moepu/xap-client` · what if T_Tape and grinder had a child?
 - · [zanker35/CSMoE](https://github.com/zanker35/CSMoE) — ⭐0 · ? · ← `MoeMod/CSMoE` · ONLINE UPDATES ONLY
-- · [HLSources/CSMoE](https://github.com/HLSources/CSMoE) — ⭐0 · C++ · ← `MoeMod/CSMoE` · Counter-Strike mod based on Xash3D for Win32/UWP/macOS/iOS/Android/Linux
-- · [Adnan1091/CSMoE](https://github.com/Adnan1091/CSMoE) — ⭐0 · C++ · ← `MoeMod/CSMoE` · Counter-Strike mod based on Xash3D for Win32/UWP/macOS/iOS/Android/Linux
-- · [AnticOwl/MEC-Cinematic-Tool](https://github.com/AnticOwl/MEC-Cinematic-Tool) — ⭐0 · C · ← `Moltisnis/MEC-Cinematic-Tool` · Mirror's Edge Cinematic Tool
+- 🆕 [HLSources/CSMoE](https://github.com/HLSources/CSMoE) — ⭐0 · C++ · ← `MoeMod/CSMoE` · Counter-Strike mod based on Xash3D for Win32/UWP/macOS/iOS/Android/Linux
+- 🆕 [Adnan1091/CSMoE](https://github.com/Adnan1091/CSMoE) — ⭐0 · C++ · ← `MoeMod/CSMoE` · Counter-Strike mod based on Xash3D for Win32/UWP/macOS/iOS/Android/Linux
+- 🆕 [AnticOwl/MEC-Cinematic-Tool](https://github.com/AnticOwl/MEC-Cinematic-Tool) — ⭐0 · C · ← `Moltisnis/MEC-Cinematic-Tool` · Mirror's Edge Cinematic Tool
 - · [StarlingCityDevelopment/mnr_fuel](https://github.com/StarlingCityDevelopment/mnr_fuel) — ⭐0 · Lua · ← `Monarch-Devs/mnr_fuel` · 
-- · [Raphalsk050/SimpleEngine](https://github.com/Raphalsk050/SimpleEngine) — ⭐0 · C++ · ← `Monster-Engine-Team/Monster-Engine` · 
-- · [samuelvenable/Magma-Engine](https://github.com/samuelvenable/Magma-Engine) — ⭐0 · C++ · ← `Mori-TM/Magma-Engine` · A Game Engine written by Moritz Gooth using c/c++ and vulkan.
-- · [WaifuLover69ii/zap-client6969](https://github.com/WaifuLover69ii/zap-client6969) — ⭐0 · C++ · ← `Gerosity/zap-client` · cfg
+- 🆕 [Raphalsk050/SimpleEngine](https://github.com/Raphalsk050/SimpleEngine) — ⭐0 · C++ · ← `Monster-Engine-Team/Monster-Engine` · 
+- 🆕 [samuelvenable/Magma-Engine](https://github.com/samuelvenable/Magma-Engine) — ⭐0 · C++ · ← `Mori-TM/Magma-Engine` · A Game Engine written by Moritz Gooth using c/c++ and vulkan.
+- 🆕 [WaifuLover69ii/zap-client6969](https://github.com/WaifuLover69ii/zap-client6969) — ⭐0 · C++ · ← `Gerosity/zap-client` · cfg
 - · [jahsehkun/zap-client](https://github.com/jahsehkun/zap-client) — ⭐0 · C++ · ← `Gerosity/zap-client` · what if xap-client was a little bit better? [Apex Legends External Cheat] [Linux]
 - 🆕 [k4ss1/zap-client](https://github.com/k4ss1/zap-client) — ⭐0 · C++ · ← `Gerosity/zap-client` · what if xap-client was a little bit better? [Apex Legends External Cheat] [Linux]
 - 🆕 [FaZe337/zap-client2](https://github.com/FaZe337/zap-client2) — ⭐0 · C++ · ← `Gerosity/zap-client` · what if xap-client was a little bit better? [Apex Legends External Cheat] [Linux]
@@ -4382,62 +4916,62 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Bas1COP/zap-client](https://github.com/Bas1COP/zap-client) — ⭐0 · C++ · ← `Gerosity/zap-client` · what if xap-client was a little bit better?
 - · [mbms0/Comet](https://github.com/mbms0/Comet) — ⭐0 · C++ · ← `MrCHB1/Comet` · 
 - · [kiptunor/Comet](https://github.com/kiptunor/Comet) — ⭐0 · ? · ← `MrCHB1/Comet` · Commet but using xmake instead of cmake
-- · [OKBranflakes/iComet](https://github.com/OKBranflakes/iComet) — ⭐0 · C++ · ← `MrCHB1/Comet` · Comet by MrCHB1, ported to macOS
+- 🆕 [OKBranflakes/iComet](https://github.com/OKBranflakes/iComet) — ⭐0 · C++ · ← `MrCHB1/Comet` · Comet by MrCHB1, ported to macOS
 - · [TimeTravelerFromNow/gs_examples_sky_cgltf](https://github.com/TimeTravelerFromNow/gs_examples_sky_cgltf) — ⭐0 · C · ← `MrFrenik/gs_examples` · New examples for sky spheres and advanced cgltf usage
 - · [sarvex/gs_examples](https://github.com/sarvex/gs_examples) — ⭐0 · ? · ← `MrFrenik/gs_examples` · 
-- · [Samdal/gs_examples](https://github.com/Samdal/gs_examples) — ⭐0 · C · ← `MrFrenik/gs_examples` · 
-- · [SushilRagoonath/gs_examples](https://github.com/SushilRagoonath/gs_examples) — ⭐0 · C · ← `MrFrenik/gs_examples` · 
+- 🆕 [Samdal/gs_examples](https://github.com/Samdal/gs_examples) — ⭐0 · C · ← `MrFrenik/gs_examples` · 
+- 🆕 [SushilRagoonath/gs_examples](https://github.com/SushilRagoonath/gs_examples) — ⭐0 · C · ← `MrFrenik/gs_examples` · 
 - · [psyGamer/smo-lunakit](https://github.com/psyGamer/smo-lunakit) — ⭐0 · ? · ← `MrKatzenGaming/smo-lunakit` · An ImGui based SMO development tool
 - · [Criminals-Paradise-RP/boii-loadscreen](https://github.com/Criminals-Paradise-RP/boii-loadscreen) — ⭐0 · HTML · ← `MrKaysDev/boii-loadscreen-alpha` · FiveM - Loading Screen: ALPHA
 - · [AbstractBunnyy/boii-pausemenu-alpha](https://github.com/AbstractBunnyy/boii-pausemenu-alpha) — ⭐0 · CSS · ← `MrKaysDev/boii-pausemenu-alpha` · FiveM - Pause Menu: ALPHA
 - · [Criminals-Paradise-RP/boii-pausemenu](https://github.com/Criminals-Paradise-RP/boii-pausemenu) — ⭐0 · HTML · ← `MrKaysDev/boii-pausemenu-alpha` · FiveM - Pause Menu: ALPHA
 - · [TitanicDimix/XposedNHook](https://github.com/TitanicDimix/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
-- · [Crewcutbro/XposedNHook](https://github.com/Crewcutbro/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
-- · [CrackerCat/XposedNHook](https://github.com/CrackerCat/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
-- · [xiaotujinbnb/XposedNHook](https://github.com/xiaotujinbnb/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
-- · [Familyye/XposedNHook](https://github.com/Familyye/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
-- · [LoveDoLove-Forked-Projects/XposedNHook](https://github.com/LoveDoLove-Forked-Projects/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
-- · [Superoldman96/CS2_DMA_Extrnal](https://github.com/Superoldman96/CS2_DMA_Extrnal) — ⭐0 · C++ · ← `Mzzzj/CS2_DMA_Extrnal` · 基于 CS2_Extrnal 的DMA版
+- 🆕 [Crewcutbro/XposedNHook](https://github.com/Crewcutbro/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
+- 🆕 [CrackerCat/XposedNHook](https://github.com/CrackerCat/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
+- 🆕 [xiaotujinbnb/XposedNHook](https://github.com/xiaotujinbnb/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
+- 🆕 [Familyye/XposedNHook](https://github.com/Familyye/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
+- 🆕 [LoveDoLove-Forked-Projects/XposedNHook](https://github.com/LoveDoLove-Forked-Projects/XposedNHook) — ⭐0 · C++ · ← `Mrack/XposedNHook` · Xposed免root注入so方案, 支持android各个版本
+- 🆕 [Superoldman96/CS2_DMA_Extrnal](https://github.com/Superoldman96/CS2_DMA_Extrnal) — ⭐0 · C++ · ← `Mzzzj/CS2_DMA_Extrnal` · 基于 CS2_Extrnal 的DMA版
 - · [CowBoyKeno/ND_MDT](https://github.com/CowBoyKeno/ND_MDT) — ⭐0 · Lua · ← `ND-Framework/ND_MDT` · MDT for ND Core
 - · [Sytrookie/ND_MDT](https://github.com/Sytrookie/ND_MDT) — ⭐0 · Lua · ← `ND-Framework/ND_MDT` · MDT for ND Core
 - · [realneonium/ND_Core](https://github.com/realneonium/ND_Core) — ⭐0 · ? · ← `ND-Framework/ND_Core` · 
 - · [Willow-6855/ND_Core](https://github.com/Willow-6855/ND_Core) — ⭐0 · Lua · ← `ND-Framework/ND_Core` · ND Framework core
 - · [Dark3581/ND_Core](https://github.com/Dark3581/ND_Core) — ⭐0 · ? · ← `ND-Framework/ND_Core` · ND Framework repository
 - · [BaziForYou/ND_Framework](https://github.com/BaziForYou/ND_Framework) — ⭐0 · Lua · ← `ND-Framework/ND_Core` · ND Framework repository
-- · [Berbestean/GAMESNEEZE](https://github.com/Berbestean/GAMESNEEZE) — ⭐0 · C++ · ← `NOEASYv2/GAMESNEEZE` · skeet.cc paste ;)
+- 🆕 [Berbestean/GAMESNEEZE](https://github.com/Berbestean/GAMESNEEZE) — ⭐0 · C++ · ← `NOEASYv2/GAMESNEEZE` · skeet.cc paste ;)
 - · [Brycelei/OpenGLRenderer](https://github.com/Brycelei/OpenGLRenderer) — ⭐0 · C++ · ← `NOTSEABASS/OpenGLRenderer` · A Tiny renderer based on OpenGL and ImGui
 - · [oahc09/OpenGLRenderer](https://github.com/oahc09/OpenGLRenderer) — ⭐0 · C++ · ← `NOTSEABASS/OpenGLRenderer` · A Tiny renderer based on OpenGL and ImGui
-- · [13Z0/NBlood](https://github.com/13Z0/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [SavantEnvs/nblood](https://github.com/SavantEnvs/nblood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [13Z0/NBlood](https://github.com/13Z0/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [SavantEnvs/nblood](https://github.com/SavantEnvs/nblood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
 - · [missingno7/NBlood](https://github.com/missingno7/NBlood) — ⭐0 · ? · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [ranitado/rednukem-split-screen](https://github.com/ranitado/rednukem-split-screen) — ⭐0 · C++ · ← `NBlood/NBlood` · Rednukem fork adding local split-screen multiplayer support for Duke Nukem 64.
-- · [seanconnor10/NBlood-HUD-Mod](https://github.com/seanconnor10/NBlood-HUD-Mod) — ⭐0 · C++ · ← `NBlood/NBlood` · Small modification to NBlood show ammunition count on smaller hud as well
-- · [aidinzolghadr/NBlood](https://github.com/aidinzolghadr/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [STR779/NBlood7](https://github.com/STR779/NBlood7) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [voidhead/NBlood](https://github.com/voidhead/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [Popsoap/NBlood](https://github.com/Popsoap/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [ranitado/rednukem-split-screen](https://github.com/ranitado/rednukem-split-screen) — ⭐0 · C++ · ← `NBlood/NBlood` · Rednukem fork adding local split-screen multiplayer support for Duke Nukem 64.
+- 🆕 [seanconnor10/NBlood-HUD-Mod](https://github.com/seanconnor10/NBlood-HUD-Mod) — ⭐0 · C++ · ← `NBlood/NBlood` · Small modification to NBlood show ammunition count on smaller hud as well
+- 🆕 [aidinzolghadr/NBlood](https://github.com/aidinzolghadr/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [STR779/NBlood7](https://github.com/STR779/NBlood7) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [voidhead/NBlood](https://github.com/voidhead/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [Popsoap/NBlood](https://github.com/Popsoap/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
 - · [emileb/NBlood](https://github.com/emileb/NBlood) — ⭐0 · ? · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [tmyqlfpir/NBlood](https://github.com/tmyqlfpir/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [jopadan/NBlood](https://github.com/jopadan/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [LLCoolDave/NBloodAP](https://github.com/LLCoolDave/NBloodAP) — ⭐0 · C++ · ← `NBlood/NBlood` · Archipelago support for build engine games for NBlood
-- · [BreakinBenny/NBlood](https://github.com/BreakinBenny/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [ShadF0x/NBlood](https://github.com/ShadF0x/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [tmyqlfpir/NBlood](https://github.com/tmyqlfpir/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [jopadan/NBlood](https://github.com/jopadan/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [LLCoolDave/NBloodAP](https://github.com/LLCoolDave/NBloodAP) — ⭐0 · C++ · ← `NBlood/NBlood` · Archipelago support for build engine games for NBlood
+- 🆕 [BreakinBenny/NBlood](https://github.com/BreakinBenny/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [ShadF0x/NBlood](https://github.com/ShadF0x/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
 - · [shonker/NBlood](https://github.com/shonker/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
 - · [plrguez/NBlood](https://github.com/plrguez/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [Quake-Backup/NBlood](https://github.com/Quake-Backup/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [Quake-Backup/NBlood](https://github.com/Quake-Backup/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
 - · [zZeck/NBlood](https://github.com/zZeck/NBlood) — ⭐0 · ? · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [Hexensuelze/NBlood](https://github.com/Hexensuelze/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [trebla64/NBlood](https://github.com/trebla64/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [BeWorld2018/NBlood](https://github.com/BeWorld2018/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [kwellwood/NBlood](https://github.com/kwellwood/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [Exarkuniv/NBlood](https://github.com/Exarkuniv/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [littletijn/NBlood](https://github.com/littletijn/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
-- · [fhomolka/NBlood](https://github.com/fhomolka/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [Hexensuelze/NBlood](https://github.com/Hexensuelze/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [trebla64/NBlood](https://github.com/trebla64/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [BeWorld2018/NBlood](https://github.com/BeWorld2018/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [kwellwood/NBlood](https://github.com/kwellwood/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [Exarkuniv/NBlood](https://github.com/Exarkuniv/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [littletijn/NBlood](https://github.com/littletijn/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
+- 🆕 [fhomolka/NBlood](https://github.com/fhomolka/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (
 - · [hvownij/NBlood](https://github.com/hvownij/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Blood port based on EDuke32
-- · [ValSeverin/NBlood](https://github.com/ValSeverin/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Blood port based on EDuke32
-- · [BSzili/NBlood](https://github.com/BSzili/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Blood port based on EDuke32
+- 🆕 [ValSeverin/NBlood](https://github.com/ValSeverin/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Blood port based on EDuke32
+- 🆕 [BSzili/NBlood](https://github.com/BSzili/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Blood port based on EDuke32
 - · [alexey-lysiuk/NBlood](https://github.com/alexey-lysiuk/NBlood) — ⭐0 · C++ · ← `NBlood/NBlood` · Blood port based on EDuke32
-- · [Alextanker/Minecraft-DX12-Hook](https://github.com/Alextanker/Minecraft-DX12-Hook) — ⭐0 · C++ · ← `NRGJobro/Minecraft-DX12-Hook` · 
+- 🆕 [Alextanker/Minecraft-DX12-Hook](https://github.com/Alextanker/Minecraft-DX12-Hook) — ⭐0 · C++ · ← `NRGJobro/Minecraft-DX12-Hook` · 
 - · [dbarkar/OMM-Samples](https://github.com/dbarkar/OMM-Samples) — ⭐0 · ? · ← `NVIDIA-RTX/OMM-Samples` · Samples repository for the Opacity MicroMap SDK
 - · [andrewwhitecdw/ovui](https://github.com/andrewwhitecdw/ovui) — ⭐0 · ? · ← `NVIDIA-Omniverse/ovui` · The standalone distribution of NVIDIA Omniverse's omni.ui UI framework, extracted to run independent
 - · [adlt3ch/Streamline_Sample](https://github.com/adlt3ch/Streamline_Sample) — ⭐0 · C++ · ← `NVIDIA-RTX/Streamline_Sample` · 
@@ -4446,71 +4980,71 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [pprabhu78/Streamline_Sample](https://github.com/pprabhu78/Streamline_Sample) — ⭐0 · C++ · ← `NVIDIA-RTX/Streamline_Sample` · Streamline_Sample (fork with patches)
 - · [shadowplay530/Streamline_Sample](https://github.com/shadowplay530/Streamline_Sample) — ⭐0 · C++ · ← `NVIDIA-RTX/Streamline_Sample` · 
 - · [hiroki-tyffon/Streamline_Sample](https://github.com/hiroki-tyffon/Streamline_Sample) — ⭐0 · ? · ← `NVIDIA-RTX/Streamline_Sample` · 
-- · [haikusw/CGSInternal](https://github.com/haikusw/CGSInternal) — ⭐0 · C · ← `NUIKit/CGSInternal` · A collection of private CoreGraphics routines.
+- 🆕 [haikusw/CGSInternal](https://github.com/haikusw/CGSInternal) — ⭐0 · C · ← `NUIKit/CGSInternal` · A collection of private CoreGraphics routines.
 - · [sultim-t-nv/rtx-remix-minecraft](https://github.com/sultim-t-nv/rtx-remix-minecraft) — ⭐0 · ? · ← `NVIDIAGameWorks/rtx-remix-minecraft` · Path-traced Minecraft Java 1.21.1 through NVIDIA RTX Remix: a Fabric mod (beta)
 - · [sambvfx/rtx-remix-minecraft](https://github.com/sambvfx/rtx-remix-minecraft) — ⭐0 · ? · ← `NVIDIAGameWorks/rtx-remix-minecraft` · Path-traced Minecraft Java 1.21.1 through NVIDIA RTX Remix: a Fabric mod (beta)
 - · [JimmyfaQwQ/rtx-remix-minecraft](https://github.com/JimmyfaQwQ/rtx-remix-minecraft) — ⭐0 · ? · ← `NVIDIAGameWorks/rtx-remix-minecraft` · Path-traced Minecraft Java 1.21.1 through NVIDIA RTX Remix: a Fabric mod (beta)
 - · [SamitMohnot/rtx-remix-minecraft](https://github.com/SamitMohnot/rtx-remix-minecraft) — ⭐0 · ? · ← `NVIDIAGameWorks/rtx-remix-minecraft` · Path-traced Minecraft Java 1.21.1 through NVIDIA RTX Remix: a Fabric mod (beta)
 - · [Mango67sigma/rtx-remix-minecraft-26.3](https://github.com/Mango67sigma/rtx-remix-minecraft-26.3) — ⭐0 · Java · ← `NVIDIAGameWorks/rtx-remix-minecraft` · rtx minecraft 26.3 port
 - · [NTS-Official/rtx-remix-minecraft](https://github.com/NTS-Official/rtx-remix-minecraft) — ⭐0 · Java · ← `NVIDIAGameWorks/rtx-remix-minecraft` · [Port plan is delayed infinitely now.] Path-traced Minecraft Java 1.21.1 through NVIDIA RTX Remix: a
-- · [HenryMa96/Blast](https://github.com/HenryMa96/Blast) — ⭐0 · C++ · ← `NVIDIAGameWorks/Blast` · A modular destruction SDK designed for performance and flexibility, replacing APEX destruction
-- · [Scr3amer/Blast](https://github.com/Scr3amer/Blast) — ⭐0 · C++ · ← `NVIDIAGameWorks/Blast` · A modular destruction SDK designed for performance and flexibility, replacing APEX destruction
-- · [tjaminteractive/Blast](https://github.com/tjaminteractive/Blast) — ⭐0 · C++ · ← `NVIDIAGameWorks/Blast` · A modular destruction SDK designed for performance and flexibility, replacing APEX destruction
+- 🆕 [HenryMa96/Blast](https://github.com/HenryMa96/Blast) — ⭐0 · C++ · ← `NVIDIAGameWorks/Blast` · A modular destruction SDK designed for performance and flexibility, replacing APEX destruction
+- 🆕 [Scr3amer/Blast](https://github.com/Scr3amer/Blast) — ⭐0 · C++ · ← `NVIDIAGameWorks/Blast` · A modular destruction SDK designed for performance and flexibility, replacing APEX destruction
+- 🆕 [tjaminteractive/Blast](https://github.com/tjaminteractive/Blast) — ⭐0 · C++ · ← `NVIDIAGameWorks/Blast` · A modular destruction SDK designed for performance and flexibility, replacing APEX destruction
 - · [lgzy/Blast](https://github.com/lgzy/Blast) — ⭐0 · ? · ← `NVIDIAGameWorks/Blast` · A modular destruction SDK designed for performance and flexibility, replacing APEX destruction
-- · [kXborg/NVIDIAImageScaling](https://github.com/kXborg/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · NVIDIA Image Scaling SDK
-- · [clayne/NVIDIAImageScaling](https://github.com/clayne/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · NVIDIA Image Scaling SDK
-- · [AbdulShabazz/NVIDIAImageScaling-UnrealLinux-OS](https://github.com/AbdulShabazz/NVIDIAImageScaling-UnrealLinux-OS) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · UnrealLinuxOS Compatible DLSS Driver
-- · [dougkusanagi/NVIDIAImageScaling](https://github.com/dougkusanagi/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · 
-- · [AlphaDelta9/NVIDIAImageScaling](https://github.com/AlphaDelta9/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · 
-- · [jciehl/NVIDIAImageScaling](https://github.com/jciehl/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · 
+- 🆕 [kXborg/NVIDIAImageScaling](https://github.com/kXborg/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · NVIDIA Image Scaling SDK
+- 🆕 [clayne/NVIDIAImageScaling](https://github.com/clayne/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · NVIDIA Image Scaling SDK
+- 🆕 [AbdulShabazz/NVIDIAImageScaling-UnrealLinux-OS](https://github.com/AbdulShabazz/NVIDIAImageScaling-UnrealLinux-OS) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · UnrealLinuxOS Compatible DLSS Driver
+- 🆕 [dougkusanagi/NVIDIAImageScaling](https://github.com/dougkusanagi/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · 
+- 🆕 [AlphaDelta9/NVIDIAImageScaling](https://github.com/AlphaDelta9/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · 
+- 🆕 [jciehl/NVIDIAImageScaling](https://github.com/jciehl/NVIDIAImageScaling) — ⭐0 · C · ← `NVIDIAGameWorks/NVIDIAImageScaling` · 
 - · [Rudy-GOGOGO/MMFleX](https://github.com/Rudy-GOGOGO/MMFleX) — ⭐0 · C++ · ← `NVIDIAGameWorks/FleX` · miemies' flex proj
 - · [Arxip9522/FleX](https://github.com/Arxip9522/FleX) — ⭐0 · ? · ← `NVIDIAGameWorks/FleX` · 
 - · [HuazyYang/FleX](https://github.com/HuazyYang/FleX) — ⭐0 · ? · ← `NVIDIAGameWorks/FleX` · 
 - · [RyuShige/FleX](https://github.com/RyuShige/FleX) — ⭐0 · C++ · ← `NVIDIAGameWorks/FleX` · 
 - · [mimetikxs/FleX](https://github.com/mimetikxs/FleX) — ⭐0 · C++ · ← `NVIDIAGameWorks/FleX` · 
 - · [windofxy/dxvk-remix-acz](https://github.com/windofxy/dxvk-remix-acz) — ⭐0 · ? · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [Naeluk/dxvk-remix](https://github.com/Naeluk/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [weter11/dxvk-remix](https://github.com/weter11/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [automata-rtx/dxvk-remix](https://github.com/automata-rtx/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · Fork of RTX Remix runtime’s main branch for direct context access for Claude Code.
-- · [ALIENQuake/dxvk-remix](https://github.com/ALIENQuake/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [Naeluk/dxvk-remix](https://github.com/Naeluk/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [weter11/dxvk-remix](https://github.com/weter11/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [automata-rtx/dxvk-remix](https://github.com/automata-rtx/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · Fork of RTX Remix runtime’s main branch for direct context access for Claude Code.
+- 🆕 [ALIENQuake/dxvk-remix](https://github.com/ALIENQuake/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
 - · [Trass3r/dxvk-remix](https://github.com/Trass3r/dxvk-remix) — ⭐0 · ? · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [BRAGme/dxvk-remix](https://github.com/BRAGme/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [BinqAdams/dxvk-remix](https://github.com/BinqAdams/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [jvepsalainen-nv/dxvk-remix](https://github.com/jvepsalainen-nv/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [Frissers/dxvk-remix-shader-support](https://github.com/Frissers/dxvk-remix-shader-support) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [whisperglen/dxvk-remix](https://github.com/whisperglen/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [draw-call/dxvk-remix](https://github.com/draw-call/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [KingVulpes/dxvk-remix](https://github.com/KingVulpes/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [ZenorDM/dxvk-remix-mhfz](https://github.com/ZenorDM/dxvk-remix-mhfz) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [NightSightProductions/dxvk-remix](https://github.com/NightSightProductions/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [BRAGme/dxvk-remix](https://github.com/BRAGme/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [BinqAdams/dxvk-remix](https://github.com/BinqAdams/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [jvepsalainen-nv/dxvk-remix](https://github.com/jvepsalainen-nv/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [Frissers/dxvk-remix-shader-support](https://github.com/Frissers/dxvk-remix-shader-support) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [whisperglen/dxvk-remix](https://github.com/whisperglen/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [draw-call/dxvk-remix](https://github.com/draw-call/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [KingVulpes/dxvk-remix](https://github.com/KingVulpes/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [ZenorDM/dxvk-remix-mhfz](https://github.com/ZenorDM/dxvk-remix-mhfz) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [NightSightProductions/dxvk-remix](https://github.com/NightSightProductions/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
 - · [Strelok111/dxvk-remix](https://github.com/Strelok111/dxvk-remix) — ⭐0 · ? · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [skurtyyskirts/dxvk-remix](https://github.com/skurtyyskirts/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [Hengle/dxvk-remix](https://github.com/Hengle/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [sultim-t-nv/dxvk-remix](https://github.com/sultim-t-nv/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [skurtyyskirts/dxvk-remix](https://github.com/skurtyyskirts/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [Hengle/dxvk-remix](https://github.com/Hengle/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [sultim-t-nv/dxvk-remix](https://github.com/sultim-t-nv/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
 - · [NaT-Ta27/dxvk-remix](https://github.com/NaT-Ta27/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [Xenthio/dxvk-remix](https://github.com/Xenthio/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [Xenthio/dxvk-remix](https://github.com/Xenthio/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
 - · [mmdanggg2/dxvk-remix](https://github.com/mmdanggg2/dxvk-remix) — ⭐0 · ? · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [KingDavidW/dxvk-remix](https://github.com/KingDavidW/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [KingDavidW/dxvk-remix](https://github.com/KingDavidW/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
 - · [pixelcluster/nv-dxvk-remix](https://github.com/pixelcluster/nv-dxvk-remix) — ⭐0 · ? · ← `NVIDIAGameWorks/dxvk-remix` · Fork of RTX Remix's DXVK fork
-- · [Hakry/dxvk-remix](https://github.com/Hakry/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [ColdBomb1/dxvk-remix-ffxi](https://github.com/ColdBomb1/dxvk-remix-ffxi) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · ffxi specific changes
-- · [sortifal/dxvk-remix](https://github.com/sortifal/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [Speedwagen/Arx-DXVK-Remix](https://github.com/Speedwagen/Arx-DXVK-Remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [BlueAmulet/dxvk-remix](https://github.com/BlueAmulet/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [anchorlightforge/dxvk-remix](https://github.com/anchorlightforge/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [leoleotte/dxvk-remix](https://github.com/leoleotte/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [dkollmann/dxvk-remix](https://github.com/dkollmann/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [rfuzzo/dxvk-remix](https://github.com/rfuzzo/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [apanteleev/dxvk-remix](https://github.com/apanteleev/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [langyo/dxvk-remix](https://github.com/langyo/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
-- · [ByzantineEmpress/EnigmaFix](https://github.com/ByzantineEmpress/EnigmaFix) — ⭐0 · C++ · ← `Naitrate/EnigmaFix` · A mod that aims to improve several aspects of the PC versions for games in the Death end re;Quest se
+- 🆕 [Hakry/dxvk-remix](https://github.com/Hakry/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [ColdBomb1/dxvk-remix-ffxi](https://github.com/ColdBomb1/dxvk-remix-ffxi) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · ffxi specific changes
+- 🆕 [sortifal/dxvk-remix](https://github.com/sortifal/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [Speedwagen/Arx-DXVK-Remix](https://github.com/Speedwagen/Arx-DXVK-Remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [BlueAmulet/dxvk-remix](https://github.com/BlueAmulet/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [anchorlightforge/dxvk-remix](https://github.com/anchorlightforge/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [leoleotte/dxvk-remix](https://github.com/leoleotte/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [dkollmann/dxvk-remix](https://github.com/dkollmann/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [rfuzzo/dxvk-remix](https://github.com/rfuzzo/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [apanteleev/dxvk-remix](https://github.com/apanteleev/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [langyo/dxvk-remix](https://github.com/langyo/dxvk-remix) — ⭐0 · C++ · ← `NVIDIAGameWorks/dxvk-remix` · 
+- 🆕 [ByzantineEmpress/EnigmaFix](https://github.com/ByzantineEmpress/EnigmaFix) — ⭐0 · C++ · ← `Naitrate/EnigmaFix` · A mod that aims to improve several aspects of the PC versions for games in the Death end re;Quest se
 - · [shonker/Apex-Mizu-Base](https://github.com/shonker/Apex-Mizu-Base) — ⭐0 · C++ · ← `NaiJii/Apex-Mizu-Base` · Mizu - Internal Apex Legends Base
 - · [not-JASH/ACUFixes](https://github.com/not-JASH/ACUFixes) — ⭐0 · ? · ← `NameTaken3125/ACUFixes` · Addon/fixes for Assassin's Creed Unity 1.5.0
-- · [CrouseSC/Dorobot](https://github.com/CrouseSC/Dorobot) — ⭐0 · C · ← `Nanomachinesson/Dorobot` · 
-- · [ianprime0509/Touhou-Danmakufu-ph3sz](https://github.com/ianprime0509/Touhou-Danmakufu-ph3sz) — ⭐0 · C++ · ← `Natashi/Touhou-Danmakufu-ph3sx-2` · Fork of Touhou Danmakufu ph3sx built with Zig
-- · [Conarnar/Touhou-Danmakufu-ph3sy](https://github.com/Conarnar/Touhou-Danmakufu-ph3sy) — ⭐0 · C++ · ← `Natashi/Touhou-Danmakufu-ph3sx-2` · Natashi please accept my pull request
-- · [Kevinmonitor/Touhou-Danmakufu-ph3sx-dreamlo](https://github.com/Kevinmonitor/Touhou-Danmakufu-ph3sx-dreamlo) — ⭐0 · C++ · ← `Natashi/Touhou-Danmakufu-ph3sx-2` · Danmakufu ph3sx fork for various Kevin-specific features such as networking (using SFML). Made for T
-- · [Mugenri/Touhou-Danmakufu-ph3sx-2](https://github.com/Mugenri/Touhou-Danmakufu-ph3sx-2) — ⭐0 · C++ · ← `Natashi/Touhou-Danmakufu-ph3sx-2` · A modification of Touhou Danmakufu ph3 geared towards optimization and more advanced features.
+- 🆕 [CrouseSC/Dorobot](https://github.com/CrouseSC/Dorobot) — ⭐0 · C · ← `Nanomachinesson/Dorobot` · 
+- 🆕 [ianprime0509/Touhou-Danmakufu-ph3sz](https://github.com/ianprime0509/Touhou-Danmakufu-ph3sz) — ⭐0 · C++ · ← `Natashi/Touhou-Danmakufu-ph3sx-2` · Fork of Touhou Danmakufu ph3sx built with Zig
+- 🆕 [Conarnar/Touhou-Danmakufu-ph3sy](https://github.com/Conarnar/Touhou-Danmakufu-ph3sy) — ⭐0 · C++ · ← `Natashi/Touhou-Danmakufu-ph3sx-2` · Natashi please accept my pull request
+- 🆕 [Kevinmonitor/Touhou-Danmakufu-ph3sx-dreamlo](https://github.com/Kevinmonitor/Touhou-Danmakufu-ph3sx-dreamlo) — ⭐0 · C++ · ← `Natashi/Touhou-Danmakufu-ph3sx-2` · Danmakufu ph3sx fork for various Kevin-specific features such as networking (using SFML). Made for T
+- 🆕 [Mugenri/Touhou-Danmakufu-ph3sx-2](https://github.com/Mugenri/Touhou-Danmakufu-ph3sx-2) — ⭐0 · C++ · ← `Natashi/Touhou-Danmakufu-ph3sx-2` · A modification of Touhou Danmakufu ph3 geared towards optimization and more advanced features.
 - · [RishiRaina/IIITD-PYQs](https://github.com/RishiRaina/IIITD-PYQs) — ⭐0 · C++ · ← `NalishJain/IIITD-PYQs` · This repo contains past year examinations of various courses offered at IIIT Delhi
 - · [pranavkaul0904/IIITD-PYQs](https://github.com/pranavkaul0904/IIITD-PYQs) — ⭐0 · C++ · ← `NalishJain/IIITD-PYQs` · This repo contains past year examinations of various courses offered at IIIT Delhi
 - · [mesonicDEVAJ18/IIITD-PYQs](https://github.com/mesonicDEVAJ18/IIITD-PYQs) — ⭐0 · ? · ← `NalishJain/IIITD-PYQs` · This repo contains past year examinations of various courses offered at IIIT Delhi
@@ -4541,10 +5075,10 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [CyberSys/ingame_overlay](https://github.com/CyberSys/ingame_overlay) — ⭐0 · C++ · ← `Nemirtingas/ingame_overlay` · 
 - 🆕 [hzqst/ingame_overlay](https://github.com/hzqst/ingame_overlay) — ⭐0 · C++ · ← `Nemirtingas/ingame_overlay` · 
 - 🆕 [sysfce2/ingame_overlay](https://github.com/sysfce2/ingame_overlay) — ⭐0 · C++ · ← `Nemirtingas/ingame_overlay` · (Required by Steam_goldberg_emulator)
-- · [larschulte/LGFaware-Meshing](https://github.com/larschulte/LGFaware-Meshing) — ⭐0 · C++ · ← `Neo-cyber-hubb/LGFaware-Meshing` · LGFaware-Meshing: Online Mesh Reconstruction from LiDAR Point Cloud with Awareness of Local Geometri
-- · [Priw8/twinject](https://github.com/Priw8/twinject) — ⭐0 · C++ · ← `Netdex/twinject` · Automated player and hooking framework for bullet hell games from the Touhou Project
-- · [gemilepus/twinject](https://github.com/gemilepus/twinject) — ⭐0 · C++ · ← `Netdex/twinject` · Automated player and hooking framework for bullet hell games from the Touhou Project
-- · [callTx/twinject](https://github.com/callTx/twinject) — ⭐0 · C++ · ← `Netdex/twinject` · A AFK application based on twinject DLL injection
+- 🆕 [larschulte/LGFaware-Meshing](https://github.com/larschulte/LGFaware-Meshing) — ⭐0 · C++ · ← `Neo-cyber-hubb/LGFaware-Meshing` · LGFaware-Meshing: Online Mesh Reconstruction from LiDAR Point Cloud with Awareness of Local Geometri
+- 🆕 [Priw8/twinject](https://github.com/Priw8/twinject) — ⭐0 · C++ · ← `Netdex/twinject` · Automated player and hooking framework for bullet hell games from the Touhou Project
+- 🆕 [gemilepus/twinject](https://github.com/gemilepus/twinject) — ⭐0 · C++ · ← `Netdex/twinject` · Automated player and hooking framework for bullet hell games from the Touhou Project
+- 🆕 [callTx/twinject](https://github.com/callTx/twinject) — ⭐0 · C++ · ← `Netdex/twinject` · A AFK application based on twinject DLL injection
 - · [The-Kodah/Kodek-JobGarages](https://github.com/The-Kodah/Kodek-JobGarages) — ⭐0 · Lua · ← `NevoSwissa/CL-PoliceGarageV2` · Free open source FiveM QBCore based police garage system
 - · [bytenull1/helix](https://github.com/bytenull1/helix) — ⭐0 · Lua · ← `NebulousCloud/helix` · A Garry's Mod roleplaying framework developed by nebulous for the people. Helix IS open-source - the
 - · [bruck-dev/helix](https://github.com/bruck-dev/helix) — ⭐0 · Lua · ← `NebulousCloud/helix` · A Garry's Mod roleplaying framework developed by nebulous for the people. Helix IS open-source - the
@@ -4637,57 +5171,57 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Lilith2/DX11-ImGui-Internal-Hook](https://github.com/Lilith2/DX11-ImGui-Internal-Hook) — ⭐0 · C++ · ← `NightFyre/DX11-ImGui-Internal-Hook` · Complete DX11 Internal Hook w/ Dear ImGui
 - · [zanzo420/DX11-ImGui-Internal-Hook](https://github.com/zanzo420/DX11-ImGui-Internal-Hook) — ⭐0 · ? · ← `NightFyre/DX11-ImGui-Internal-Hook` · Complete DX11 Internal Hook w/ Dear ImGui
 - 🆕 [Chaos192/DX11-ImGui-Internal-Hook](https://github.com/Chaos192/DX11-ImGui-Internal-Hook) — ⭐0 · C++ · ← `NightFyre/DX11-ImGui-Internal-Hook` · Complete DX11 Internal Hook w/ Dear ImGui
-- · [cacamelio/eclipse.gg](https://github.com/cacamelio/eclipse.gg) — ⭐0 · C++ · ← `NjratTech/eclipse.gg` · improved airflow v1.5
-- · [NagaseKouichi/doa2u-re-linux-arm64](https://github.com/NagaseKouichi/doa2u-re-linux-arm64) — ⭐0 · C · ← `NoRain211/doa2u-re` · Native Windows port of Dead or Alive 2 Ultimate (Xbox), built by static recompilation with a hand-wr
+- 🆕 [cacamelio/eclipse.gg](https://github.com/cacamelio/eclipse.gg) — ⭐0 · C++ · ← `NjratTech/eclipse.gg` · improved airflow v1.5
+- 🆕 [NagaseKouichi/doa2u-re-linux-arm64](https://github.com/NagaseKouichi/doa2u-re-linux-arm64) — ⭐0 · C · ← `NoRain211/doa2u-re` · Native Windows port of Dead or Alive 2 Ultimate (Xbox), built by static recompilation with a hand-wr
 - · [JaBandrew/Critical-Ops-ImGui-Source](https://github.com/JaBandrew/Critical-Ops-ImGui-Source) — ⭐0 · C++ · ← `Nobody3604/Critical-Ops-ImGui-Source` · 
-- · [LauraSavall/Dexterion](https://github.com/LauraSavall/Dexterion) — ⭐0 · C++ · ← `Nocture-Insight/Dexterion` · 
-- · [jreidthompson/OpenEFT](https://github.com/jreidthompson/OpenEFT) — ⭐0 · C++ · ← `NoahGWood/OpenEFT` · Open-source EFT Fingerprint Software
+- 🆕 [LauraSavall/Dexterion](https://github.com/LauraSavall/Dexterion) — ⭐0 · C++ · ← `Nocture-Insight/Dexterion` · 
+- 🆕 [jreidthompson/OpenEFT](https://github.com/jreidthompson/OpenEFT) — ⭐0 · C++ · ← `NoahGWood/OpenEFT` · Open-source EFT Fingerprint Software
 - · [Rambop2/OpenEFT](https://github.com/Rambop2/OpenEFT) — ⭐0 · Python · ← `NoahGWood/OpenEFT` · Open-source EFT Fingerprint Software
 - · [spygearsteven/OpenEFT](https://github.com/spygearsteven/OpenEFT) — ⭐0 · Python · ← `NoahGWood/OpenEFT` · Open-source EFT Fingerprint Software
 - · [Interesting-Opensource-Projects/Anim](https://github.com/Interesting-Opensource-Projects/Anim) — ⭐0 · C++ · ← `Nor-s/Anim` ·  3D animation editor  (with ai mocap, mixamorig)
 - · [marshular/notbad-rockstar-editor](https://github.com/marshular/notbad-rockstar-editor) — ⭐0 · Lua · ← `NotBad5/notbad-rockstar-editor` · Simple commands to record and stop recording, and to take pictures.
 - · [asunderwood/RNSReloaded](https://github.com/asunderwood/RNSReloaded) — ⭐0 · ? · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
-- · [babit56/RNSReloaded](https://github.com/babit56/RNSReloaded) — ⭐0 · C# · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
-- · [MagicalAstrogy/RNSReloaded_Coyote](https://github.com/MagicalAstrogy/RNSReloaded_Coyote) — ⭐0 · C# · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
-- · [MistOfJudgement/RNSReloaded](https://github.com/MistOfJudgement/RNSReloaded) — ⭐0 · C# · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
-- · [wildfire248/RNSReloaded](https://github.com/wildfire248/RNSReloaded) — ⭐0 · C# · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
+- 🆕 [babit56/RNSReloaded](https://github.com/babit56/RNSReloaded) — ⭐0 · C# · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
+- 🆕 [MagicalAstrogy/RNSReloaded_Coyote](https://github.com/MagicalAstrogy/RNSReloaded_Coyote) — ⭐0 · C# · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
+- 🆕 [MistOfJudgement/RNSReloaded](https://github.com/MistOfJudgement/RNSReloaded) — ⭐0 · C# · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
+- 🆕 [wildfire248/RNSReloaded](https://github.com/wildfire248/RNSReloaded) — ⭐0 · C# · ← `NotNite/RNSReloaded` · Rabbit and Steel modding through Reloaded II
 - · [PhantomGamers/renodx-unity](https://github.com/PhantomGamers/renodx-unity) — ⭐0 · ? · ← `NotVoosh/renodx-unity` · 
 - · [hhqwqhh/renodx-unity](https://github.com/hhqwqhh/renodx-unity) — ⭐0 · HLSL · ← `NotVoosh/renodx-unity` · 
 - · [SuperCocoPower/Valkyrie](https://github.com/SuperCocoPower/Valkyrie) — ⭐0 · Lua · ← `NotSomething0/Valkyrie` · Open source FiveM anticheat
 - · [Saturn745/Valkyrie](https://github.com/Saturn745/Valkyrie) — ⭐0 · Lua · ← `NotSomething0/Valkyrie` · Open source FiveM anticheat
 - · [Worryinglamb08/Valkyrie](https://github.com/Worryinglamb08/Valkyrie) — ⭐0 · Lua · ← `NotSomething0/Valkyrie` · A free and open source FiveM anticheat
-- · [bandw1dth/VMAware](https://github.com/bandw1dth/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [wiisus/VMAware](https://github.com/wiisus/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [bandw1dth/VMAware](https://github.com/bandw1dth/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [wiisus/VMAware](https://github.com/wiisus/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
 - · [ch0wzh3ng/VMAware](https://github.com/ch0wzh3ng/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [nks0005/VMAware](https://github.com/nks0005/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [6tef/VMAware](https://github.com/6tef/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [marklove5102/VMAware](https://github.com/marklove5102/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [virtfunc/VMAware](https://github.com/virtfunc/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [nks0005/VMAware](https://github.com/nks0005/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [6tef/VMAware](https://github.com/6tef/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [marklove5102/VMAware](https://github.com/marklove5102/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [virtfunc/VMAware](https://github.com/virtfunc/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
 - · [CE1CECL/VMAware](https://github.com/CE1CECL/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [Distance10086/VMAware](https://github.com/Distance10086/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [Distance10086/VMAware](https://github.com/Distance10086/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
 - · [luukjp/VMAware](https://github.com/luukjp/VMAware) — ⭐0 · ? · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [sipsuru/VMAware](https://github.com/sipsuru/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [Cur10s1tyByt3/VMAware](https://github.com/Cur10s1tyByt3/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [sipsuru/VMAware](https://github.com/sipsuru/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
+- 🆕 [Cur10s1tyByt3/VMAware](https://github.com/Cur10s1tyByt3/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
 - · [Kyun-J/VMAware](https://github.com/Kyun-J/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
 - · [IULOVE/VMAware](https://github.com/IULOVE/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · Advanced VM detection library and tool
-- · [Teselka/VMAware](https://github.com/Teselka/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
-- · [123456789zws/VMAware](https://github.com/123456789zws/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
-- · [wbaby/VMAwareDetection](https://github.com/wbaby/VMAwareDetection) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
-- · [Dreaming-Codes/VMAware](https://github.com/Dreaming-Codes/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
-- · [dmfrpro/VMAware](https://github.com/dmfrpro/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
+- 🆕 [Teselka/VMAware](https://github.com/Teselka/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
+- 🆕 [123456789zws/VMAware](https://github.com/123456789zws/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
+- 🆕 [wbaby/VMAwareDetection](https://github.com/wbaby/VMAwareDetection) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
+- 🆕 [Dreaming-Codes/VMAware](https://github.com/Dreaming-Codes/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
+- 🆕 [dmfrpro/VMAware](https://github.com/dmfrpro/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
 - · [jyd519/VMAware](https://github.com/jyd519/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
 - · [utoshu/VMAware](https://github.com/utoshu/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
-- · [Superoldman96/VMAware](https://github.com/Superoldman96/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
+- 🆕 [Superoldman96/VMAware](https://github.com/Superoldman96/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
 - · [maeren/VMAware](https://github.com/maeren/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and tool
 - · [NelsonBigHead/VMAware](https://github.com/NelsonBigHead/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library and CLI tool
 - · [alandtse/VMAware](https://github.com/alandtse/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · C++ VM detection library
 - · [MigiSenpai416/VMAware](https://github.com/MigiSenpai416/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · C++ VM detection library
 - · [fameowner99/VMAware](https://github.com/fameowner99/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library
 - · [greenozon/VMAware](https://github.com/greenozon/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library (alpha)
-- · [H1d3r/VMAware](https://github.com/H1d3r/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library (beta)
+- 🆕 [H1d3r/VMAware](https://github.com/H1d3r/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library (beta)
 - · [shonker/VMAware](https://github.com/shonker/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library (beta)
 - · [CrackerCat/VMAware](https://github.com/CrackerCat/VMAware) — ⭐0 · C++ · ← `NotRequiem/VMAware` · VM detection library (beta)
-- · [Sijie-1/Roblox-Offsets-Website](https://github.com/Sijie-1/Roblox-Offsets-Website) — ⭐0 · C++ · ← `NtReadVirtualMemory/Roblox-Offsets-Website` · The latest Roblox offsets (always updated) 
+- 🆕 [Sijie-1/Roblox-Offsets-Website](https://github.com/Sijie-1/Roblox-Offsets-Website) — ⭐0 · C++ · ← `NtReadVirtualMemory/Roblox-Offsets-Website` · The latest Roblox offsets (always updated) 
 - · [Python1260/Roblox-Offsets-Website](https://github.com/Python1260/Roblox-Offsets-Website) — ⭐0 · C++ · ← `NtReadVirtualMemory/Roblox-Offsets-Website` · The latest Roblox offsets (always updated) (forked)
 - · [twistedcarts/Offset-API](https://github.com/twistedcarts/Offset-API) — ⭐0 · ? · ← `NtReadVirtualMemory/Roblox-Offsets-Website` · Roblox offsets for my external (polaris). 
 - · [Dawntic/hzdr-gameplay-tweaks](https://github.com/Dawntic/hzdr-gameplay-tweaks) — ⭐0 · ? · ← `Nukem9/hzdr-gameplay-tweaks` · Horizon Zero Dawn Remastered Gameplay Tweaks & Cheat Menu.
@@ -4695,25 +5229,25 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [rowanchen-com/hfw-gameplay-tweaks](https://github.com/rowanchen-com/hfw-gameplay-tweaks) — ⭐0 · C++ · ← `Nukem9/hfw-gameplay-tweaks` · Horizon Forbidden West Gameplay Tweaks & Cheat Menu.
 - 🆕 [rethesda/sf-shader-injector](https://github.com/rethesda/sf-shader-injector) — ⭐0 · C++ · ← `Nukem9/starfield-shader-injector` · Starfield shader injector.
 - 🆕 [clayne/sf-shader-injector](https://github.com/clayne/sf-shader-injector) — ⭐0 · C++ · ← `Nukem9/starfield-shader-injector` · Starfield shader injector.
-- · [clayne/HZDCoreEditor](https://github.com/clayne/HZDCoreEditor) — ⭐0 · C# · ← `Nukem9/HZDCoreEditor` · .NET tools and resources for editing Decima game engine files.
-- · [charliee1w/OpenVR-SpaceOverride](https://github.com/charliee1w/OpenVR-SpaceOverride) — ⭐0 · C++ · ← `Nyabsi/OpenVR-SpaceOverride` · Use your lighthouse devices on other headsets.
-- · [kakunpc/OpenVR-SpaceOverride](https://github.com/kakunpc/OpenVR-SpaceOverride) — ⭐0 · C++ · ← `Nyabsi/OpenVR-SpaceOverride` · Use your lighthouse devices on other headsets.
+- 🆕 [clayne/HZDCoreEditor](https://github.com/clayne/HZDCoreEditor) — ⭐0 · C# · ← `Nukem9/HZDCoreEditor` · .NET tools and resources for editing Decima game engine files.
+- 🆕 [charliee1w/OpenVR-SpaceOverride](https://github.com/charliee1w/OpenVR-SpaceOverride) — ⭐0 · C++ · ← `Nyabsi/OpenVR-SpaceOverride` · Use your lighthouse devices on other headsets.
+- 🆕 [kakunpc/OpenVR-SpaceOverride](https://github.com/kakunpc/OpenVR-SpaceOverride) — ⭐0 · C++ · ← `Nyabsi/OpenVR-SpaceOverride` · Use your lighthouse devices on other headsets.
 - 🆕 [Sespat13/EoWRecomp](https://github.com/Sespat13/EoWRecomp) — ⭐0 · C · ← `Nycolazs/EoWRecomp` · Static recompilation of The Legend of Zelda: Echoes of Wisdom (Switch) to native PC - work in progre
-- · [feiyunwill/ShaolinMonksRecomp](https://github.com/feiyunwill/ShaolinMonksRecomp) — ⭐0 · C++ · ← `OAleex/OpenShao` · Native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.
+- 🆕 [feiyunwill/ShaolinMonksRecomp](https://github.com/feiyunwill/ShaolinMonksRecomp) — ⭐0 · C++ · ← `OAleex/OpenShao` · Native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.
 - · [StarKillerChief/ShaolinMonksRecomp](https://github.com/StarKillerChief/ShaolinMonksRecomp) — ⭐0 · ? · ← `OAleex/OpenShao` · Native port of Mortal Kombat: Shaolin Monks (Xbox) through static recompilation.
-- · [darkwingduck32/ACNHRecomp](https://github.com/darkwingduck32/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
-- · [Gelomban6/ACNHRecomp](https://github.com/Gelomban6/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
-- · [SirOMGitsYOU/ACNHRecomp](https://github.com/SirOMGitsYOU/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
-- · [erickgodev/ACNHRecomp](https://github.com/erickgodev/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
-- · [Rafacasari/ACNHRecomp](https://github.com/Rafacasari/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
+- 🆕 [darkwingduck32/ACNHRecomp](https://github.com/darkwingduck32/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
+- 🆕 [Gelomban6/ACNHRecomp](https://github.com/Gelomban6/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
+- 🆕 [SirOMGitsYOU/ACNHRecomp](https://github.com/SirOMGitsYOU/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
+- 🆕 [erickgodev/ACNHRecomp](https://github.com/erickgodev/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
+- 🆕 [Rafacasari/ACNHRecomp](https://github.com/Rafacasari/ACNHRecomp) — ⭐0 · C++ · ← `Nycolazs/ACNHRecomp` · 
 - 🆕 [atulya-srivastava/ImGraph](https://github.com/atulya-srivastava/ImGraph) — ⭐0 · C++ · ← `OPCODE-Open-Spring-Fest/ImGraph` · A graphing calculator written in C++ using a user interface built with Dear ImGui
 - 🆕 [guptanshuman124/ImGraph](https://github.com/guptanshuman124/ImGraph) — ⭐0 · C++ · ← `OPCODE-Open-Spring-Fest/ImGraph` · A graphing calculator written in C++ using a user interface built with Dear ImGui
 - · [gonsolo/vkQuake](https://github.com/gonsolo/vkQuake) — ⭐0 · ? · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
-- · [theobori/my-vkQuake](https://github.com/theobori/my-vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · My vkQuake fork with statistics support
+- 🆕 [theobori/my-vkQuake](https://github.com/theobori/my-vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · My vkQuake fork with statistics support
 - 🆕 [XgarhontX/vkQuake-hdr](https://github.com/XgarhontX/vkQuake-hdr) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm (forked for unclipped HDR rendering)
 - 🆕 [ShortyCM/vkQuake](https://github.com/ShortyCM/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - · [utzcoz/vkQuake](https://github.com/utzcoz/vkQuake) — ⭐0 · ? · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
-- · [adamgj/vkq-engine](https://github.com/adamgj/vkq-engine) — ⭐0 · C · ← `Novum/vkQuake` · Conversion of vkQuake
+- 🆕 [adamgj/vkq-engine](https://github.com/adamgj/vkq-engine) — ⭐0 · C · ← `Novum/vkQuake` · Conversion of vkQuake
 - · [ehardesty/vkQuake](https://github.com/ehardesty/vkQuake) — ⭐0 · ? · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [CthulhuVRN/vkQuake](https://github.com/CthulhuVRN/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [AmirulAndalib/vkQuake](https://github.com/AmirulAndalib/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
@@ -4722,11 +5256,11 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [aidinzolghadr/vkQuake](https://github.com/aidinzolghadr/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - · [brie-r/vkQuake](https://github.com/brie-r/vkQuake) — ⭐0 · ? · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [Darvisim/vkQuake](https://github.com/Darvisim/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
-- · [NextGenSoftwareUK/OQUAKE](https://github.com/NextGenSoftwareUK/OQUAKE) — ⭐0 · C · ← `Novum/vkQuake` · Based on the powerful vkQuake, OQUAKE integrates with the advanced WEB4 OASIS API, WEB5 STAR API & S
+- 🆕 [NextGenSoftwareUK/OQUAKE](https://github.com/NextGenSoftwareUK/OQUAKE) — ⭐0 · C · ← `Novum/vkQuake` · Based on the powerful vkQuake, OQUAKE integrates with the advanced WEB4 OASIS API, WEB5 STAR API & S
 - 🆕 [AtifArshad1995/vkQuake](https://github.com/AtifArshad1995/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
-- · [PanucciMetalhead/vkQuakePlus](https://github.com/PanucciMetalhead/vkQuakePlus) — ⭐0 · C · ← `Novum/vkQuake` · vkQuake with extra features.
-- · [NHogweed/vkQuake](https://github.com/NHogweed/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · My experiments with vkQuake
-- · [NOT-REAL-GAMES/Quiver](https://github.com/NOT-REAL-GAMES/Quiver) — ⭐0 · C · ← `Novum/vkQuake` · Something new, yet something so familiar.
+- 🆕 [PanucciMetalhead/vkQuakePlus](https://github.com/PanucciMetalhead/vkQuakePlus) — ⭐0 · C · ← `Novum/vkQuake` · vkQuake with extra features.
+- 🆕 [NHogweed/vkQuake](https://github.com/NHogweed/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · My experiments with vkQuake
+- 🆕 [NOT-REAL-GAMES/Quiver](https://github.com/NOT-REAL-GAMES/Quiver) — ⭐0 · C · ← `Novum/vkQuake` · Something new, yet something so familiar.
 - 🆕 [bubbleguuum/vkQuake](https://github.com/bubbleguuum/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [jjelliott/vkQuake](https://github.com/jjelliott/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [Toodles2You/vkQuake](https://github.com/Toodles2You/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
@@ -4755,13 +5289,13 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [shaneutt/vkQuake](https://github.com/shaneutt/vkQuake) — ⭐0 · ? · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - · [n4irda/vkQuake](https://github.com/n4irda/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [alexey-lysiuk/vkQuake](https://github.com/alexey-lysiuk/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
-- · [baumhoto/vkQuake](https://github.com/baumhoto/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · vkQuake fork for iPadOS &iOS
+- 🆕 [baumhoto/vkQuake](https://github.com/baumhoto/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · vkQuake fork for iPadOS &iOS
 - 🆕 [HH45137/vkQuake](https://github.com/HH45137/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [rg3/vkQuake](https://github.com/rg3/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [danieleftodi/vkQuake](https://github.com/danieleftodi/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [tklebanoff/vkQuake](https://github.com/tklebanoff/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [iddm/vkQuake](https://github.com/iddm/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
-- · [neogeographica/vkQuake](https://github.com/neogeographica/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · fork of vkQuake for me to compile and tweak
+- 🆕 [neogeographica/vkQuake](https://github.com/neogeographica/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · fork of vkQuake for me to compile and tweak
 - · [jzulauf-lunarg/vkQuake](https://github.com/jzulauf-lunarg/vkQuake) — ⭐0 · ? · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [mpm1/vkQuake-test-rtx](https://github.com/mpm1/vkQuake-test-rtx) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - 🆕 [mbrukman/vkQuake](https://github.com/mbrukman/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
@@ -4776,37 +5310,37 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [aonorin/vkQuake](https://github.com/aonorin/vkQuake) — ⭐0 · C · ← `Novum/vkQuake` · Vulkan Quake port based on QuakeSpasm
 - · [jgusta/OUROVEON](https://github.com/jgusta/OUROVEON) — ⭐0 · C · ← `OUROcorp/OUROVEON` · Experimental audio toybox that works with the Endlesss collaborative jamming platform
 - · [chungyinleo/Endfield-Poser](https://github.com/chungyinleo/Endfield-Poser) — ⭐0 · ? · ← `OedoSoldier/Endfield-Poser` · 
-- · [TechOtakupoi233/Endfield-Poser](https://github.com/TechOtakupoi233/Endfield-Poser) — ⭐0 · C++ · ← `OedoSoldier/Endfield-Poser` · 
-- · [rainfishs/Endfield-Poser](https://github.com/rainfishs/Endfield-Poser) — ⭐0 · C++ · ← `OedoSoldier/Endfield-Poser` · 
-- · [MaoShiSanKe/Endfield-Poser](https://github.com/MaoShiSanKe/Endfield-Poser) — ⭐0 · C++ · ← `OedoSoldier/Endfield-Poser` · 
-- · [makoto3256/Endfield-Poser](https://github.com/makoto3256/Endfield-Poser) — ⭐0 · C++ · ← `OedoSoldier/Endfield-Poser` · 
+- 🆕 [TechOtakupoi233/Endfield-Poser](https://github.com/TechOtakupoi233/Endfield-Poser) — ⭐0 · C++ · ← `OedoSoldier/Endfield-Poser` · 
+- 🆕 [rainfishs/Endfield-Poser](https://github.com/rainfishs/Endfield-Poser) — ⭐0 · C++ · ← `OedoSoldier/Endfield-Poser` · 
+- 🆕 [MaoShiSanKe/Endfield-Poser](https://github.com/MaoShiSanKe/Endfield-Poser) — ⭐0 · C++ · ← `OedoSoldier/Endfield-Poser` · 
+- 🆕 [makoto3256/Endfield-Poser](https://github.com/makoto3256/Endfield-Poser) — ⭐0 · C++ · ← `OedoSoldier/Endfield-Poser` · 
 - · [MrYasin8030/plusminus](https://github.com/MrYasin8030/plusminus) — ⭐0 · ? · ← `OldManGrouch/plusminus` · 
-- · [Mrjam22/CAFFeinatedLinux](https://github.com/Mrjam22/CAFFeinatedLinux) — ⭐0 · C++ · ← `OlieGamerTV/CAFFeinated` · A C++ tool built to read the various file formats used by Rare during the Xbox/Xbox 360 era.
+- 🆕 [Mrjam22/CAFFeinatedLinux](https://github.com/Mrjam22/CAFFeinatedLinux) — ⭐0 · C++ · ← `OlieGamerTV/CAFFeinated` · A C++ tool built to read the various file formats used by Rare during the Xbox/Xbox 360 era.
 - 🆕 [GoldenRUS/GTAV-EnhancedNativeTrainer](https://github.com/GoldenRUS/GTAV-EnhancedNativeTrainer) — ⭐0 · C · ← `Ominus404/GTAV-EnhancedNativeTrainer` · GTA V PC Enhanced Native Trainer, building on Alexander Blade's original sample
 - 🆕 [TSM4278/GTAV-EnhancedNativeTrainer](https://github.com/TSM4278/GTAV-EnhancedNativeTrainer) — ⭐0 · C++ · ← `Ominus404/GTAV-EnhancedNativeTrainer` · GTA V PC Enhanced Native Trainer, building on Alexander Blade's original sample
 - 🆕 [dratom/GTAV-EnhancedNativeTrainer](https://github.com/dratom/GTAV-EnhancedNativeTrainer) — ⭐0 · C · ← `Ominus404/GTAV-EnhancedNativeTrainer` · GTA V PC Enhanced Native Trainer, building on Alexander Blade's original sample
 - 🆕 [mhvuze/GTAV-EnhancedNativeTrainer](https://github.com/mhvuze/GTAV-EnhancedNativeTrainer) — ⭐0 · C · ← `Ominus404/GTAV-EnhancedNativeTrainer` · GTA V PC Enhanced Native Trainer, building on Alexander Blade's original sample
-- · [orange088/Counter-Strike2-SDK](https://github.com/orange088/Counter-Strike2-SDK) — ⭐0 · C++ · ← `Omn1z/Counter-Strike2-SDK` · 
+- 🆕 [orange088/Counter-Strike2-SDK](https://github.com/orange088/Counter-Strike2-SDK) — ⭐0 · C++ · ← `Omn1z/Counter-Strike2-SDK` · 
 - · [NicTanghe/raven](https://github.com/NicTanghe/raven) — ⭐0 · ? · ← `OpenTimelineIO/raven` · Raven - OpenTimelineIO Viewer Application
 - · [harshitgupta62/raven](https://github.com/harshitgupta62/raven) — ⭐0 · ? · ← `OpenTimelineIO/raven` · Raven - OpenTimelineIO Viewer Application
-- · [ThomasWilshaw/raven](https://github.com/ThomasWilshaw/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - OpenTimelineIO Viewer Application
-- · [jspada200/raven](https://github.com/jspada200/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - OpenTimelineIO Viewer Application
-- · [yaash45/raven](https://github.com/yaash45/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - OpenTimelineIO Viewer Application
-- · [rjwignar/raven](https://github.com/rjwignar/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - Experimental OpenTimelineIO Viewer
-- · [hisergiorojas/raven](https://github.com/hisergiorojas/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - Experimental OpenTimelineIO Viewer
-- · [markreidvfx/raven](https://github.com/markreidvfx/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - Experimental OpenTimelineIO Viewer
-- · [Tzg947849676/OpenImageDebugger](https://github.com/Tzg947849676/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, with experimental suppor
-- · [wl2776/OpenImageDebugger](https://github.com/wl2776/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, with experimental suppor
-- · [dakhouya/OpenImageDebugger](https://github.com/dakhouya/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, MacOS and Windows (exper
-- · [NicolasHorst/OpenImageDebugger](https://github.com/NicolasHorst/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, MacOS and Windows (exper
-- · [brunoalr/OpenImageDebugger](https://github.com/brunoalr/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, MacOS and Windows (exper
+- 🆕 [ThomasWilshaw/raven](https://github.com/ThomasWilshaw/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - OpenTimelineIO Viewer Application
+- 🆕 [jspada200/raven](https://github.com/jspada200/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - OpenTimelineIO Viewer Application
+- 🆕 [yaash45/raven](https://github.com/yaash45/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - OpenTimelineIO Viewer Application
+- 🆕 [rjwignar/raven](https://github.com/rjwignar/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - Experimental OpenTimelineIO Viewer
+- 🆕 [hisergiorojas/raven](https://github.com/hisergiorojas/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - Experimental OpenTimelineIO Viewer
+- 🆕 [markreidvfx/raven](https://github.com/markreidvfx/raven) — ⭐0 · C++ · ← `OpenTimelineIO/raven` · Raven - Experimental OpenTimelineIO Viewer
+- 🆕 [Tzg947849676/OpenImageDebugger](https://github.com/Tzg947849676/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, with experimental suppor
+- 🆕 [wl2776/OpenImageDebugger](https://github.com/wl2776/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, with experimental suppor
+- 🆕 [dakhouya/OpenImageDebugger](https://github.com/dakhouya/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, MacOS and Windows (exper
+- 🆕 [NicolasHorst/OpenImageDebugger](https://github.com/NicolasHorst/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, MacOS and Windows (exper
+- 🆕 [brunoalr/OpenImageDebugger](https://github.com/brunoalr/OpenImageDebugger) — ⭐0 · C++ · ← `OpenImageDebugger/OpenImageDebugger` · An advanced in-memory image visualization plugin for GDB and LLDB on Linux, MacOS and Windows (exper
 - · [Tintae/ssbu-recomp](https://github.com/Tintae/ssbu-recomp) — ⭐0 · ? · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
-- · [Tokaroy/ssbu-recomp](https://github.com/Tokaroy/ssbu-recomp) — ⭐0 · C · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
-- · [cerroverb/ssbu-recomp](https://github.com/cerroverb/ssbu-recomp) — ⭐0 · C · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
+- 🆕 [Tokaroy/ssbu-recomp](https://github.com/Tokaroy/ssbu-recomp) — ⭐0 · C · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
+- 🆕 [cerroverb/ssbu-recomp](https://github.com/cerroverb/ssbu-recomp) — ⭐0 · C · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
 - · [felipefl142/ssbu-recomp](https://github.com/felipefl142/ssbu-recomp) — ⭐0 · ? · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
 - · [ZGDJ/ssbu-recomp](https://github.com/ZGDJ/ssbu-recomp) — ⭐0 · ? · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
-- · [PiefkePaul/ssbu-recomp](https://github.com/PiefkePaul/ssbu-recomp) — ⭐0 · C · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
-- · [feiyunwill/ssbu-recomp](https://github.com/feiyunwill/ssbu-recomp) — ⭐0 · C · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
+- 🆕 [PiefkePaul/ssbu-recomp](https://github.com/PiefkePaul/ssbu-recomp) — ⭐0 · C · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
+- 🆕 [feiyunwill/ssbu-recomp](https://github.com/feiyunwill/ssbu-recomp) — ⭐0 · C · ← `OpenSmash-Ultimate/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
 - 🆕 [Notexe/ZKntSDK](https://github.com/Notexe/ZKntSDK) — ⭐0 · C++ · ← `OrfeasZ/ZKntSDK` · The name's Bloke, James Bloke. A modding SDK and mod loader for 007 First Light.
 - 🆕 [gilesfun/ZKntSDK](https://github.com/gilesfun/ZKntSDK) — ⭐0 · C++ · ← `OrfeasZ/ZKntSDK` · The name's Bloke, James Bloke. A modding SDK and mod loader for 007 First Light.
 - 🆕 [sarvex/ImTerm](https://github.com/sarvex/ImTerm) — ⭐0 · C++ · ← `Organic-Code/ImTerm` · c++17 header only library implementing a terminal for imgui applications
@@ -4822,65 +5356,65 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [akaimirror/ImSharp](https://github.com/akaimirror/ImSharp) — ⭐0 · C# · ← `Ottermandias/ImSharp` · Hand-make, bespoke, C#-first wrapper and extension library for Dear ImGui.
 - · [Gamicop/Ares-Injector](https://github.com/Gamicop/Ares-Injector) — ⭐0 · C++ · ← `OvermindMC/Ares-Injector` · 
 - 🆕 [EIonv/Ares-Injector](https://github.com/EIonv/Ares-Injector) — ⭐0 · C++ · ← `OvermindMC/Ares-Injector` · 
-- · [study-game-engines/over](https://github.com/study-game-engines/over) — ⭐0 · C · ← `OverShifted/OverEngine` · Tiny little game engine
-- · [Liborsaf/OverEngine](https://github.com/Liborsaf/OverEngine) — ⭐0 · C · ← `OverShifted/OverEngine` · An OverEngineered GameEngine 🕹
-- · [ChrisUMB/SourcePauseTool-vlua](https://github.com/ChrisUMB/SourcePauseTool-vlua) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
-- · [thekovic/SourcePauseTool](https://github.com/thekovic/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
-- · [thisis2838/SourcePauseTool](https://github.com/thisis2838/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
-- · [tmob03/SourcePauseTool](https://github.com/tmob03/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
-- · [evanlin96069/SourcePauseTool](https://github.com/evanlin96069/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
-- · [PMArkive/SourcePauseTool](https://github.com/PMArkive/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
-- · [SirWillian/SourcePauseTool](https://github.com/SirWillian/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
+- 🆕 [study-game-engines/over](https://github.com/study-game-engines/over) — ⭐0 · C · ← `OverShifted/OverEngine` · Tiny little game engine
+- 🆕 [Liborsaf/OverEngine](https://github.com/Liborsaf/OverEngine) — ⭐0 · C · ← `OverShifted/OverEngine` · An OverEngineered GameEngine 🕹
+- 🆕 [ChrisUMB/SourcePauseTool-vlua](https://github.com/ChrisUMB/SourcePauseTool-vlua) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
+- 🆕 [thekovic/SourcePauseTool](https://github.com/thekovic/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
+- 🆕 [thisis2838/SourcePauseTool](https://github.com/thisis2838/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
+- 🆕 [tmob03/SourcePauseTool](https://github.com/tmob03/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
+- 🆕 [evanlin96069/SourcePauseTool](https://github.com/evanlin96069/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
+- 🆕 [PMArkive/SourcePauseTool](https://github.com/PMArkive/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
+- 🆕 [SirWillian/SourcePauseTool](https://github.com/SirWillian/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
 - · [InputEvelution/SourcePauseTool](https://github.com/InputEvelution/SourcePauseTool) — ⭐0 · ? · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
-- · [Ramalayha/SourcePauseTool](https://github.com/Ramalayha/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
-- · [rendicle12/Node](https://github.com/rendicle12/Node) — ⭐0 · C · ← `OvermindMC/Node` · Node - Internal Bedrock Utility (C++, DLL)
-- · [Founderroni/Infernus](https://github.com/Founderroni/Infernus) — ⭐0 · C++ · ← `OvermindMC/Infernus` · Infernus is an internal Utility Mod for Minecraft Bedrock Edition, written in C++
-- · [rethesda/Shadow-Boost-FO4](https://github.com/rethesda/Shadow-Boost-FO4) — ⭐0 · C++ · ← `P-K-0/Shadow-Boost-FO4` · 
-- · [clayne/Shadow-Boost-FO4](https://github.com/clayne/Shadow-Boost-FO4) — ⭐0 · C++ · ← `P-K-0/Shadow-Boost-FO4` · 
+- 🆕 [Ramalayha/SourcePauseTool](https://github.com/Ramalayha/SourcePauseTool) — ⭐0 · C++ · ← `OutOfBoundsOffice/SourcePauseTool` · This was once just a plugin to prevent game unpausing.
+- 🆕 [rendicle12/Node](https://github.com/rendicle12/Node) — ⭐0 · C · ← `OvermindMC/Node` · Node - Internal Bedrock Utility (C++, DLL)
+- 🆕 [Founderroni/Infernus](https://github.com/Founderroni/Infernus) — ⭐0 · C++ · ← `OvermindMC/Infernus` · Infernus is an internal Utility Mod for Minecraft Bedrock Edition, written in C++
+- 🆕 [rethesda/Shadow-Boost-FO4](https://github.com/rethesda/Shadow-Boost-FO4) — ⭐0 · C++ · ← `P-K-0/Shadow-Boost-FO4` · 
+- 🆕 [clayne/Shadow-Boost-FO4](https://github.com/clayne/Shadow-Boost-FO4) — ⭐0 · C++ · ← `P-K-0/Shadow-Boost-FO4` · 
 - 🆕 [H04K/raycasting-engine](https://github.com/H04K/raycasting-engine) — ⭐0 · C++ · ← `P0ulpy/raycasting-engine` · My implementation of a DOOM Style renderer using modern tech (CPP 20, raylib, imgui). This project i
 - · [BOAT-1998/PCSX4](https://github.com/BOAT-1998/PCSX4) — ⭐0 · C++ · ← `PS4-Emu-Dev/DEngine-pcsx4` · PS4Emu
 - · [MOONSHOP03/DEngine-pcsx4](https://github.com/MOONSHOP03/DEngine-pcsx4) — ⭐0 · C++ · ← `PS4-Emu-Dev/DEngine-pcsx4` · 
-- · [jechyang/Overload](https://github.com/jechyang/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [jechyang/Overload](https://github.com/jechyang/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
 - · [ivangegovdve-sudo/Overload](https://github.com/ivangegovdve-sudo/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [tccountus/Overload](https://github.com/tccountus/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [Lost-Things-Studio/Lost](https://github.com/Lost-Things-Studio/Lost) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine
+- 🆕 [tccountus/Overload](https://github.com/tccountus/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [Lost-Things-Studio/Lost](https://github.com/Lost-Things-Studio/Lost) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine
 - · [Gopmyc/Overload](https://github.com/Gopmyc/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [ngocnhiem/Overload](https://github.com/ngocnhiem/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [Wonkmy/Overload](https://github.com/Wonkmy/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting一个3d的游戏引擎，使用lua作为运行时脚本
-- · [marklove5102/Overload](https://github.com/marklove5102/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [parhelia512/Overload](https://github.com/parhelia512/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [sierra-zero/Overload](https://github.com/sierra-zero/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [kisstp2006/Overload](https://github.com/kisstp2006/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [RichardRanft/Overload](https://github.com/RichardRanft/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [hghpublic/Overload-Technologies-Overload](https://github.com/hghpublic/Overload-Technologies-Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [joscanper/Overload](https://github.com/joscanper/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [Aritile/Overload](https://github.com/Aritile/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [ngocnhiem/Overload](https://github.com/ngocnhiem/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [Wonkmy/Overload](https://github.com/Wonkmy/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting一个3d的游戏引擎，使用lua作为运行时脚本
+- 🆕 [marklove5102/Overload](https://github.com/marklove5102/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [parhelia512/Overload](https://github.com/parhelia512/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [sierra-zero/Overload](https://github.com/sierra-zero/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [kisstp2006/Overload](https://github.com/kisstp2006/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [RichardRanft/Overload](https://github.com/RichardRanft/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [hghpublic/Overload-Technologies-Overload](https://github.com/hghpublic/Overload-Technologies-Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [joscanper/Overload](https://github.com/joscanper/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [Aritile/Overload](https://github.com/Aritile/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
 - · [litelawliet/Overload](https://github.com/litelawliet/Overload) — ⭐0 · ? · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [pixelforge-ideas/Overload](https://github.com/pixelforge-ideas/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [Mu-L/Overload](https://github.com/Mu-L/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [AboutGame/Overload](https://github.com/AboutGame/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [Paimon-Kawaii/Overload](https://github.com/Paimon-Kawaii/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
-- · [luohuancode/Overload](https://github.com/luohuancode/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [MrAhmedSayedAli/Overload](https://github.com/MrAhmedSayedAli/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [loveoobaby/Overload](https://github.com/loveoobaby/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [onduty1981/Overload](https://github.com/onduty1981/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [pixelforge-ideas/Overload](https://github.com/pixelforge-ideas/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [Mu-L/Overload](https://github.com/Mu-L/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [AboutGame/Overload](https://github.com/AboutGame/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [Paimon-Kawaii/Overload](https://github.com/Paimon-Kawaii/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D game engine with lua scripting
+- 🆕 [luohuancode/Overload](https://github.com/luohuancode/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [MrAhmedSayedAli/Overload](https://github.com/MrAhmedSayedAli/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [loveoobaby/Overload](https://github.com/loveoobaby/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [onduty1981/Overload](https://github.com/onduty1981/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
 - · [cuttingdust/Overload](https://github.com/cuttingdust/Overload) — ⭐0 · ? · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [caolaoyao/Overload](https://github.com/caolaoyao/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [mrcece/Overload](https://github.com/mrcece/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [aimoonchen/Overload](https://github.com/aimoonchen/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [LSilent/Overload](https://github.com/LSilent/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [caolaoyao/Overload](https://github.com/caolaoyao/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [mrcece/Overload](https://github.com/mrcece/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [aimoonchen/Overload](https://github.com/aimoonchen/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [LSilent/Overload](https://github.com/LSilent/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
 - · [sarvex/Overload](https://github.com/sarvex/Overload) — ⭐0 · ? · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [wtxagxy/Overload](https://github.com/wtxagxy/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [YUZHIGUIYI/Overload](https://github.com/YUZHIGUIYI/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [car520120/Overload](https://github.com/car520120/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [rodrigobmg/Overload](https://github.com/rodrigobmg/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [msnh2012/GL_PBR_ENGINE_Overload](https://github.com/msnh2012/GL_PBR_ENGINE_Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [asdlei99/Overload](https://github.com/asdlei99/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [ShantanuJamble/Overload](https://github.com/ShantanuJamble/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
-- · [Hengle/Overload](https://github.com/Hengle/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [wtxagxy/Overload](https://github.com/wtxagxy/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [YUZHIGUIYI/Overload](https://github.com/YUZHIGUIYI/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [car520120/Overload](https://github.com/car520120/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [rodrigobmg/Overload](https://github.com/rodrigobmg/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [msnh2012/GL_PBR_ENGINE_Overload](https://github.com/msnh2012/GL_PBR_ENGINE_Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [asdlei99/Overload](https://github.com/asdlei99/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [ShantanuJamble/Overload](https://github.com/ShantanuJamble/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
+- 🆕 [Hengle/Overload](https://github.com/Hengle/Overload) — ⭐0 · C++ · ← `Overload-Technologies/Overload` · 3D Game engine with editor
 - 🆕 [aaronlockhartdev/jeode](https://github.com/aaronlockhartdev/jeode) — ⭐0 · C++ · ← `Paficent/jeode` · Mod loader and framework for My Singing Monsters PC
-- · [veto8/Minimal-CMake](https://github.com/veto8/Minimal-CMake) — ⭐0 · C · ← `PacktPublishing/Minimal-CMake` · Minimal CMake, Published by Packt
-- · [MrMoonKr/Minimal-CMake](https://github.com/MrMoonKr/Minimal-CMake) — ⭐0 · C · ← `PacktPublishing/Minimal-CMake` · Minimal CMake, Published by Packt
+- 🆕 [veto8/Minimal-CMake](https://github.com/veto8/Minimal-CMake) — ⭐0 · C · ← `PacktPublishing/Minimal-CMake` · Minimal CMake, Published by Packt
+- 🆕 [MrMoonKr/Minimal-CMake](https://github.com/MrMoonKr/Minimal-CMake) — ⭐0 · C · ← `PacktPublishing/Minimal-CMake` · Minimal CMake, Published by Packt
 - 🆕 [d3willlt-ui/ProcessHacker](https://github.com/d3willlt-ui/ProcessHacker) — ⭐0 · C · ← `PKRoma/ProcessHacker` · A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and det
 - 🆕 [sphere-linux/ProcessHacker](https://github.com/sphere-linux/ProcessHacker) — ⭐0 · C · ← `PKRoma/ProcessHacker` · A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and det
 - 🆕 [marklove5102/ProcessHacker](https://github.com/marklove5102/ProcessHacker) — ⭐0 · C · ← `PKRoma/ProcessHacker` · A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and det
@@ -4892,23 +5426,23 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [janschu99/DasherUI](https://github.com/janschu99/DasherUI) — ⭐0 · ? · ← `PapeCoding/DasherUI` · A simple UI for Dasher, made with ImGui
 - 🆕 [Nuclearfossil/big2-stack](https://github.com/Nuclearfossil/big2-stack) — ⭐0 · C++ · ← `Paper-Cranes-Ltd/big2-stack` · This is a middleware repository that eases up the work with BGFX, GLFW, IMGUI and GLM.
 - · [jeffreykrodgers/FiveM-iFruit-Phone](https://github.com/jeffreykrodgers/FiveM-iFruit-Phone) — ⭐0 · Lua · ← `PappaNiels/FiveM-iFruit-Phone` · The standard phone from Grand Theft Auto Online by Rockstar Games for FiveM.
-- · [SpeedyFolf/VCS.Rainbomizer](https://github.com/SpeedyFolf/VCS.Rainbomizer) — ⭐0 · C++ · ← `Parik27/VCS.Rainbomizer` · GTA Vice City Stories Randomizer
+- 🆕 [SpeedyFolf/VCS.Rainbomizer](https://github.com/SpeedyFolf/VCS.Rainbomizer) — ⭐0 · C++ · ← `Parik27/VCS.Rainbomizer` · GTA Vice City Stories Randomizer
 - 🆕 [Dhaval572/File-Explorer-in-Raylib-ImGui](https://github.com/Dhaval572/File-Explorer-in-Raylib-ImGui) — ⭐0 · C++ · ← `ParmarManthanrajsinh/File-Explorer-in-Raylib-ImGui` · For personal task
 - 🆕 [Dhaval572/Raylib-ImGui-Hybrid](https://github.com/Dhaval572/Raylib-ImGui-Hybrid) — ⭐0 · C++ · ← `ParmarManthanrajsinh/Raylib-ImGui-Hybrid` · 
-- · [pzokid2/DesktopSharing](https://github.com/pzokid2/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
-- · [YueLu0116/DesktopSharing](https://github.com/YueLu0116/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
+- 🆕 [pzokid2/DesktopSharing](https://github.com/pzokid2/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
+- 🆕 [YueLu0116/DesktopSharing](https://github.com/YueLu0116/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
 - · [fgh345/DesktopSharing](https://github.com/fgh345/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
-- · [HeyRichard92/DesktopSharing](https://github.com/HeyRichard92/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
-- · [charlescao92/DesktopSharing](https://github.com/charlescao92/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
-- · [EasyCoding-7/DesktopSharing](https://github.com/EasyCoding-7/DesktopSharing) — ⭐0 · C · ← `PHZ76/DesktopSharing` · DXGI이용 Window 캡처 and WASAPI이용 Audio output 캡처 후 RTSP
-- · [chongxishen/DesktopSharing](https://github.com/chongxishen/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
-- · [asdlei99/DesktopSharing](https://github.com/asdlei99/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
-- · [lucienlmy/V.Rainbomizer](https://github.com/lucienlmy/V.Rainbomizer) — ⭐0 · C++ · ← `Parik27/V.Rainbomizer` · Randomizers for Grand Theft Auto: V
-- · [SpeedyFolf/V.Rainbomizer](https://github.com/SpeedyFolf/V.Rainbomizer) — ⭐0 · C++ · ← `Parik27/V.Rainbomizer` · Randomizers for Grand Theft Auto: V
+- 🆕 [HeyRichard92/DesktopSharing](https://github.com/HeyRichard92/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
+- 🆕 [charlescao92/DesktopSharing](https://github.com/charlescao92/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
+- 🆕 [EasyCoding-7/DesktopSharing](https://github.com/EasyCoding-7/DesktopSharing) — ⭐0 · C · ← `PHZ76/DesktopSharing` · DXGI이용 Window 캡처 and WASAPI이용 Audio output 캡처 후 RTSP
+- 🆕 [chongxishen/DesktopSharing](https://github.com/chongxishen/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
+- 🆕 [asdlei99/DesktopSharing](https://github.com/asdlei99/DesktopSharing) — ⭐0 · C++ · ← `PHZ76/DesktopSharing` · 桌面共享, 支持RTSP转发, RTSP推流, RTMP推流。
+- 🆕 [lucienlmy/V.Rainbomizer](https://github.com/lucienlmy/V.Rainbomizer) — ⭐0 · C++ · ← `Parik27/V.Rainbomizer` · Randomizers for Grand Theft Auto: V
+- 🆕 [SpeedyFolf/V.Rainbomizer](https://github.com/SpeedyFolf/V.Rainbomizer) — ⭐0 · C++ · ← `Parik27/V.Rainbomizer` · Randomizers for Grand Theft Auto: V
 - · [pongo1231/V.Rainbomizer](https://github.com/pongo1231/V.Rainbomizer) — ⭐0 · ? · ← `Parik27/V.Rainbomizer` · Randomizers for Grand Theft Auto: V
 - 🆕 [hltdev8642/ModExplorerMenu](https://github.com/hltdev8642/ModExplorerMenu) — ⭐0 · C++ · ← `Patchu1i/ModExplorerMenu` · A CommonLibSSE-NG plugin that offers utilities to Skyrim SE/AE modders.
 - 🆕 [cyfewlp/ModExplorerMenu](https://github.com/cyfewlp/ModExplorerMenu) — ⭐0 · C++ · ← `Patchu1i/ModExplorerMenu` · Integrate SimpleIME in ModExplorerMenu
-- · [starredjaco/cortex](https://github.com/starredjaco/cortex) — ⭐0 · C++ · ← `PdB333/cortex` · [hub-preserve source-id=1301004291] A Windows runtime analysis toolkit combining memory scanning, de
+- 🆕 [starredjaco/cortex](https://github.com/starredjaco/cortex) — ⭐0 · C++ · ← `PdB333/cortex` · [hub-preserve source-id=1301004291] A Windows runtime analysis toolkit combining memory scanning, de
 - 🆕 [qfoxb/tf2_bot_detector](https://github.com/qfoxb/tf2_bot_detector) — ⭐0 · C++ · ← `PazerOP/tf2_bot_detector` · Automatically detects and votekicks cheaters/bots in TF2 casual.
 - 🆕 [Koi-TF2/tf2_bot_detector](https://github.com/Koi-TF2/tf2_bot_detector) — ⭐0 · C++ · ← `PazerOP/tf2_bot_detector` · Automatically detects and votekicks cheaters/bots in TF2 casual.
 - 🆕 [harryfino/tf2_bot_detector](https://github.com/harryfino/tf2_bot_detector) — ⭐0 · C++ · ← `PazerOP/tf2_bot_detector` · Automatically detects and votekicks cheaters/bots in TF2 casual.
@@ -4917,23 +5451,23 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [andy013/tf2_bot_detector](https://github.com/andy013/tf2_bot_detector) — ⭐0 · C · ← `PazerOP/tf2_bot_detector` · Automatically detects and votekicks cheaters/bots in TF2 casual.
 - · [Nicholas282787728/tf2_bot_detector](https://github.com/Nicholas282787728/tf2_bot_detector) — ⭐0 · C · ← `PazerOP/tf2_bot_detector` · Automatically detects and votekicks cheaters/bots in TF2 casual.
 - 🆕 [kittenchilly/tf2_bot_detector](https://github.com/kittenchilly/tf2_bot_detector) — ⭐0 · C++ · ← `PazerOP/tf2_bot_detector` · Automatically detects and votekicks cheaters/bots in TF2 casual.
-- · [clayne/Haviour](https://github.com/clayne/Haviour) — ⭐0 · C++ · ← `Pentalimbed/Haviour` · behaviour hkx editor or something like that
+- 🆕 [clayne/Haviour](https://github.com/clayne/Haviour) — ⭐0 · C++ · ← `Pentalimbed/Haviour` · behaviour hkx editor or something like that
 - · [A90072180A/SkyrimVanitySystem](https://github.com/A90072180A/SkyrimVanitySystem) — ⭐0 · C++ · ← `PenguinToast/SkyrimVanitySystem` · 
 - · [IVseIce/SkyrimVanitySystem](https://github.com/IVseIce/SkyrimVanitySystem) — ⭐0 · C++ · ← `PenguinToast/SkyrimVanitySystem` · 
 - · [EmilIvanichkovv/sparkles](https://github.com/EmilIvanichkovv/sparkles) — ⭐0 · ? · ← `PetarKirov/sparkles` · 
 - 🆕 [FranklinOP-IND/vexternal](https://github.com/FranklinOP-IND/vexternal) — ⭐0 · C++ · ← `Peppers0/vexternal` · External valorant cheat
 - 🆕 [Chaos192/vexternal](https://github.com/Chaos192/vexternal) — ⭐0 · C++ · ← `Peppers0/vexternal` · External valorant cheat
-- · [Scroga/Prague-Sky-Model-Optimization](https://github.com/Scroga/Prague-Sky-Model-Optimization) — ⭐0 · C++ · ← `PetrVevoda/pragueskymodel` · Realtime Prague Sky Model
-- · [MilchRatchet/pragueskymodel](https://github.com/MilchRatchet/pragueskymodel) — ⭐0 · C++ · ← `PetrVevoda/pragueskymodel` · Prague Sky Model
+- 🆕 [Scroga/Prague-Sky-Model-Optimization](https://github.com/Scroga/Prague-Sky-Model-Optimization) — ⭐0 · C++ · ← `PetrVevoda/pragueskymodel` · Realtime Prague Sky Model
+- 🆕 [MilchRatchet/pragueskymodel](https://github.com/MilchRatchet/pragueskymodel) — ⭐0 · C++ · ← `PetrVevoda/pragueskymodel` · Prague Sky Model
 - · [darkmedic043/kino-der-toten](https://github.com/darkmedic043/kino-der-toten) — ⭐0 · JavaScript · ← `Phi1ow/kino-der-toten` · Kino der Toten — an unofficial browser-based Three.js reconstruction of Black Ops Zombies.
-- · [Iiridayn/cast_away](https://github.com/Iiridayn/cast_away) — ⭐0 · C++ · ← `PieOrCake/cast_away` · Fishing companion for Guild Wars 2
-- · [juzt3/UnityInspectorStandalone](https://github.com/juzt3/UnityInspectorStandalone) — ⭐0 · C · ← `PicoShot/UnityInspectorStandalone` · Runtime Inspector for Unity Games Mono/Il2Cpp 
-- · [DonFlymoor/FallingSandSurvival](https://github.com/DonFlymoor/FallingSandSurvival) — ⭐0 · C++ · ← `PieKing1215/FallingSandSurvival` · 2D survival game inspired by Noita and slightly Terraria
+- 🆕 [Iiridayn/cast_away](https://github.com/Iiridayn/cast_away) — ⭐0 · C++ · ← `PieOrCake/cast_away` · Fishing companion for Guild Wars 2
+- 🆕 [juzt3/UnityInspectorStandalone](https://github.com/juzt3/UnityInspectorStandalone) — ⭐0 · C · ← `PicoShot/UnityInspectorStandalone` · Runtime Inspector for Unity Games Mono/Il2Cpp 
+- 🆕 [DonFlymoor/FallingSandSurvival](https://github.com/DonFlymoor/FallingSandSurvival) — ⭐0 · C++ · ← `PieKing1215/FallingSandSurvival` · 2D survival game inspired by Noita and slightly Terraria
 - · [vidrug/dxvk-remix](https://github.com/vidrug/dxvk-remix) — ⭐0 · ? · ← `Kim2091/dxvk-remix` · 
 - · [HALS8/dxvk-remix](https://github.com/HALS8/dxvk-remix) — ⭐0 · ? · ← `Kim2091/dxvk-remix` · 
-- · [watbulb/dxvk-remix](https://github.com/watbulb/dxvk-remix) — ⭐0 · C++ · ← `Manifold-Consortium/dxvk-remix` · personal fork that will land to upstream/manifold
-- · [clayne/CyberpunkSaveEditor](https://github.com/clayne/CyberpunkSaveEditor) — ⭐0 · C++ · ← `PixelRick/CyberpunkSaveEditor` · A tool to edit Cyberpunk 2077 sav.dat files
-- · [Tokaroy/salsburysteaks](https://github.com/Tokaroy/salsburysteaks) — ⭐0 · C++ · ← `PlagueDrRiess/salsburysteaks` · mp4windows native
+- 🆕 [watbulb/dxvk-remix](https://github.com/watbulb/dxvk-remix) — ⭐0 · C++ · ← `Manifold-Consortium/dxvk-remix` · personal fork that will land to upstream/manifold
+- 🆕 [clayne/CyberpunkSaveEditor](https://github.com/clayne/CyberpunkSaveEditor) — ⭐0 · C++ · ← `PixelRick/CyberpunkSaveEditor` · A tool to edit Cyberpunk 2077 sav.dat files
+- 🆕 [Tokaroy/salsburysteaks](https://github.com/Tokaroy/salsburysteaks) — ⭐0 · C++ · ← `PlagueDrRiess/salsburysteaks` · mp4windows native
 - · [jack60612/Helios](https://github.com/jack60612/Helios) — ⭐0 · ? · ← `PlantSimulationLab/Helios` · Open-source 3D simulator of plants and their environment: functional-structural plant modeling (FSPM
 - · [diptibaral21/Helios](https://github.com/diptibaral21/Helios) — ⭐0 · ? · ← `PlantSimulationLab/Helios` · Open-source 3D simulator of plants and their environment: functional-structural plant modeling (FSPM
 - · [carlotastic/Helios](https://github.com/carlotastic/Helios) — ⭐0 · C++ · ← `PlantSimulationLab/Helios` · The Helios simulation system is a versatile modeling framework that handles tasks such as managing g
@@ -4951,108 +5485,108 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [heesup/Helios](https://github.com/heesup/Helios) — ⭐0 · C++ · ← `PlantSimulationLab/Helios` · The Helios simulation system is a versatile modeling framework that handles tasks such as managing g
 - · [IsmaelMayanja/Helios](https://github.com/IsmaelMayanja/Helios) — ⭐0 · C · ← `PlantSimulationLab/Helios` · The Helios simulation system is a versatile modeling framework that handles tasks such as managing g
 - · [erkent/Helios](https://github.com/erkent/Helios) — ⭐0 · C · ← `PlantSimulationLab/Helios` · The Helios simulation system is a versatile modeling framework that handles tasks such as managing g
-- · [martonp96/BigBaseV2](https://github.com/martonp96/BigBaseV2) — ⭐0 · C++ · ← `Pocakking/BigBaseV2` · 
-- · [NRC-comp/Polyphase-Engine](https://github.com/NRC-comp/Polyphase-Engine) — ⭐0 · C++ · ← `Polyphase-Labs/Polyphase-Engine` · 
-- · [School-User/SonyHeadphonesClient](https://github.com/School-User/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app. SchoolUser
-- · [n-freman/SonyHeadphonesClient](https://github.com/n-freman/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
-- · [AmirulAndalib/SonyHeadphonesClient](https://github.com/AmirulAndalib/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
-- · [NicoHeijningen/SonyHeadphonesClient-Plutoberth](https://github.com/NicoHeijningen/SonyHeadphonesClient-Plutoberth) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
-- · [xaiiden/SonyHeadphonesClient](https://github.com/xaiiden/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
-- · [guilhermealbm/SonyHeadphonesClient](https://github.com/guilhermealbm/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS} client recreating the functionality of the Sony Headphones app
-- · [monomesa/SonyHeadphonesClient](https://github.com/monomesa/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A PC client recreating the functionality of the Sony Headphones app
+- 🆕 [martonp96/BigBaseV2](https://github.com/martonp96/BigBaseV2) — ⭐0 · C++ · ← `Pocakking/BigBaseV2` · 
+- 🆕 [NRC-comp/Polyphase-Engine](https://github.com/NRC-comp/Polyphase-Engine) — ⭐0 · C++ · ← `Polyphase-Labs/Polyphase-Engine` · 
+- 🆕 [School-User/SonyHeadphonesClient](https://github.com/School-User/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app. SchoolUser
+- 🆕 [n-freman/SonyHeadphonesClient](https://github.com/n-freman/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
+- 🆕 [AmirulAndalib/SonyHeadphonesClient](https://github.com/AmirulAndalib/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
+- 🆕 [NicoHeijningen/SonyHeadphonesClient-Plutoberth](https://github.com/NicoHeijningen/SonyHeadphonesClient-Plutoberth) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
+- 🆕 [xaiiden/SonyHeadphonesClient](https://github.com/xaiiden/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS, Linux} client recreating the functionality of the Sony Headphones app
+- 🆕 [guilhermealbm/SonyHeadphonesClient](https://github.com/guilhermealbm/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A {Windows, macOS} client recreating the functionality of the Sony Headphones app
+- 🆕 [monomesa/SonyHeadphonesClient](https://github.com/monomesa/SonyHeadphonesClient) — ⭐0 · C++ · ← `Plutoberth/SonyHeadphonesClient` · A PC client recreating the functionality of the Sony Headphones app
 - 🆕 [A-Archives-and-Forks/PolarImGui](https://github.com/A-Archives-and-Forks/PolarImGui) — ⭐0 · C++ · ← `Polarmods/PolarImGui` · This is the original ImGui based unity menu on android
 - · [Francois284Modz/PolarImGui](https://github.com/Francois284Modz/PolarImGui) — ⭐0 · C++ · ← `Polarmods/PolarImGui` · This is the original ImGui based unity menu on android
 - · [Link4Electronics/sonic3air-plus](https://github.com/Link4Electronics/sonic3air-plus) — ⭐0 · C++ · ← `PortPak/sonic3air-plus` · the Oxygen Engine and Sonic 3 A.I.R. for Xbox consoles in developer mode, Wii U consoles homebrewed 
 - · [shonker/Fivem](https://github.com/shonker/Fivem) — ⭐0 · C++ · ← `Pridestike/Fivem` · external release
 - · [Project-Z1K/Pasterx-Updated](https://github.com/Project-Z1K/Pasterx-Updated) — ⭐0 · C++ · ← `Proofex-1/Pasterx-Updated` · Pasterx updated
 - 🆕 [C00DEE/InfiniteGUI-Minecraft-DLL](https://github.com/C00DEE/InfiniteGUI-Minecraft-DLL) — ⭐0 · C · ← `QCMaxcer/InfiniteGUI-Minecraft-DLL` · A dynamic-link library for injecting HUD overlays into Java Edition Minecraft
-- · [St0neHunter/BetterRenderDragon](https://github.com/St0neHunter/BetterRenderDragon) — ⭐0 · C++ · ← `QYCottage/BetterRenderDragon` · Enhancement Mod for the RenderDragon Engine of Minecraft: Bedrock Edition
+- 🆕 [St0neHunter/BetterRenderDragon](https://github.com/St0neHunter/BetterRenderDragon) — ⭐0 · C++ · ← `QYCottage/BetterRenderDragon` · Enhancement Mod for the RenderDragon Engine of Minecraft: Bedrock Edition
 - · [Arctrometa/BetterRenderDragon-xmake](https://github.com/Arctrometa/BetterRenderDragon-xmake) — ⭐0 · ? · ← `QYCottage/BetterRenderDragon` · Enhancement Mod for the RenderDragon Engine of Minecraft: Bedrock Edition
-- · [fengjixuchui/r6s-external-nuklear-hook](https://github.com/fengjixuchui/r6s-external-nuklear-hook) — ⭐0 · C · ← `Qazwar/r6s-external-nuklear-hook` · Duplicate of r6s-external-nuklear-socket just using kernel function hooks instead.
+- 🆕 [fengjixuchui/r6s-external-nuklear-hook](https://github.com/fengjixuchui/r6s-external-nuklear-hook) — ⭐0 · C · ← `Qazwar/r6s-external-nuklear-hook` · Duplicate of r6s-external-nuklear-socket just using kernel function hooks instead.
 - · [armenabrami/ezquake-source](https://github.com/armenabrami/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [vikpe/ezquake-source](https://github.com/vikpe/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [sopparus/ezquake-source](https://github.com/sopparus/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [dqus/ezquake-source](https://github.com/dqus/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [vikpe/ezquake-source](https://github.com/vikpe/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [sopparus/ezquake-source](https://github.com/sopparus/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [dqus/ezquake-source](https://github.com/dqus/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [catflaglmao/ezquake-source](https://github.com/catflaglmao/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [tibazera/ezquake-source](https://github.com/tibazera/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [tibazera/ezquake-source](https://github.com/tibazera/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [inf1niti/ezquake-source](https://github.com/inf1niti/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [ParadokS81/ezquake-source](https://github.com/ParadokS81/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [kostya7/ezquake-source](https://github.com/kostya7/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [jordammit/ezqwtf-source](https://github.com/jordammit/ezqwtf-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · ezQWTF (ezQuakeWorld Team Fortress) - based on ezQuake source code base, developed for the QuakeWorl
+- 🆕 [jordammit/ezqwtf-source](https://github.com/jordammit/ezqwtf-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · ezQWTF (ezQuakeWorld Team Fortress) - based on ezQuake source code base, developed for the QuakeWorl
 - · [transfix/ezquake-source](https://github.com/transfix/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · hacking on ezquake
-- · [hghpublic/QW-Group-ezquake-source](https://github.com/hghpublic/QW-Group-ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [osm/ezquake](https://github.com/osm/ezquake) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [riovv/ezquake-source](https://github.com/riovv/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [donishki/ezquake-source](https://github.com/donishki/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [MeMcCree/ezquake-source](https://github.com/MeMcCree/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · 
-- · [a-detiste/ezquake-source](https://github.com/a-detiste/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [foobar-qw/ezquake-source](https://github.com/foobar-qw/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [frehall/ezquake-source](https://github.com/frehall/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [hghpublic/QW-Group-ezquake-source](https://github.com/hghpublic/QW-Group-ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [osm/ezquake](https://github.com/osm/ezquake) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [riovv/ezquake-source](https://github.com/riovv/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [donishki/ezquake-source](https://github.com/donishki/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [MeMcCree/ezquake-source](https://github.com/MeMcCree/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · 
+- 🆕 [a-detiste/ezquake-source](https://github.com/a-detiste/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [foobar-qw/ezquake-source](https://github.com/foobar-qw/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [frehall/ezquake-source](https://github.com/frehall/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [zigg1zagg1/ezquake-source](https://github.com/zigg1zagg1/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [BLooD-DoG/ezquake-source](https://github.com/BLooD-DoG/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [ginzberg/ezquake-source](https://github.com/ginzberg/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [Quake-Backup/ezquake-source](https://github.com/Quake-Backup/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [tcsabina/ezquake-source](https://github.com/tcsabina/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [Quake-Backup/ezquake-source](https://github.com/Quake-Backup/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [tcsabina/ezquake-source](https://github.com/tcsabina/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [classicvalues/ezquake-source](https://github.com/classicvalues/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [ewhac/ezquake-source](https://github.com/ewhac/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [nvtkaszpir/ezquake-source](https://github.com/nvtkaszpir/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [gfelisberto/ezquake-source](https://github.com/gfelisberto/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [jogi1/ezquake-source](https://github.com/jogi1/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [ewhac/ezquake-source](https://github.com/ewhac/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [nvtkaszpir/ezquake-source](https://github.com/nvtkaszpir/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [gfelisberto/ezquake-source](https://github.com/gfelisberto/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [jogi1/ezquake-source](https://github.com/jogi1/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [Calinou/ezquake-source](https://github.com/Calinou/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [hemostx/ezquake-source](https://github.com/hemostx/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · ezQuake client fork for experiments and bug fixes
+- 🆕 [hemostx/ezquake-source](https://github.com/hemostx/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · ezQuake client fork for experiments and bug fixes
 - · [andrestone/ezquake-source](https://github.com/andrestone/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [eb/ezquake-source](https://github.com/eb/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [eb/ezquake-source](https://github.com/eb/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
 - · [g-loot/ezquake-source](https://github.com/g-loot/ezquake-source) — ⭐0 · ? · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [mcz/ezquake-source](https://github.com/mcz/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [jf3218/ezquake-source](https://github.com/jf3218/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [angeld29/ezquake-source](https://github.com/angeld29/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [BorisU7/ezquake-source](https://github.com/BorisU7/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · ezQuake fork to integrate qw262 features
-- · [devnexen/ezquake-source](https://github.com/devnexen/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [evhskurk/ezquake-source](https://github.com/evhskurk/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [mittermichal/ezquake-source](https://github.com/mittermichal/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [jonaslinn/ezquake-source](https://github.com/jonaslinn/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [qirex-rd/ezquake-source](https://github.com/qirex-rd/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [niclaslindstedt/ezquake-source](https://github.com/niclaslindstedt/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [heeen/ezquake-source](https://github.com/heeen/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [mmavova/ezquake-source](https://github.com/mmavova/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · my ezQuake fork
-- · [liback/ezquake-source](https://github.com/liback/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · ezQuake
-- · [javian/ezquake-source](https://github.com/javian/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [anderslindmark/ezquake-source](https://github.com/anderslindmark/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [JosephPecoraro/ezquake-source](https://github.com/JosephPecoraro/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
-- · [MrMoonKr/LeagueModel](https://github.com/MrMoonKr/LeagueModel) — ⭐0 · C++ · ← `Querijn/LeagueModel` · A League of Legends Model Viewer
+- 🆕 [mcz/ezquake-source](https://github.com/mcz/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [jf3218/ezquake-source](https://github.com/jf3218/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [angeld29/ezquake-source](https://github.com/angeld29/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [BorisU7/ezquake-source](https://github.com/BorisU7/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · ezQuake fork to integrate qw262 features
+- 🆕 [devnexen/ezquake-source](https://github.com/devnexen/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [evhskurk/ezquake-source](https://github.com/evhskurk/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [mittermichal/ezquake-source](https://github.com/mittermichal/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [jonaslinn/ezquake-source](https://github.com/jonaslinn/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [qirex-rd/ezquake-source](https://github.com/qirex-rd/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [niclaslindstedt/ezquake-source](https://github.com/niclaslindstedt/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [heeen/ezquake-source](https://github.com/heeen/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [mmavova/ezquake-source](https://github.com/mmavova/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · my ezQuake fork
+- 🆕 [liback/ezquake-source](https://github.com/liback/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · ezQuake
+- 🆕 [javian/ezquake-source](https://github.com/javian/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [anderslindmark/ezquake-source](https://github.com/anderslindmark/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [JosephPecoraro/ezquake-source](https://github.com/JosephPecoraro/ezquake-source) — ⭐0 · C · ← `QW-Group/ezquake-source` · main ezQuake source code base
+- 🆕 [MrMoonKr/LeagueModel](https://github.com/MrMoonKr/LeagueModel) — ⭐0 · C++ · ← `Querijn/LeagueModel` · A League of Legends Model Viewer
 - · [Morilli/LeagueModel](https://github.com/Morilli/LeagueModel) — ⭐0 · C++ · ← `Querijn/LeagueModel` · A League of Legends Model Viewer for your website.
 - 🆕 [LARS-project/imgui-node-editor](https://github.com/LARS-project/imgui-node-editor) — ⭐0 · C++ · ← `R533-Code/imgui-node-editor` · Node Editor built using Dear ImGui
-- · [Plinth-MC/Pojlib](https://github.com/Plinth-MC/Pojlib) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
+- 🆕 [Plinth-MC/Pojlib](https://github.com/Plinth-MC/Pojlib) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [XiaoMeow-1145/Pojlib](https://github.com/XiaoMeow-1145/Pojlib) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [SirLuca100/hol-up-new-fork-time](https://github.com/SirLuca100/hol-up-new-fork-time) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [thejudge156/Pojlib](https://github.com/thejudge156/Pojlib) — ⭐0 · ? · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
-- · [codemonkey85/Pojlib](https://github.com/codemonkey85/Pojlib) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
+- 🆕 [codemonkey85/Pojlib](https://github.com/codemonkey85/Pojlib) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [Cart-Stuff/Po](https://github.com/Cart-Stuff/Po) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [Cart-Stuff/Pojlibus](https://github.com/Cart-Stuff/Pojlibus) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
-- · [Refitted-Team/Pojlib-HEF](https://github.com/Refitted-Team/Pojlib-HEF) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
+- 🆕 [Refitted-Team/Pojlib-HEF](https://github.com/Refitted-Team/Pojlib-HEF) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [Cart-Stuff/Pojlibbuddyy](https://github.com/Cart-Stuff/Pojlibbuddyy) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [TheReal-Flo/Pojlib](https://github.com/TheReal-Flo/Pojlib) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [Cartrigger/Pojlib](https://github.com/Cartrigger/Pojlib) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
 - · [Ezleak/Pojlib](https://github.com/Ezleak/Pojlib) — ⭐0 · C · ← `QuestCraftPlusPlus/Pojlib` · A Minecraft: Java Edition launcher library partially made with the PojavLauncher base.
-- · [asdlei99/R3nzSkinTFT](https://github.com/asdlei99/R3nzSkinTFT) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkinTFT` · Skin changer for Teamfight Tactics (TFT)
+- 🆕 [asdlei99/R3nzSkinTFT](https://github.com/asdlei99/R3nzSkinTFT) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkinTFT` · Skin changer for Teamfight Tactics (TFT)
 - · [cxy-yanggod/R3nzSkinTFT](https://github.com/cxy-yanggod/R3nzSkinTFT) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkinTFT` · Skin changer for Teamfight Tactics (TFT)
 - · [SwRaw/roc-optiq](https://github.com/SwRaw/roc-optiq) — ⭐0 · ? · ← `ROCm/roc-optiq` · A visualizer for the ROCm Profiler Tools 
 - · [avansick-amd/roc-optiq](https://github.com/avansick-amd/roc-optiq) — ⭐0 · ? · ← `ROCm/roc-optiq` · A visualizer for the ROCm Profiler Tools 
-- · [mattwill-amd/roc-optiq](https://github.com/mattwill-amd/roc-optiq) — ⭐0 · C++ · ← `ROCm/roc-optiq` · A visualizer for the ROCm Profiler Tools 
-- · [SolerHo/roc-optiq](https://github.com/SolerHo/roc-optiq) — ⭐0 · C++ · ← `ROCm/roc-optiq` · A visualizer for the ROCm Profiler Tools 
-- · [JamesLewisLiu/573Renderer](https://github.com/JamesLewisLiu/573Renderer) — ⭐0 · C++ · ← `Radioo/573Renderer` · 
-- · [MoYiC6/R3nzSkin-1](https://github.com/MoYiC6/R3nzSkin-1) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [leopoldchou/R3nzSkin](https://github.com/leopoldchou/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [CouplingArtist/R3nzSkin](https://github.com/CouplingArtist/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [Lust5kk/R3nzSkin](https://github.com/Lust5kk/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [Fabali/R3nzSkin](https://github.com/Fabali/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [upane/R3nzSkin](https://github.com/upane/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [sunmanbitch/R3nzSkin](https://github.com/sunmanbitch/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [Auvv66/R3nzSkin](https://github.com/Auvv66/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [Jaroslawx/R3nzSkin](https://github.com/Jaroslawx/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [bighammer-link/R3nzSkin](https://github.com/bighammer-link/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [richaubin/R3nzSkin](https://github.com/richaubin/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
-- · [noexcusez/R3nzSkin_mod](https://github.com/noexcusez/R3nzSkin_mod) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [mattwill-amd/roc-optiq](https://github.com/mattwill-amd/roc-optiq) — ⭐0 · C++ · ← `ROCm/roc-optiq` · A visualizer for the ROCm Profiler Tools 
+- 🆕 [SolerHo/roc-optiq](https://github.com/SolerHo/roc-optiq) — ⭐0 · C++ · ← `ROCm/roc-optiq` · A visualizer for the ROCm Profiler Tools 
+- 🆕 [JamesLewisLiu/573Renderer](https://github.com/JamesLewisLiu/573Renderer) — ⭐0 · C++ · ← `Radioo/573Renderer` · 
+- 🆕 [MoYiC6/R3nzSkin-1](https://github.com/MoYiC6/R3nzSkin-1) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [leopoldchou/R3nzSkin](https://github.com/leopoldchou/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [CouplingArtist/R3nzSkin](https://github.com/CouplingArtist/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [Lust5kk/R3nzSkin](https://github.com/Lust5kk/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [Fabali/R3nzSkin](https://github.com/Fabali/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [upane/R3nzSkin](https://github.com/upane/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [sunmanbitch/R3nzSkin](https://github.com/sunmanbitch/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [Auvv66/R3nzSkin](https://github.com/Auvv66/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [Jaroslawx/R3nzSkin](https://github.com/Jaroslawx/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [bighammer-link/R3nzSkin](https://github.com/bighammer-link/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [richaubin/R3nzSkin](https://github.com/richaubin/R3nzSkin) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
+- 🆕 [noexcusez/R3nzSkin_mod](https://github.com/noexcusez/R3nzSkin_mod) — ⭐0 · C++ · ← `R3nzTheCodeGOD/R3nzSkin` · Skin changer for League of Legends (LOL)
 - 🆕 [boudarbala/ImStudio](https://github.com/boudarbala/ImStudio) — ⭐0 · C++ · ← `Raais/ImStudio` · Real-time GUI layout designer for Dear ImGui
 - 🆕 [clayne/ImStudio](https://github.com/clayne/ImStudio) — ⭐0 · C++ · ← `Raais/ImStudio` · Real-time GUI layout creator for Dear ImGui
 - 🆕 [Christian-Prather/ImStudio](https://github.com/Christian-Prather/ImStudio) — ⭐0 · C++ · ← `Raais/ImStudio` · Real-time GUI layout creator for Dear ImGui
@@ -5063,9 +5597,9 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [Chaos192/Nexus](https://github.com/Chaos192/Nexus) — ⭐0 · C++ · ← `RaidcoreGG/Nexus` · An Addon Host for Guild Wars 2. Handling loading & updating addons and provides a mod API.
 - · [belst/Nexus](https://github.com/belst/Nexus) — ⭐0 · C++ · ← `RaidcoreGG/Nexus` · An Addon Host for Guild Wars 2. Handling loading & updating addons and provides a mod API.
 - 🆕 [clayne/LegitProfiler](https://github.com/clayne/LegitProfiler) — ⭐0 · C++ · ← `Raikiri/LegitProfiler` · A simple ImGui component for rendering profiling data
-- · [reljw/ATLAS-Client](https://github.com/reljw/ATLAS-Client) — ⭐0 · C++ · ← `Ralzify/ATLAS-Client` · 
-- · [Z3R0339/ATLAS-Client](https://github.com/Z3R0339/ATLAS-Client) — ⭐0 · C++ · ← `Ralzify/ATLAS-Client` · 
-- · [Tokaroy/SkywardRecomp](https://github.com/Tokaroy/SkywardRecomp) — ⭐0 · C · ← `Ramasanjaya22/SkywardRecomp` · Work-in-progress Skyward Sword HD static recompilation (Windows/Vulkan). Unofficial, not affiliated 
+- 🆕 [reljw/ATLAS-Client](https://github.com/reljw/ATLAS-Client) — ⭐0 · C++ · ← `Ralzify/ATLAS-Client` · 
+- 🆕 [Z3R0339/ATLAS-Client](https://github.com/Z3R0339/ATLAS-Client) — ⭐0 · C++ · ← `Ralzify/ATLAS-Client` · 
+- 🆕 [Tokaroy/SkywardRecomp](https://github.com/Tokaroy/SkywardRecomp) — ⭐0 · C · ← `Ramasanjaya22/SkywardRecomp` · Work-in-progress Skyward Sword HD static recompilation (Windows/Vulkan). Unofficial, not affiliated 
 - · [justin-delano/Rubylight](https://github.com/justin-delano/Rubylight) — ⭐0 · ? · ← `RamazanKara/Rubylight` · Free, open-source game-streaming host for Windows PCs with AMD Radeon or NVIDIA graphics. Play your 
 - · [umbertomarotta/Rubylight](https://github.com/umbertomarotta/Rubylight) — ⭐0 · Rust · ← `RamazanKara/Rubylight` · Free, open-source game-streaming host for Windows PCs with AMD Radeon or NVIDIA graphics. Play your 
 - · [richardlhsim-oss/NightJar-Enhanced](https://github.com/richardlhsim-oss/NightJar-Enhanced) — ⭐0 · Java · ← `RamazanKara/nightjar` · Play your PC games on your phone, handheld, Android TV, Fire TV, Windows or Linux. Free and open sou
@@ -5073,124 +5607,124 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - 🆕 [chapeupimenta-byte/ShaolinMonks-Android](https://github.com/chapeupimenta-byte/ShaolinMonks-Android) — ⭐0 · C++ · ← `RanggaCasper/ShaolinMonks-Android` · Unofficial Android (arm64) port of Mortal Kombat: Shaolin Monks (Xbox), statically recompiled with X
 - 🆕 [UnknuwProjects/ShaolinMonks-Android](https://github.com/UnknuwProjects/ShaolinMonks-Android) — ⭐0 · C++ · ← `RanggaCasper/ShaolinMonks-Android` · Unofficial Android (arm64) port of Mortal Kombat: Shaolin Monks (Xbox), statically recompiled with X
 - · [CMurtagh-LGTM/cute_framework](https://github.com/CMurtagh-LGTM/cute_framework) — ⭐0 · ? · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [t0byn/cute_framework](https://github.com/t0byn/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [feiyunwill/cute_framework](https://github.com/feiyunwill/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [wwderw/cute_framework](https://github.com/wwderw/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [theopechli/cute_framework](https://github.com/theopechli/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [pusewicz/cute_framework](https://github.com/pusewicz/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [yangruihan/cute_framework](https://github.com/yangruihan/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [MetalMaxMX/cute_framework](https://github.com/MetalMaxMX/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [t0byn/cute_framework](https://github.com/t0byn/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [feiyunwill/cute_framework](https://github.com/feiyunwill/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [wwderw/cute_framework](https://github.com/wwderw/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [theopechli/cute_framework](https://github.com/theopechli/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [pusewicz/cute_framework](https://github.com/pusewicz/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [yangruihan/cute_framework](https://github.com/yangruihan/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [MetalMaxMX/cute_framework](https://github.com/MetalMaxMX/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
 - · [bullno1/cute_framework](https://github.com/bullno1/cute_framework) — ⭐0 · ? · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [ogam/cute_framework](https://github.com/ogam/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [waldnercharles/cute_framework](https://github.com/waldnercharles/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
-- · [edmondburnett/cute_framework](https://github.com/edmondburnett/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [ogam/cute_framework](https://github.com/ogam/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [waldnercharles/cute_framework](https://github.com/waldnercharles/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
+- 🆕 [edmondburnett/cute_framework](https://github.com/edmondburnett/cute_framework) — ⭐0 · C · ← `RandyGaul/cute_framework` · The *cutest* framework out there for creating 2D games in C++!
 - 🆕 [bogaa/SC4EdImGui](https://github.com/bogaa/SC4EdImGui) — ⭐0 · C++ · ← `RasmusKarlsson/SC4EdImGui` · A fork of SC4Ed remade with Imgui
 - · [Gast114/SuperCastlevaniaIvSNESRecomp](https://github.com/Gast114/SuperCastlevaniaIvSNESRecomp) — ⭐0 · Python · ← `RasmusKarlsson/SuperCastlevaniaIvSNESRecomp` · Native Super Castlevania IV recompilation with widescreen, save states, rewind, and ImGui settings
-- · [Wuabo/ragekit](https://github.com/Wuabo/ragekit) — ⭐0 · C++ · ← `RatPrez/ragekit` · C++20 library for reading and writing GTA V (RAGE) files: models, textures, collision, maps, meta/PS
-- · [P-lauski/ragekit](https://github.com/P-lauski/ragekit) — ⭐0 · C++ · ← `RatPrez/ragekit` · C++20 library for reading and writing GTA V (RAGE) files: models, textures, collision, maps, meta/PS
+- 🆕 [Wuabo/ragekit](https://github.com/Wuabo/ragekit) — ⭐0 · C++ · ← `RatPrez/ragekit` · C++20 library for reading and writing GTA V (RAGE) files: models, textures, collision, maps, meta/PS
+- 🆕 [P-lauski/ragekit](https://github.com/P-lauski/ragekit) — ⭐0 · C++ · ← `RatPrez/ragekit` · C++20 library for reading and writing GTA V (RAGE) files: models, textures, collision, maps, meta/PS
 - · [SuperCocoPower/rw-anticheat](https://github.com/SuperCocoPower/rw-anticheat) — ⭐0 · Lua · ← `RaweRwe/rw-anticheat` · Open Source AntiCheat
 - · [bgamez23/rw-anticheat](https://github.com/bgamez23/rw-anticheat) — ⭐0 · Lua · ← `RaweRwe/rw-anticheat` · Open Source AntiCheat
-- · [pavledev/ReHitman](https://github.com/pavledev/ReHitman) — ⭐0 · C++ · ← `ReGlacier/ReHitman` · Hitman Gen 1 Reverse Engineering Project
-- · [AnthonyFuller/ReHitman](https://github.com/AnthonyFuller/ReHitman) — ⭐0 · C++ · ← `ReGlacier/ReHitman` · Hitman Gen 1 Reverse Engineering Project
-- · [ipoopedmypantsuups/ReHitman](https://github.com/ipoopedmypantsuups/ReHitman) — ⭐0 · C++ · ← `ReGlacier/ReHitman` · Hitman Gen 1 Reverse Engineering Project
+- 🆕 [pavledev/ReHitman](https://github.com/pavledev/ReHitman) — ⭐0 · C++ · ← `ReGlacier/ReHitman` · Hitman Gen 1 Reverse Engineering Project
+- 🆕 [AnthonyFuller/ReHitman](https://github.com/AnthonyFuller/ReHitman) — ⭐0 · C++ · ← `ReGlacier/ReHitman` · Hitman Gen 1 Reverse Engineering Project
+- 🆕 [ipoopedmypantsuups/ReHitman](https://github.com/ipoopedmypantsuups/ReHitman) — ⭐0 · C++ · ← `ReGlacier/ReHitman` · Hitman Gen 1 Reverse Engineering Project
 - 🆕 [Bennydergoat/vesta](https://github.com/Bennydergoat/vesta) — ⭐0 · C++ · ← `Read1dno/vesta` · Open-source external Counter-Strike 2 cheat with DX11 ESP/chams, aim and trigger tools, grenade help
 - 🆕 [transrightsarehumanrights/vesta](https://github.com/transrightsarehumanrights/vesta) — ⭐0 · C++ · ← `Read1dno/vesta` · Open-source external Counter-Strike 2 cheat with DX11 ESP/chams, aim and trigger tools, grenade help
 - 🆕 [fnv1a-hash/vesta](https://github.com/fnv1a-hash/vesta) — ⭐0 · C++ · ← `Read1dno/vesta` · Open-source external Counter-Strike 2 cheat with DX11 ESP/chams, aim and trigger tools, grenade help
-- · [Liborsaf/openxr-steamvr-passthrough](https://github.com/Liborsaf/openxr-steamvr-passthrough) — ⭐0 · C++ · ← `Rectus/openxr-steamvr-passthrough` · OpenXR API Layer for SteamVR camera passthrough
-- · [williamsonm/E3Next](https://github.com/williamsonm/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [admin1701/E3Next](https://github.com/admin1701/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [andude2/E3Next](https://github.com/andude2/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [jbirby2/E3Next](https://github.com/jbirby2/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [doubledgedboard/E3Next](https://github.com/doubledgedboard/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [chadw/RekkasE3Next](https://github.com/chadw/RekkasE3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [ckrahn/E3Next](https://github.com/ckrahn/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [jamescd23/E3Next](https://github.com/jamescd23/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [blingeorkl/E3Next](https://github.com/blingeorkl/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [DatBear/E3Next](https://github.com/DatBear/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [clayrupe650/E3Next](https://github.com/clayrupe650/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · E3Next
-- · [Atomfusion1/E3Next](https://github.com/Atomfusion1/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [HRM0/E3Next](https://github.com/HRM0/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [TheVons/E3Next](https://github.com/TheVons/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
-- · [Lyricalpanda/E3Next](https://github.com/Lyricalpanda/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [Liborsaf/openxr-steamvr-passthrough](https://github.com/Liborsaf/openxr-steamvr-passthrough) — ⭐0 · C++ · ← `Rectus/openxr-steamvr-passthrough` · OpenXR API Layer for SteamVR camera passthrough
+- 🆕 [williamsonm/E3Next](https://github.com/williamsonm/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [admin1701/E3Next](https://github.com/admin1701/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [andude2/E3Next](https://github.com/andude2/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [jbirby2/E3Next](https://github.com/jbirby2/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [doubledgedboard/E3Next](https://github.com/doubledgedboard/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [chadw/RekkasE3Next](https://github.com/chadw/RekkasE3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [ckrahn/E3Next](https://github.com/ckrahn/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [jamescd23/E3Next](https://github.com/jamescd23/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [blingeorkl/E3Next](https://github.com/blingeorkl/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [DatBear/E3Next](https://github.com/DatBear/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [clayrupe650/E3Next](https://github.com/clayrupe650/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · E3Next
+- 🆕 [Atomfusion1/E3Next](https://github.com/Atomfusion1/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [HRM0/E3Next](https://github.com/HRM0/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [TheVons/E3Next](https://github.com/TheVons/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
+- 🆕 [Lyricalpanda/E3Next](https://github.com/Lyricalpanda/E3Next) — ⭐0 · C# · ← `RekkasGit/E3Next` · 
 - · [Ahmedazim7804/relic](https://github.com/Ahmedazim7804/relic) — ⭐0 · Dart · ← `RelicSync/relic` · Relic is the open-source, end-to-end encrypted clipboard manager. Everything you ever copy, indexed 
 - · [JumpToSkyFree/arvis](https://github.com/JumpToSkyFree/arvis) — ⭐0 · ? · ← `Rennn0/arvis` · cross-platform lightweight http client
-- · [Jamiras/RASnes9x](https://github.com/Jamiras/RASnes9x) — ⭐0 · C++ · ← `RetroAchievements/RASnes9x` · SNES emulator with RetroAchievements support (modified version of snes9x)
+- 🆕 [Jamiras/RASnes9x](https://github.com/Jamiras/RASnes9x) — ⭐0 · C++ · ← `RetroAchievements/RASnes9x` · SNES emulator with RetroAchievements support (modified version of snes9x)
 - · [dheater/Ventilator](https://github.com/dheater/Ventilator) — ⭐0 · C++ · ← `RespiraWorks/Ventilator` · RespiraWorks open source ventilator monorepo for all systems, hardware and software design. This pro
 - · [sienna0127/VentilatorSoftware](https://github.com/sienna0127/VentilatorSoftware) — ⭐0 · C++ · ← `RespiraWorks/Ventilator` · Common repo for all ventilator software
 - · [jkff/VentilatorSoftware](https://github.com/jkff/VentilatorSoftware) — ⭐0 · ? · ← `RespiraWorks/Ventilator` · Common repo for all ventilator software
 - · [ianballou/VentilatorSoftware](https://github.com/ianballou/VentilatorSoftware) — ⭐0 · C++ · ← `RespiraWorks/Ventilator` · Common repo for all ventilator software
-- · [marklove5102/nodegraph](https://github.com/marklove5102/nodegraph) — ⭐0 · C++ · ← `Rezonality/nodegraph` · NodeGraph - A simple directed graph with visualization UI.
-- · [Aritile/zing](https://github.com/Aritile/zing) — ⭐0 · C · ← `Rezonality/zing` · Audio Integration Library
-- · [marklove5102/zing](https://github.com/marklove5102/zing) — ⭐0 · C · ← `Rezonality/zing` · Audio Integration Library
-- · [jackwboynton/zep](https://github.com/jackwboynton/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [hartmannathan/zep](https://github.com/hartmannathan/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [jrcribb/zep](https://github.com/jrcribb/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [nyuruN/zep](https://github.com/nyuruN/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [MrMoonlight26/zep](https://github.com/MrMoonlight26/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [miscdebris/zep](https://github.com/miscdebris/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [fezjo/zep](https://github.com/fezjo/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [corum/zep](https://github.com/corum/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [mfkiwl/zep](https://github.com/mfkiwl/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [totalgee/zep](https://github.com/totalgee/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [algts/zep](https://github.com/algts/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [meshula/zep](https://github.com/meshula/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [aiekick/zep](https://github.com/aiekick/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [marklove5102/nodegraph](https://github.com/marklove5102/nodegraph) — ⭐0 · C++ · ← `Rezonality/nodegraph` · NodeGraph - A simple directed graph with visualization UI.
+- 🆕 [Aritile/zing](https://github.com/Aritile/zing) — ⭐0 · C · ← `Rezonality/zing` · Audio Integration Library
+- 🆕 [marklove5102/zing](https://github.com/marklove5102/zing) — ⭐0 · C · ← `Rezonality/zing` · Audio Integration Library
+- 🆕 [jackwboynton/zep](https://github.com/jackwboynton/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [hartmannathan/zep](https://github.com/hartmannathan/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [jrcribb/zep](https://github.com/jrcribb/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [nyuruN/zep](https://github.com/nyuruN/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [MrMoonlight26/zep](https://github.com/MrMoonlight26/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [miscdebris/zep](https://github.com/miscdebris/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [fezjo/zep](https://github.com/fezjo/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [corum/zep](https://github.com/corum/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [mfkiwl/zep](https://github.com/mfkiwl/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [totalgee/zep](https://github.com/totalgee/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [algts/zep](https://github.com/algts/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [meshula/zep](https://github.com/meshula/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [aiekick/zep](https://github.com/aiekick/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
 - · [gitter-badger/zep](https://github.com/gitter-badger/zep) — ⭐0 · ? · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [etorth/zep](https://github.com/etorth/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
-- · [SkyeAmphi/flycast-vmuconn](https://github.com/SkyeAmphi/flycast-vmuconn) — ⭐0 · C++ · ← `RikkiGibson/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
+- 🆕 [etorth/zep](https://github.com/etorth/zep) — ⭐0 · C++ · ← `Rezonality/zep` · Zep - An embeddable editor, with optional support for using vim keystrokes. 
+- 🆕 [SkyeAmphi/flycast-vmuconn](https://github.com/SkyeAmphi/flycast-vmuconn) — ⭐0 · C++ · ← `RikkiGibson/flycast` · Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
 - · [machinewrapped/SavageWindRecomp](https://github.com/machinewrapped/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [heitorpagotto/SavageWindRecomp-mp](https://github.com/heitorpagotto/SavageWindRecomp-mp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [Quorthon13/SavageWindRecomp](https://github.com/Quorthon13/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [paulodalves/SavageWindRecomp](https://github.com/paulodalves/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [oxforevero/SavageWindRecomp](https://github.com/oxforevero/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [paulodalves/SavageWindRecomp](https://github.com/paulodalves/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [oxforevero/SavageWindRecomp](https://github.com/oxforevero/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [Maleriandro/SavageWindRecomp](https://github.com/Maleriandro/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [Dgmtnz/SavageWindRecomp](https://github.com/Dgmtnz/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [hyaden/SavageWindRecomp](https://github.com/hyaden/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [AlexGuedesSilva/SavageWindRecomp](https://github.com/AlexGuedesSilva/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [Dgmtnz/SavageWindRecomp](https://github.com/Dgmtnz/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [hyaden/SavageWindRecomp](https://github.com/hyaden/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [AlexGuedesSilva/SavageWindRecomp](https://github.com/AlexGuedesSilva/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [jfpaardoo/SavageWindRecomp](https://github.com/jfpaardoo/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [devall96/SavageWindRecomp](https://github.com/devall96/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [biubiaji/SavageWindRecomp](https://github.com/biubiaji/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [soarchen2k/SavageWindRecomp](https://github.com/soarchen2k/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [qiyuey/SavageWindRecomp](https://github.com/qiyuey/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [rburlette/savagewindrecomp](https://github.com/rburlette/savagewindrecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [igeligel/SavageWindRecomp](https://github.com/igeligel/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [biubiaji/SavageWindRecomp](https://github.com/biubiaji/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [soarchen2k/SavageWindRecomp](https://github.com/soarchen2k/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [qiyuey/SavageWindRecomp](https://github.com/qiyuey/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [rburlette/savagewindrecomp](https://github.com/rburlette/savagewindrecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [igeligel/SavageWindRecomp](https://github.com/igeligel/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [WaterMoonMirror/SavageWindRecomp](https://github.com/WaterMoonMirror/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [CaptainTuckerRvB/SavageWindRecomp](https://github.com/CaptainTuckerRvB/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [CaptainTuckerRvB/SavageWindRecomp](https://github.com/CaptainTuckerRvB/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [EduardoCOliveira-tech/SavageWindRecomp](https://github.com/EduardoCOliveira-tech/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [leonardo-spy/SavageWindRecomp](https://github.com/leonardo-spy/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [LloydNicholson/SavageWindRecomp](https://github.com/LloydNicholson/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [sasantos/SavageWindRecomp](https://github.com/sasantos/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [k-carbonatedtea/SavageWindRecomp](https://github.com/k-carbonatedtea/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [LloydNicholson/SavageWindRecomp](https://github.com/LloydNicholson/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [sasantos/SavageWindRecomp](https://github.com/sasantos/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [k-carbonatedtea/SavageWindRecomp](https://github.com/k-carbonatedtea/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [rvsting/SavageWindRecomp](https://github.com/rvsting/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [langcunfu/SavageWindRecomp](https://github.com/langcunfu/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [langcunfu/SavageWindRecomp](https://github.com/langcunfu/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [simonwjackson/SavageWindRecomp](https://github.com/simonwjackson/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [sabeliam/SavageWindRecomp](https://github.com/sabeliam/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [Fayberr/SavageWindRecomp](https://github.com/Fayberr/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [Ewan-yu/SavageWindRecomp](https://github.com/Ewan-yu/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [Ewan-yu/SavageWindRecomp](https://github.com/Ewan-yu/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [byluki/SavageWindRecomp](https://github.com/byluki/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Fork SavageWindRecomp with Achivement system
-- · [mihntam/SavageWindRecomp](https://github.com/mihntam/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [xuhom/SavageWindRecomp](https://github.com/xuhom/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [guicelso/SavageWindRecomp](https://github.com/guicelso/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [mihntam/SavageWindRecomp](https://github.com/mihntam/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [xuhom/SavageWindRecomp](https://github.com/xuhom/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [guicelso/SavageWindRecomp](https://github.com/guicelso/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [YmirxUwu/SavageWindRecomp](https://github.com/YmirxUwu/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [frankjniu/SavageWindRecomp](https://github.com/frankjniu/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [Vinc098/SavageWindRecomp](https://github.com/Vinc098/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [feiyunwill/SavageWindRecomp](https://github.com/feiyunwill/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [conongnang/SavageWindRecomp](https://github.com/conongnang/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [thurahtetaung/SavageWindRecomp](https://github.com/thurahtetaung/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [frankjniu/SavageWindRecomp](https://github.com/frankjniu/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [Vinc098/SavageWindRecomp](https://github.com/Vinc098/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [feiyunwill/SavageWindRecomp](https://github.com/feiyunwill/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [conongnang/SavageWindRecomp](https://github.com/conongnang/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
+- 🆕 [thurahtetaung/SavageWindRecomp](https://github.com/thurahtetaung/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
 - · [Yiozolm/SavageWindRecomp](https://github.com/Yiozolm/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) fo
-- · [Elizabethtwo/SavageWindRecomp](https://github.com/Elizabethtwo/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.8.2) fo
+- 🆕 [Elizabethtwo/SavageWindRecomp](https://github.com/Elizabethtwo/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.8.2) fo
 - · [Paimonshen/SavageWindRecomp](https://github.com/Paimonshen/SavageWindRecomp) — ⭐0 · ? · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.8.2) fo
-- · [uifor/SavageWindRecomp](https://github.com/uifor/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.8.2) fo
-- · [johnpetersa19/SavageWindRecomp](https://github.com/johnpetersa19/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.8.2) fo
-- · [Zanzibar82/DaedalusX64-vitaGL](https://github.com/Zanzibar82/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
+- 🆕 [uifor/SavageWindRecomp](https://github.com/uifor/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.8.2) fo
+- 🆕 [johnpetersa19/SavageWindRecomp](https://github.com/johnpetersa19/SavageWindRecomp) — ⭐0 · C · ← `Revivedx/SavageWindRecomp` · Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.8.2) fo
+- 🆕 [Zanzibar82/DaedalusX64-vitaGL](https://github.com/Zanzibar82/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
 - · [Cass128/DaedalusX64-vitaGL](https://github.com/Cass128/DaedalusX64-vitaGL) — ⭐0 · ? · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
-- · [Sulter/DaedalusX64-vitaGL](https://github.com/Sulter/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
+- 🆕 [Sulter/DaedalusX64-vitaGL](https://github.com/Sulter/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
 - · [coestergaard/DaedalusX64-vitaGL](https://github.com/coestergaard/DaedalusX64-vitaGL) — ⭐0 · ? · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
-- · [Shinriji/DaedalusX64-vitaGL](https://github.com/Shinriji/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
-- · [f2pwn/DaedalusX64-vitaGL](https://github.com/f2pwn/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
-- · [Electric1447/DaedalusX64-vitaGL](https://github.com/Electric1447/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
-- · [JuanVCS/DaedalusX64-vitaGL](https://github.com/JuanVCS/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
-- · [wuyingnan/gobot](https://github.com/wuyingnan/gobot) — ⭐0 · C++ · ← `RobSimulatorGroup/gobot` · Go, robot go! 
+- 🆕 [Shinriji/DaedalusX64-vitaGL](https://github.com/Shinriji/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
+- 🆕 [f2pwn/DaedalusX64-vitaGL](https://github.com/f2pwn/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
+- 🆕 [Electric1447/DaedalusX64-vitaGL](https://github.com/Electric1447/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
+- 🆕 [JuanVCS/DaedalusX64-vitaGL](https://github.com/JuanVCS/DaedalusX64-vitaGL) — ⭐0 · C++ · ← `Rinnegatamante/DaedalusX64-vitaGL` · Daedalus X64 port for PSVITA through vitaGL.
+- 🆕 [wuyingnan/gobot](https://github.com/wuyingnan/gobot) — ⭐0 · C++ · ← `RobSimulatorGroup/gobot` · Go, robot go! 
 - 🆕 [GameDev-Masters/raylib-tmx](https://github.com/GameDev-Masters/raylib-tmx) — ⭐0 · C · ← `RobLoach/raylib-tmx` · Load Tiled .tmx files for tile maps in raylib, using the TMX C Loader.
 - 🆕 [IoriBranford/raylib-tmx](https://github.com/IoriBranford/raylib-tmx) — ⭐0 · C · ← `RobLoach/raylib-tmx` · Load Tiled .tmx files for tile maps in raylib, using the TMX C Loader.
 - 🆕 [brccabral/raylib-tmx](https://github.com/brccabral/raylib-tmx) — ⭐0 · C · ← `RobLoach/raylib-tmx` · Load Tiled .tmx files for tile maps in raylib, using the TMX C Loader.
@@ -5198,52 +5732,52 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [mattj1/raylib-tmx](https://github.com/mattj1/raylib-tmx) — ⭐0 · ? · ← `RobLoach/raylib-tmx` · Load Tiled .tmx files for tile maps in raylib, using the TMX C Loader.
 - 🆕 [NorthernAI-coder/holoinjector](https://github.com/NorthernAI-coder/holoinjector) — ⭐0 · C++ · ← `Romop5/holoinjector` · An application-agnostic conversion layer from single-view to 3D (autostereoscopic) display for OpenG
 - 🆕 [insaneman42/TeamFortress2-Linux-Internal](https://github.com/insaneman42/TeamFortress2-Linux-Internal) — ⭐0 · C++ · ← `RosneTF2/TeamFortress2-Linux-Internal` · An internal cheat for the game Team Fortress 2 running on the Linux kernel.
-- · [clayne/rapp](https://github.com/clayne/rapp) — ⭐0 · C · ← `RudjiGames/rapp` · Cross-platform entry point library
-- · [disturb16/ssbu-recomp](https://github.com/disturb16/ssbu-recomp) — ⭐0 · C · ← `Rsoto95/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
+- 🆕 [clayne/rapp](https://github.com/clayne/rapp) — ⭐0 · C · ← `RudjiGames/rapp` · Cross-platform entry point library
+- 🆕 [disturb16/ssbu-recomp](https://github.com/disturb16/ssbu-recomp) — ⭐0 · C · ← `Rsoto95/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
 - · [BrixW/ssbu-recomp](https://github.com/BrixW/ssbu-recomp) — ⭐0 · ? · ← `Rsoto95/ssbu-recomp` · Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and run
 - · [shonker/PlagueRust](https://github.com/shonker/PlagueRust) — ⭐0 · C++ · ← `Rydersel/PlagueRust` · External Rust Recoil Cheat
 - · [Xarishark/OCTR-NitroFueled-PC](https://github.com/Xarishark/OCTR-NitroFueled-PC) — ⭐0 · ? · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
 - · [Erluinzo/OCTR-NitroFueled-PC](https://github.com/Erluinzo/OCTR-NitroFueled-PC) — ⭐0 · ? · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
-- · [Kyouko8/OCTR-NitroFueled-PC](https://github.com/Kyouko8/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
-- · [Enrique-Ale/OCTR-NitroFueled-PC](https://github.com/Enrique-Ale/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
-- · [haglazpl/OCTR-NitroFueled-PC](https://github.com/haglazpl/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
-- · [trefeon/OCTR-NitroFueled-PC](https://github.com/trefeon/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental CTR: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows-focused fork: one-cl
-- · [amscova/OCTR-NitroFueled-PC](https://github.com/amscova/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
+- 🆕 [Kyouko8/OCTR-NitroFueled-PC](https://github.com/Kyouko8/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
+- 🆕 [Enrique-Ale/OCTR-NitroFueled-PC](https://github.com/Enrique-Ale/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
+- 🆕 [haglazpl/OCTR-NitroFueled-PC](https://github.com/haglazpl/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
+- 🆕 [trefeon/OCTR-NitroFueled-PC](https://github.com/trefeon/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental CTR: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows-focused fork: one-cl
+- 🆕 [amscova/OCTR-NitroFueled-PC](https://github.com/amscova/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
 - · [SoyAlejandroCalixto/OCTR-NitroFueled-PC](https://github.com/SoyAlejandroCalixto/OCTR-NitroFueled-PC) — ⭐0 · ? · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
-- · [n0buholic/OCTR-NitroFueled-PC](https://github.com/n0buholic/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
-- · [Vo1dTear/OCTR-NitroFueled-PC](https://github.com/Vo1dTear/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
+- 🆕 [n0buholic/OCTR-NitroFueled-PC](https://github.com/n0buholic/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
+- 🆕 [Vo1dTear/OCTR-NitroFueled-PC](https://github.com/Vo1dTear/OCTR-NitroFueled-PC) — ⭐0 · C++ · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
 - · [tcosi/OCTR-NitroFueled-PC](https://github.com/tcosi/OCTR-NitroFueled-PC) — ⭐0 · ? · ← `Ryu7w7/OCTR-NitroFueled-PC` · Experimental Online Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows
-- · [Xiaobin0860/Akebi-PacketSniffer](https://github.com/Xiaobin0860/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
-- · [assBuk/Akebi-PacketSniffer](https://github.com/assBuk/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
-- · [wkavenger/Akebi-PacketSniffer](https://github.com/wkavenger/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
-- · [Secretboy-SMR/Akebi-PacketSniffer](https://github.com/Secretboy-SMR/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
-- · [yquan162/Akebi-PacketSniffer](https://github.com/yquan162/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
-- · [BennyExtreme00/Akebi-PacketSniffer](https://github.com/BennyExtreme00/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
-- · [violesec/Akebi-No-Hana-PacketSniffer](https://github.com/violesec/Akebi-No-Hana-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
-- · [NctimeAza/Akebi-PacketSniffer](https://github.com/NctimeAza/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [Xiaobin0860/Akebi-PacketSniffer](https://github.com/Xiaobin0860/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [assBuk/Akebi-PacketSniffer](https://github.com/assBuk/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [wkavenger/Akebi-PacketSniffer](https://github.com/wkavenger/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [Secretboy-SMR/Akebi-PacketSniffer](https://github.com/Secretboy-SMR/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [yquan162/Akebi-PacketSniffer](https://github.com/yquan162/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [BennyExtreme00/Akebi-PacketSniffer](https://github.com/BennyExtreme00/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [violesec/Akebi-No-Hana-PacketSniffer](https://github.com/violesec/Akebi-No-Hana-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
+- 🆕 [NctimeAza/Akebi-PacketSniffer](https://github.com/NctimeAza/Akebi-PacketSniffer) — ⭐0 · C++ · ← `RyujinZX/Akebi-PacketSniffer` · Simple packet sniffer for some semi online game.
 - · [Akionka/SL-MP](https://github.com/Akionka/SL-MP) — ⭐0 · Lua · ← `SLMP-Team/SLMP` · OpenSource GTA: San Andreas Multiplayer based on Lua Language
 - · [fengjixuchui/goldsrc-monitor](https://github.com/fengjixuchui/goldsrc-monitor) — ⭐0 · CMake · ← `SNMetamorph/goldsrc-monitor` · Simple instrument for researching/debugging games which based on GoldSrc engine
-- · [candyssux/PrimeXT](https://github.com/candyssux/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modernized toolkit for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new featur
-- · [APAmk2/PrimeXT](https://github.com/APAmk2/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modernized toolkit for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new featur
-- · [ololoken/PrimeXT](https://github.com/ololoken/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modernized toolkit for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new featur
-- · [RayDyar67/PrimeXT](https://github.com/RayDyar67/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new fe
-- · [Hammermaps-DEV/PrimeXT-Updated](https://github.com/Hammermaps-DEV/PrimeXT-Updated) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer 
-- · [valina354/PrimeXT](https://github.com/valina354/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new fe
-- · [PersonForever/PrimeXT](https://github.com/PersonForever/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new fe
+- 🆕 [candyssux/PrimeXT](https://github.com/candyssux/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modernized toolkit for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new featur
+- 🆕 [APAmk2/PrimeXT](https://github.com/APAmk2/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modernized toolkit for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new featur
+- 🆕 [ololoken/PrimeXT](https://github.com/ololoken/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modernized toolkit for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new featur
+- 🆕 [RayDyar67/PrimeXT](https://github.com/RayDyar67/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new fe
+- 🆕 [Hammermaps-DEV/PrimeXT-Updated](https://github.com/Hammermaps-DEV/PrimeXT-Updated) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer 
+- 🆕 [valina354/PrimeXT](https://github.com/valina354/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new fe
+- 🆕 [PersonForever/PrimeXT](https://github.com/PersonForever/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new fe
 - · [nekonomicon/PrimeXT](https://github.com/nekonomicon/PrimeXT) — ⭐0 · ? · ← `SNMetamorph/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer 
-- · [BASYIK/ISOLATED_gamedlls](https://github.com/BASYIK/ISOLATED_gamedlls) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
-- · [a1batross/PrimeXT](https://github.com/a1batross/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
-- · [ncuxonaT/PrimeXT](https://github.com/ncuxonaT/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
-- · [TheEVolk/PrimeXT](https://github.com/TheEVolk/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
-- · [ugozapad/PrimeXT](https://github.com/ugozapad/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
-- · [Elinsrc/PrimeXT](https://github.com/Elinsrc/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
+- 🆕 [BASYIK/ISOLATED_gamedlls](https://github.com/BASYIK/ISOLATED_gamedlls) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
+- 🆕 [a1batross/PrimeXT](https://github.com/a1batross/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
+- 🆕 [ncuxonaT/PrimeXT](https://github.com/ncuxonaT/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
+- 🆕 [TheEVolk/PrimeXT](https://github.com/TheEVolk/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
+- 🆕 [ugozapad/PrimeXT](https://github.com/ugozapad/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
+- 🆕 [Elinsrc/PrimeXT](https://github.com/Elinsrc/PrimeXT) — ⭐0 · C++ · ← `SNMetamorph/PrimeXT` · Modern SDK for Xash3D FWGS engine, uses PhysX for physics, has advanced OpenGL renderer with a lot o
 - 🆕 [oktonion/imgui-node-editor](https://github.com/oktonion/imgui-node-editor) — ⭐0 · C++ · ← `SQEX-ALCHEMY/imgui-node-editor` · Node Editor built using Dear ImGui
 - · [echozio/skate-3-rust-engine](https://github.com/echozio/skate-3-rust-engine) — ⭐0 · Rust · ← `SK8-ENGINE/skate-3-rust-engine` · Rust and Bevy skating project based on Skate 3 reverse-engineering research. Game assets not include
 - · [Normal99/skate-3-rust-engine-android](https://github.com/Normal99/skate-3-rust-engine-android) — ⭐0 · ? · ← `SK8-ENGINE/skate-3-rust-engine` · Rust and Bevy skating project based on Skate 3 reverse-engineering research. Game assets not include
 - · [dylan-gluck/skate-3-rust-engine](https://github.com/dylan-gluck/skate-3-rust-engine) — ⭐0 · Rust · ← `SK8-ENGINE/skate-3-rust-engine` · Rust and Bevy skating project based on Skate 3 reverse-engineering research. Game assets not include
-- · [Alquazar/BayoHook](https://github.com/Alquazar/BayoHook) — ⭐0 · C++ · ← `SSSiyan/BayoHook` · 
-- · [muhopensores/BayoHook](https://github.com/muhopensores/BayoHook) — ⭐0 · C++ · ← `SSSiyan/BayoHook` · 
-- · [helia77/glOrthoView](https://github.com/helia77/glOrthoView) — ⭐0 · C · ← `STIM-Lab/glOrthoView` · Template program for a visualization for orthographic slices of a 3D volume
+- 🆕 [Alquazar/BayoHook](https://github.com/Alquazar/BayoHook) — ⭐0 · C++ · ← `SSSiyan/BayoHook` · 
+- 🆕 [muhopensores/BayoHook](https://github.com/muhopensores/BayoHook) — ⭐0 · C++ · ← `SSSiyan/BayoHook` · 
+- 🆕 [helia77/glOrthoView](https://github.com/helia77/glOrthoView) — ⭐0 · C · ← `STIM-Lab/glOrthoView` · Template program for a visualization for orthographic slices of a 3D volume
 - · [TealSeer/imgui-sfml](https://github.com/TealSeer/imgui-sfml) — ⭐0 · ? · ← `SFML/imgui-sfml` · Dear ImGui backend for use with SFML
 - 🆕 [LoveDoLove-Forked-Projects/imgui-sfml](https://github.com/LoveDoLove-Forked-Projects/imgui-sfml) — ⭐0 · C++ · ← `SFML/imgui-sfml` · Dear ImGui backend for use with SFML
 - 🆕 [sysfce2/SFML_imgui-sfml](https://github.com/sysfce2/SFML_imgui-sfml) — ⭐0 · C++ · ← `SFML/imgui-sfml` · Dear ImGui backend for use with SFML (Required by SFML_arc-engine) | (PKGBUILD: https://aur.archlinu
@@ -5294,8 +5828,1077 @@ Her satır = 1 fork. `←` ebeveyni gösterir.
 - · [lanahrone/SOZ-FiveM-Server](https://github.com/lanahrone/SOZ-FiveM-Server) — ⭐0 · TypeScript · ← `SOZ-Faut-etre-Sub/SOZ-FiveM-Server` · SOZ Fivem Server Source Code
 - · [GuiRPP/knox-inventory-PTBR](https://github.com/GuiRPP/knox-inventory-PTBR) — ⭐0 · Lua · ← `SVNTHETIK/knox-inventory` · Knox Inventory - a Tarkov-style UI overhaul for Project Zomboid Build 42 (Lua + Java via ZombieBuddy
 - 🆕 [wj5403293/android_java_imgui](https://github.com/wj5403293/android_java_imgui) — ⭐0 · C · ← `SahilM9098/android_java_imgui` · Android runtime ImGui overlay payload with embedded Java DEX bootstrap, OpenGL ES rendering, touch f
-- · [UffeJakobsen/IceBroLite](https://github.com/UffeJakobsen/IceBroLite) — ⭐0 · C++ · ← `Sakrac/IceBroLite` · External Debugger for VICE 3.5 and higher
-- · [pbakota/IceBroLite](https://github.com/pbakota/IceBroLite) — ⭐0 · C++ · ← `Sakrac/IceBroLite` · External Debugger for VICE 3.5 and higher
-- · [AndyDragon/IceBroLite](https://github.com/AndyDragon/IceBroLite) — ⭐0 · C++ · ← `Sakrac/IceBroLite` · External Debugger for VICE 3.5 and higher
-- · [4evry1/infamous2-port-NX](https://github.com/4evry1/infamous2-port-NX) — ⭐0 · C · ← `SamiEnazi/infamous2-port` · inFAMOUS 2 (PS3) as a native Nintendo Switch program: Setup recompiles YOUR copy on your PC (static 
+- 🆕 [UffeJakobsen/IceBroLite](https://github.com/UffeJakobsen/IceBroLite) — ⭐0 · C++ · ← `Sakrac/IceBroLite` · External Debugger for VICE 3.5 and higher
+- 🆕 [pbakota/IceBroLite](https://github.com/pbakota/IceBroLite) — ⭐0 · C++ · ← `Sakrac/IceBroLite` · External Debugger for VICE 3.5 and higher
+- 🆕 [AndyDragon/IceBroLite](https://github.com/AndyDragon/IceBroLite) — ⭐0 · C++ · ← `Sakrac/IceBroLite` · External Debugger for VICE 3.5 and higher
+- 🆕 [4evry1/infamous2-port-NX](https://github.com/4evry1/infamous2-port-NX) — ⭐0 · C · ← `SamiEnazi/infamous2-port` · inFAMOUS 2 (PS3) as a native Nintendo Switch program: Setup recompiles YOUR copy on your PC (static 
 - · [90th/ImGui-AppKit](https://github.com/90th/ImGui-AppKit) — ⭐0 · ? · ← `SamuelTulach/ImGui-AppKit` · Project template for single-window GUI apps using Dear ImGui
+- 🆕 [diffusion-bkup/PrimeXT](https://github.com/diffusion-bkup/PrimeXT) — ⭐0 · C++ · ← `Aynekko/PrimeXT` · Modern Half-Life 1 SDK for Xash3D FWGS engine, has enhanced graphics and physics and a lot of new fe
+- 🆕 [lf751/dxvk-remix](https://github.com/lf751/dxvk-remix) — ⭐0 · C++ · ← `RemixProjGroup/dxvk-remix` · 
+- 🆕 [Murray2k6/dxvk-remix](https://github.com/Murray2k6/dxvk-remix) — ⭐0 · C++ · ← `RemixProjGroup/dxvk-remix` · 
+- 🆕 [molotof/DeDECTive](https://github.com/molotof/DeDECTive) — ⭐0 · C++ · ← `SarahRoseLives/DeDECTive` · The DECT Toolkit
+- · [GiftedSZN/skidmenu](https://github.com/GiftedSZN/skidmenu) — ⭐0 · Lua · ← `Saudx1/skidmenu` · Skidmenu is a free, open-source lua menu for FiveM.
+- · [NickReagan/SEM_InteractionMenu](https://github.com/NickReagan/SEM_InteractionMenu) — ⭐0 · Lua · ← `Sc0ttM/SEM_InteractionMenu` · Multi Purpose FiveM Interaction Menu
+- · [tencreator/SEM_InteractionMenu_knight](https://github.com/tencreator/SEM_InteractionMenu_knight) — ⭐0 · Lua · ← `Sc0ttM/SEM_InteractionMenu` · Multi Purpose FiveM Interaction Menu made by sc0tt M and modified to work with knight's duty script
+- · [DeckardCain001/SEM_InteractionMenu](https://github.com/DeckardCain001/SEM_InteractionMenu) — ⭐0 · Lua · ← `Sc0ttM/SEM_InteractionMenu` · Multi Purpose FiveM Interaction Menu
+- · [ripper121/ChamberSim-Reloaded](https://github.com/ripper121/ChamberSim-Reloaded) — ⭐0 · HTML · ← `Schildkroet/ChamberSim-Reloaded` · Qt 6 / C++20 interior ballistics tool for handloaders: pressure, energy and velocity curves, load la
+- · [r2d2Proton/glTFStudio123](https://github.com/r2d2Proton/glTFStudio123) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [IvanIsaev/Vulkan-glTF-PBR](https://github.com/IvanIsaev/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [wasahaiah/Vulkan-glTF-PBR](https://github.com/wasahaiah/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [Mu-L/Vulkan-glTF-PBR](https://github.com/Mu-L/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [akav/Vulkan-glTF-PBR](https://github.com/akav/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [xiaohunqupo/Vulkan-glTF-PBR](https://github.com/xiaohunqupo/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [ehtick/Vulkan-glTF-PBR](https://github.com/ehtick/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- · [tuanha1305/Vulkan-glTF-PBR](https://github.com/tuanha1305/Vulkan-glTF-PBR) — ⭐0 · ? · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [qoyooo/Vulkan-glTF-PBR](https://github.com/qoyooo/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [p-brain/Vulkan-glTF-PBR](https://github.com/p-brain/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [TheVaffel/Vulkan-glTF-PBR](https://github.com/TheVaffel/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [fl0at88/Vulkan-glTF-PBR](https://github.com/fl0at88/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- 🆕 [stromaster/Vulkan-glTF-PBR](https://github.com/stromaster/Vulkan-glTF-PBR) — ⭐0 · C++ · ← `SaschaWillems/Vulkan-glTF-PBR` · Physical based rendering with Vulkan using glTF 2.0 models
+- · [Framework-Forge/scully_emotemenu](https://github.com/Framework-Forge/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [Artex3428/scully_emotemenu](https://github.com/Artex3428/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [Acc-Off/scully_emotemenu](https://github.com/Acc-Off/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [0Programmer/scully_emotemenu](https://github.com/0Programmer/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [Vetta1337/scully_emotemenu](https://github.com/Vetta1337/scully_emotemenu) — ⭐0 · ? · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [insoomnia1/scully_emotemenu](https://github.com/insoomnia1/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [StarlingCityDevelopment/scully_emotemenu](https://github.com/StarlingCityDevelopment/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [MarocRP/scully_emotemenu](https://github.com/MarocRP/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [CodexisPhantom/scully_emotemenu](https://github.com/CodexisPhantom/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [The-Blvd-First-Response-RP/scully_emotemenu](https://github.com/The-Blvd-First-Response-RP/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [mri-Qbox-Brasil/scully_emotemenu](https://github.com/mri-Qbox-Brasil/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [Mesrine67/scully_emotemenu](https://github.com/Mesrine67/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [Slewog/scully_emotemenu](https://github.com/Slewog/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [dusan01/scully_emotemenu](https://github.com/dusan01/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [FjamZoo/scully_emotemenu](https://github.com/FjamZoo/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [BlinbD/scully_emotemenu](https://github.com/BlinbD/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [JeyCraft/scully_emotemenu](https://github.com/JeyCraft/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [FAr18/scully_emotemenu](https://github.com/FAr18/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [Dustyy05/scully_emotemenu](https://github.com/Dustyy05/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [lexinor/scully_emotemenu](https://github.com/lexinor/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [TMA-RP/scully_emotemenu](https://github.com/TMA-RP/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [LoyaltyDeadShot/scully_emotemenu](https://github.com/LoyaltyDeadShot/scully_emotemenu) — ⭐0 · Lua · ← `Scullyy/scully_emotemenu` · An emote menu for the FiveM community.
+- · [ngocnhiem/SedulousEngine](https://github.com/ngocnhiem/SedulousEngine) — ⭐0 · Beef · ← `SedulousWorks/SedulousEngine` · Open source game engine written in Beeflang
+- 🆕 [vexheleleldzode/Trickster-Launcher](https://github.com/vexheleleldzode/Trickster-Launcher) — ⭐0 · C++ · ← `Selennoid/Trickster-Launcher` · Trickster Online game launcher, similar to the OG Splash.exe
+- · [felipeaap/TricksterLauncher](https://github.com/felipeaap/TricksterLauncher) — ⭐0 · C++ · ← `Selennoid/Trickster-Launcher` · Trickster Online game launcher, similar to the OG Splash.exe
+- · [huafuge/Csgo-Full-kernel](https://github.com/huafuge/Csgo-Full-kernel) — ⭐0 · ? · ← `Sentient111/Csgo-Full-kernel` · csgo external running from kernelmode
+- · [Gofrettin/ImGUI-Themed-Hook](https://github.com/Gofrettin/ImGUI-Themed-Hook) — ⭐0 · C · ← `SepulTura35/ImGUI-Themed-Hook` ·  can be used for different purposes :D
+- 🆕 [schemadrift/Orta_PC_Recomp](https://github.com/schemadrift/Orta_PC_Recomp) — ⭐0 · C · ← `SeveerJ/Orta_PC_Recomp` · Static Recompilation of Panzer Dragoon Orta, fully AI powered
+- · [heathbrownkeyworks/MagelightUI](https://github.com/heathbrownkeyworks/MagelightUI) — ⭐0 · ? · ← `Severause/MagelightUI` · A GPU-rendered web UI host for Skyrim SE/AE/VR — build mod menus, HUDs and popups as HTML, rendered 
+- 🆕 [zevck/MagelightUI](https://github.com/zevck/MagelightUI) — ⭐0 · C++ · ← `Severause/MagelightUI` · A GPU-rendered web UI host for Skyrim SE/AE/VR — build mod menus, HUDs and popups as HTML, rendered 
+- 🆕 [langfod/MagelightUI](https://github.com/langfod/MagelightUI) — ⭐0 · C++ · ← `Severause/MagelightUI` · A GPU-rendered web UI host for Skyrim SE/AE/VR — build mod menus, HUDs and popups as HTML, rendered 
+- 🆕 [muodooo/proton](https://github.com/muodooo/proton) — ⭐0 · C++ · ← `SethRobinson/proton` · Proton SDK: Seth's GL/GLES messy multi-platform C++ game SDK.  Can output to Windows, OS X,  iOS, An
+- 🆕 [mateusbentes/proton](https://github.com/mateusbentes/proton) — ⭐0 · C++ · ← `SethRobinson/proton` · Proton SDK: Seth's GL/GLES messy multi-platform C++ game SDK.  Can output to Windows, OS X,  iOS, An
+- 🆕 [drone1400/proton](https://github.com/drone1400/proton) — ⭐0 · C++ · ← `SethRobinson/proton` · Proton SDK: Seth's GL/GLES messy multi-platform C++ game SDK.  Can output to Windows, OS X,  iOS, An
+- 🆕 [CreativePSofficial/proton](https://github.com/CreativePSofficial/proton) — ⭐0 · C++ · ← `SethRobinson/proton` · Proton SDK: Seth's GL/GLES messy multi-platform C++ game SDK.  Can output to Windows, OS X,  iOS, An
+- 🆕 [Lupiax/proton](https://github.com/Lupiax/proton) — ⭐0 · C++ · ← `SethRobinson/proton` · Proton SDK: Seth's GL/GLES messy multi-platform C++ game SDK.  Can output to Windows, OS X,  iOS, An
+- 🆕 [mar4ello6/proton](https://github.com/mar4ello6/proton) — ⭐0 · C++ · ← `SethRobinson/proton` · Proton SDK: Seth's GL/GLES messy multi-platform C++ game SDK.  Can output to Windows, OS X,  iOS, An
+- 🆕 [iProgramMC/proton](https://github.com/iProgramMC/proton) — ⭐0 · C++ · ← `SethRobinson/proton` · Proton SDK: Seth's GL/GLES messy multi-platform C++ game SDK.  Can output to Windows, OS X,  iOS, An
+- · [rirurin/DearImguiSharp](https://github.com/rirurin/DearImguiSharp) — ⭐0 · ? · ← `Sewer56/DearImguiSharp` · Personal use bindings for Dear ImGui created using CppSharp
+- · [aybe/DearImguiSharp](https://github.com/aybe/DearImguiSharp) — ⭐0 · ? · ← `Sewer56/DearImguiSharp` · Personal use bindings for Dear ImGui created using CppSharp
+- 🆕 [Hengle/decima-native](https://github.com/Hengle/decima-native) — ⭐0 · C++ · ← `ShadelessFox/decima-native` · 
+- · [faturocks/ClientDevLib](https://github.com/faturocks/ClientDevLib) — ⭐0 · C++ · ← `ShadowZzj/ClientDevLib` · Wanna learn this from master ShadowZzj
+- 🆕 [wei858910/Universal-Dear-ImGui-Hook](https://github.com/wei858910/Universal-Dear-ImGui-Hook) — ⭐0 · C++ · ← `Sh0ckFR/Universal-Dear-ImGui-Hook` · An universal Dear ImGui Hook for Directx12, 11, 10, 9 and Vulkan
+- 🆕 [YJ-FAKER/Universal-Dear-ImGui-Hook](https://github.com/YJ-FAKER/Universal-Dear-ImGui-Hook) — ⭐0 · C++ · ← `Sh0ckFR/Universal-Dear-ImGui-Hook` · An universal Dear ImGui Hook for Directx12 D3D12 (D3D11, D3D10 and maybe Vulkan will be added later)
+- 🆕 [marklove5102/Universal-Dear-ImGui-Hook](https://github.com/marklove5102/Universal-Dear-ImGui-Hook) — ⭐0 · C++ · ← `Sh0ckFR/Universal-Dear-ImGui-Hook` · An universal Dear ImGui Hook for Directx12 D3D12 (D3D11, D3D10 and maybe Vulkan will be added later)
+- 🆕 [clayne/Universal-Dear-ImGui-Hook](https://github.com/clayne/Universal-Dear-ImGui-Hook) — ⭐0 · C++ · ← `Sh0ckFR/Universal-Dear-ImGui-Hook` · An universal Dear ImGui Hook for Directx12 D3D12 (D3D11, D3D10 and maybe Vulkan will be added later)
+- · [DavidBAMBA/Shamrock](https://github.com/DavidBAMBA/Shamrock) — ⭐0 · ? · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- · [glaibe/Shamrock](https://github.com/glaibe/Shamrock) — ⭐0 · ? · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [AugustinDart/Shamrock](https://github.com/AugustinDart/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- · [TApplencourt/Shamrock](https://github.com/TApplencourt/Shamrock) — ⭐0 · ? · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [mlombart/Shamrock](https://github.com/mlombart/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [erdruais-spec/Shamrock](https://github.com/erdruais-spec/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [nbrucy/Shamrock-1](https://github.com/nbrucy/Shamrock-1) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- · [yansong-dev/Shamrock](https://github.com/yansong-dev/Shamrock) — ⭐0 · ? · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [tinecolman/Shamrock](https://github.com/tinecolman/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [Guo-astro/shamrock](https://github.com/Guo-astro/shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [Yrisch/Shamrock](https://github.com/Yrisch/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [JackNarvaez/Shamrock](https://github.com/JackNarvaez/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [aserhani/Shamrock](https://github.com/aserhani/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [DavidFang03/Shamrock](https://github.com/DavidFang03/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [joshcalcino/Shamrock](https://github.com/joshcalcino/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [cclauss/Shamrock](https://github.com/cclauss/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · The Shamrock Framework, an open-source, multi-GPU hydrodynamics framework for astrophysics. Scales s
+- 🆕 [naichiehlin/Shamrock](https://github.com/naichiehlin/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · Shamrock Astrophysics code.      Documentation : https://shamrock-code.github.io/Shamrock/mkdocs/
+- 🆕 [y-lapeyre/Shamrock](https://github.com/y-lapeyre/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · Shamrock Astrophysics code.      Temp doc website : https://tdavidcl.github.io/Shamrock/
+- 🆕 [tdavidcl/Shamrock](https://github.com/tdavidcl/Shamrock) — ⭐0 · C++ · ← `Shamrock-code/Shamrock` · Shamrock Astrophysics code.      Temp doc website : https://tdavidcl.github.io/Shamrock/
+- 🆕 [YuhBoyMatty/CSNS-SoftON-Hack](https://github.com/YuhBoyMatty/CSNS-SoftON-Hack) — ⭐0 · C++ · ← `Shatilova/CSNS-SoftON-Hack` · SoftON Hack is an internal Ring3 cheat for Free2Play MMOFPS game (x86) - CSN:S (ex. CSN:Z)
+- · [Mu-L/Ciallo](https://github.com/Mu-L/Ciallo) — ⭐0 · C++ · ← `ShenCiao/CialloResearch` · The next generation vector paint program.
+- · [gnudeer/Ciallo](https://github.com/gnudeer/Ciallo) — ⭐0 · C++ · ← `ShenCiao/CialloResearch` · The next generation vector paint program.
+- · [JackZhouSz/Ciallo](https://github.com/JackZhouSz/Ciallo) — ⭐0 · C++ · ← `ShenCiao/CialloResearch` · The next generation vector paint program.
+- · [PeterZs/Ciallo](https://github.com/PeterZs/Ciallo) — ⭐0 · C++ · ← `ShenCiao/CialloResearch` · The next generation vector paint program.
+- · [mscmajid/EngineUpdated](https://github.com/mscmajid/EngineUpdated) — ⭐0 · Java · ← `Shervanator/Engine` · A basic cross-platform 3D game engine
+- · [JiangKevin/fm.engine.wasm](https://github.com/JiangKevin/fm.engine.wasm) — ⭐0 · C++ · ← `Shervanator/Engine` · A basic cross-platform 3D game engine
+- 🆕 [ValtoForks/Engine-1](https://github.com/ValtoForks/Engine-1) — ⭐0 · C++ · ← `Shervanator/Engine` · A basic cross-platform 3D game engine
+- · [lyzardiar/Engine-1](https://github.com/lyzardiar/Engine-1) — ⭐0 · C · ← `Shervanator/Engine` · A basic cross-platform 3D game engine
+- 🆕 [stewlab/Engine](https://github.com/stewlab/Engine) — ⭐0 · C++ · ← `Shervanator/Engine` · A basic cross-platform 3D game engine
+- 🆕 [chenyoupeng1455/AimAhead](https://github.com/chenyoupeng1455/AimAhead) — ⭐0 · C++ · ← `ShufflePerson/AimAhead` · The fastest AI powered Aimbot.
+- · [flacks/monado-xv](https://github.com/flacks/monado-xv) — ⭐0 · ? · ← `SimulaVR/monado-xv` · 
+- · [luv2trilogy/Iris](https://github.com/luv2trilogy/Iris) — ⭐0 · ? · ← `SirMallard/Iris` · Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI and tools a
+- · [Brambes05/Iris](https://github.com/Brambes05/Iris) — ⭐0 · Luau · ← `SirMallard/Iris` · Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI and tools a
+- · [DelzDevRoblox/Iris](https://github.com/DelzDevRoblox/Iris) — ⭐0 · ? · ← `SirMallard/Iris` · Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI and tools a
+- · [CatOnEdge/Iris](https://github.com/CatOnEdge/Iris) — ⭐0 · Luau · ← `SirMallard/Iris` · A version of Iris that you can loadstring.
+- · [lrogerorrit/Iris](https://github.com/lrogerorrit/Iris) — ⭐0 · Luau · ← `SirMallard/Iris` · Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI and tools a
+- · [ari-party/Iris](https://github.com/ari-party/Iris) — ⭐0 · Luau · ← `SirMallard/Iris` · Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI and tools a
+- · [Sebastian2852/Iris](https://github.com/Sebastian2852/Iris) — ⭐0 · ? · ← `SirMallard/Iris` · Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI and tools a
+- · [Serunite-Development/Iris](https://github.com/Serunite-Development/Iris) — ⭐0 · Luau · ← `SirMallard/Iris` · Iris is an Immediate mode GUI Library for Roblox, Based on Dear ImGui
+- · [Tazmondo/Iris](https://github.com/Tazmondo/Iris) — ⭐0 · Luau · ← `SirMallard/Iris` · Iris is an Immediate mode GUI Library for Roblox, Based on Dear ImGui
+- · [OverHash/Iris](https://github.com/OverHash/Iris) — ⭐0 · Luau · ← `SirMallard/Iris` · Iris is an Immediate mode GUI Library for Roblox, Based on Dear ImGui
+- · [paradoxum-games/iris](https://github.com/paradoxum-games/iris) — ⭐0 · Luau · ← `SirMallard/Iris` · Iris is an Immediate mode GUI Library for Roblox, Based on Dear ImGui
+- · [JakeyWasTaken/IrisFork](https://github.com/JakeyWasTaken/IrisFork) — ⭐0 · Luau · ← `SirMallard/Iris` · Iris is an Immediate mode GUI Library for Roblox, Based on Dear ImGui
+- · [TechHog8984/Iris](https://github.com/TechHog8984/Iris) — ⭐0 · Lua · ← `SirMallard/Iris` · Iris is an Immediate mode GUI Library for Roblox, Based on Dear ImGui. Forked solely for the purpose
+- · [DarkWolf2b/chat-v4](https://github.com/DarkWolf2b/chat-v4) — ⭐0 · Java · ← `Skid-Technology/chat-v4` · 
+- 🆕 [YuChow9527/CMD-BF4](https://github.com/YuChow9527/CMD-BF4) — ⭐0 · C++ · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- 🆕 [chadlrnsn/spankerfield](https://github.com/chadlrnsn/spankerfield) — ⭐0 · C++ · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- 🆕 [VincentVega01/spankerfield](https://github.com/VincentVega01/spankerfield) — ⭐0 · C++ · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- 🆕 [SuperCocoPower/spankerfield](https://github.com/SuperCocoPower/spankerfield) — ⭐0 · C++ · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- 🆕 [proflylab/spankerfield](https://github.com/proflylab/spankerfield) — ⭐0 · C++ · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- · [Handsome1080P/spankerfield](https://github.com/Handsome1080P/spankerfield) — ⭐0 · C++ · ← `Sixthworks/spankerfield` · Undetected software with high code quality for Battlefield 4.
+- · [foxfortmobile/Dune](https://github.com/foxfortmobile/Dune) — ⭐0 · Logos · ← `Skittyblock/Dune` · A free, open-source, macOS Mojave-like dark mode for iOS
+- 🆕 [0xBEEBAD/optiscaler-dlss5](https://github.com/0xBEEBAD/optiscaler-dlss5) — ⭐0 · C++ · ← `Skynizz/optiscaler-dlss5` · OptiScaler fork: DLSS 5 Neural Rendering, much cheaper and steadier (pre-SR, edit cache, multi-pass)
+- · [Echo-0-Code/HellForge-jan](https://github.com/Echo-0-Code/HellForge-jan) — ⭐0 · ? · ← `SkyeShade/HellForge` · Offline HELLDIVERS 2 with a modding SDK
+- · [JaydiCodes/HellForge](https://github.com/JaydiCodes/HellForge) — ⭐0 · ? · ← `SkyeShade/HellForge` · Offline HELLDIVERS 2 with a modding SDK
+- · [bradpexto-cmyk/HellForge](https://github.com/bradpexto-cmyk/HellForge) — ⭐0 · ? · ← `SkyeShade/HellForge` · Offline HELLDIVERS 2 with a modding SDK
+- 🆕 [realityforge-experiments/Quake2Game](https://github.com/realityforge-experiments/Quake2Game) — ⭐0 · C++ · ← `Slartibarty/Quake2Game` · A WIP fork of Quake 2 intended to add features more commonly seen in modern game engines.
+- · [TodePond/VulkanAutomata](https://github.com/TodePond/VulkanAutomata) — ⭐0 · ? · ← `Slackermanz/VulkanAutomata` · Cellular Automata GPU Renderer using the Vulkan API
+- 🆕 [mitsuyoshi-yamazaki/VulkanAutomata](https://github.com/mitsuyoshi-yamazaki/VulkanAutomata) — ⭐0 · C++ · ← `Slackermanz/VulkanAutomata` · Cellular Automata GPU Renderer using the Vulkan API
+- 🆕 [Hadlay-Zhang/Scene-Renderer](https://github.com/Hadlay-Zhang/Scene-Renderer) — ⭐0 · C++ · ← `SleepinWei/Scene-Renderer` · a demo of multiple techniques in computer graphics
+- 🆕 [Moondok/Scene-Renderer](https://github.com/Moondok/Scene-Renderer) — ⭐0 · C++ · ← `SleepinWei/Scene-Renderer` · a demo of multiple techniques in computer graphics
+- 🆕 [XiaoXKKK/Scene-Renderer](https://github.com/XiaoXKKK/Scene-Renderer) — ⭐0 · C++ · ← `SleepinWei/Scene-Renderer` · a demo of multiple techniques in computer graphics
+- 🆕 [1696762169/cg_demo](https://github.com/1696762169/cg_demo) — ⭐0 · C++ · ← `SleepinWei/Scene-Renderer` · a demo of multiple techniques in computer graphics
+- · [BStarRP/ied-dev](https://github.com/BStarRP/ied-dev) — ⭐0 · ? · ← `SlavicPotato/ied-dev` · Immersive Equipment Displays
+- 🆕 [rethesda/ied-dev](https://github.com/rethesda/ied-dev) — ⭐0 · C++ · ← `SlavicPotato/ied-dev` · 
+- 🆕 [clayne/ied-dev](https://github.com/clayne/ied-dev) — ⭐0 · C++ · ← `SlavicPotato/ied-dev` · 
+- · [Gofrettin/ETS2Trainer](https://github.com/Gofrettin/ETS2Trainer) — ⭐0 · C++ · ← `SloanPC/ETS2Trainer` · imgui menu dx11 based Euro Truck Simulator 2 trainer
+- · [Gofrettin/CatJam-Fortnite-External-Cheat](https://github.com/Gofrettin/CatJam-Fortnite-External-Cheat) — ⭐0 · C++ · ← `Slybi34/CatJam-Fortnite-External-Cheat` · Use at your own risk idk if driver is detected! enjoy
+- · [shonker/ImGuiBase](https://github.com/shonker/ImGuiBase) — ⭐0 · C++ · ← `Smellon69/ImGuiBase` · A Modern, free, open-source, ImGui software base in .dll form, powered by C++ 20 and Dear ImGui.
+- 🆕 [Zenaax/GTA5-Base-List](https://github.com/Zenaax/GTA5-Base-List) — ⭐0 · C++ · ← `Sna1lLord/GTA5-Base-List` · List ui version of the GTA 5 base
+- 🆕 [Iris2021/adreno-gpu-vulkan-code-sample-framework](https://github.com/Iris2021/adreno-gpu-vulkan-code-sample-framework) — ⭐0 · C++ · ← `SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework` · This repository contains a Vulkan Framework designed to enable developers to get up and running quic
+- 🆕 [jacobmorales-qcom/adreno-gpu-vulkan-code-sample-framework](https://github.com/jacobmorales-qcom/adreno-gpu-vulkan-code-sample-framework) — ⭐0 · C++ · ← `SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework` · fork of https://github.com/SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework
+- 🆕 [marklove5102/adreno-gpu-vulkan-code-sample-framework](https://github.com/marklove5102/adreno-gpu-vulkan-code-sample-framework) — ⭐0 · C++ · ← `SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework` · This repository contains a Vulkan Framework designed to enable developers to get up and running quic
+- 🆕 [NKU100/adreno-gpu-vulkan-code-sample-framework](https://github.com/NKU100/adreno-gpu-vulkan-code-sample-framework) — ⭐0 · C++ · ← `SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework` · This repository contains a Vulkan Framework designed to enable developers to get up and running quic
+- 🆕 [MikeCurrington/adreno-gpu-vulkan-code-sample-framework](https://github.com/MikeCurrington/adreno-gpu-vulkan-code-sample-framework) — ⭐0 · C++ · ← `SnapdragonGameStudios/adreno-gpu-vulkan-code-sample-framework` · This repository contains a Vulkan Framework designed to enable developers to get up and running quic
+- 🆕 [nathanfrostQ/adreno-gpu-opengl-es-code-sample-framework](https://github.com/nathanfrostQ/adreno-gpu-opengl-es-code-sample-framework) — ⭐0 · C++ · ← `SnapdragonGameStudios/adreno-gpu-opengl-es-code-sample-framework` · Mirror of: "This repository contains an OpenGL ES Framework designed to enable developers to get up 
+- 🆕 [RodrigoHolztrattner-QuIC/adreno-gpu-opengl-es-code-sample-framework](https://github.com/RodrigoHolztrattner-QuIC/adreno-gpu-opengl-es-code-sample-framework) — ⭐0 · C++ · ← `SnapdragonGameStudios/adreno-gpu-opengl-es-code-sample-framework` · 
+- 🆕 [oahc09/adreno-gpu-opengl-es-code-sample-framework](https://github.com/oahc09/adreno-gpu-opengl-es-code-sample-framework) — ⭐0 · C++ · ← `SnapdragonGameStudios/adreno-gpu-opengl-es-code-sample-framework` · This repository contains an OpenGL ES Framework designed to enable developers to get up and running 
+- 🆕 [noob008/DayZ-Dma-new](https://github.com/noob008/DayZ-Dma-new) — ⭐0 · C++ · ← `SoTMaulder/DayZ-Dma` · 
+- 🆕 [maoxian123/ApexDMA](https://github.com/maoxian123/ApexDMA) — ⭐0 · C++ · ← `Snoogens101/ApexDMA` · 
+- 🆕 [a151202/ApexDMA](https://github.com/a151202/ApexDMA) — ⭐0 · C++ · ← `Snoogens101/ApexDMA` · 
+- · [SomeoneIsWorking/librashader](https://github.com/SomeoneIsWorking/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [mikai233/librashader](https://github.com/mikai233/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [worleydl/librashader-dev](https://github.com/worleydl/librashader-dev) — ⭐0 · ? · ← `SnowflakePowered/librashader` · RetroArch Shaders for All (Development fork)
+- · [JRBros2346/librashader](https://github.com/JRBros2346/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [xzn/librashader](https://github.com/xzn/librashader) — ⭐0 · ? · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [bsdcode/librashader](https://github.com/bsdcode/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [hhirtz/librashader](https://github.com/hhirtz/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [IsaacMarovitz/librashader](https://github.com/IsaacMarovitz/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [HyperspaceMadness/librashader](https://github.com/HyperspaceMadness/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [alexjanka/librashader](https://github.com/alexjanka/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [Provenance-Emu/librashader](https://github.com/Provenance-Emu/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [MistyDreams/librashader](https://github.com/MistyDreams/librashader) — ⭐0 · Rust · ← `SnowflakePowered/librashader` · RetroArch Shaders for All 
+- · [ucalgary-shivers/SofaGLFW](https://github.com/ucalgary-shivers/SofaGLFW) — ⭐0 · ? · ← `SofaComplianceRobotics/SofaGLFW` · Quick and simple GUI for SOFA, based on GLFW and optionally Dear ImGui
+- · [EulalieCoevoet/SofaGLFW](https://github.com/EulalieCoevoet/SofaGLFW) — ⭐0 · ? · ← `SofaComplianceRobotics/SofaGLFW` · Quick and simple GUI for SOFA, based on GLFW and optionally Dear ImGui
+- 🆕 [HanaeRateau/SofaGLFW](https://github.com/HanaeRateau/SofaGLFW) — ⭐0 · C · ← `SofaComplianceRobotics/SofaGLFW` · Quick and simple GUI for SOFA, based on GLFW and optionally Dear ImGui
+- 🆕 [masterspike52/RexFabric](https://github.com/masterspike52/RexFabric) — ⭐0 · C++ · ← `SolarCookies/RexFabric` · 
+- 🆕 [qumecs/Phantom](https://github.com/qumecs/Phantom) — ⭐0 · C++ · ← `SomePineaple/Phantom` · Minecraft injection client, started as a UDP-CPP port for linux
+- 🆕 [warmonipa/psobbaddonplugin](https://github.com/warmonipa/psobbaddonplugin) — ⭐0 · C++ · ← `Solybum/psobbaddonplugin` · Phantasy Star Online Blue Burst Addon Plugin
+- 🆕 [Bennylavaa/psobbaddonplugin](https://github.com/Bennylavaa/psobbaddonplugin) — ⭐0 · C++ · ← `Solybum/psobbaddonplugin` · Phantasy Star Online Blue Burst Addon Plugin
+- 🆕 [timtbh/psobbaddonplugin](https://github.com/timtbh/psobbaddonplugin) — ⭐0 · C++ · ← `Solybum/psobbaddonplugin` · Phantasy Star Online Blue Burst Addon Plugin
+- 🆕 [StephenCWills/psobbaddonplugin](https://github.com/StephenCWills/psobbaddonplugin) — ⭐0 · C++ · ← `Solybum/psobbaddonplugin` · Phantasy Star Online Blue Burst Addon Plugin
+- · [classicvalues/dm-engine](https://github.com/classicvalues/dm-engine) — ⭐0 · ? · ← `Sondro/dm-engine` · DarkMatter is a new source port for QUAKE III: ARENA, based on Quake3e (https://github.com/ec-/Quake
+- · [Raytwo/SADX-Randomizer](https://github.com/Raytwo/SADX-Randomizer) — ⭐0 · C++ · ← `Sora-yx/SADX-Randomizer` · Randomizer for SADX
+- 🆕 [PickleGunMA/germanymod-pc](https://github.com/PickleGunMA/germanymod-pc) — ⭐0 · C++ · ← `SotoSapi2/germanymod-pc` · Cool ass Pixel Gun 3D pasteware! 🔥🔥 
+- 🆕 [aveOuO/germanymod-pc](https://github.com/aveOuO/germanymod-pc) — ⭐0 · C++ · ← `SotoSapi2/germanymod-pc` · Cool ass Pixel Gun 3D pasteware! 🔥🔥 
+- 🆕 [hzqst/CS2ServerGUI](https://github.com/hzqst/CS2ServerGUI) — ⭐0 · C++ · ← `Source2ZE/CS2ServerGUI` · Brings back the removed dev tools from the CS2 client
+- 🆕 [jzx8899/StripperCS2](https://github.com/jzx8899/StripperCS2) — ⭐0 · C++ · ← `Source2ZE/StripperCS2` · A Metamod plugin that allows server operators to manage map lump data similarly to how Stripper:Sour
+- 🆕 [Soa4P/StripperCS2](https://github.com/Soa4P/StripperCS2) — ⭐0 · C++ · ← `Source2ZE/StripperCS2` · A Metamod plugin that allows server operators to manage map lump data similarly to how Stripper:Sour
+- 🆕 [Xiaolinwud/StripperCS2](https://github.com/Xiaolinwud/StripperCS2) — ⭐0 · C++ · ← `Source2ZE/StripperCS2` · A Metamod plugin that allows server operators to manage map lump data similarly to how Stripper:Sour
+- 🆕 [M-archand/StripperCS2](https://github.com/M-archand/StripperCS2) — ⭐0 · C++ · ← `Source2ZE/StripperCS2` · A Metamod plugin that allows server operators to manage map lump data similarly to how Stripper:Sour
+- 🆕 [beppusan/StripperCS2](https://github.com/beppusan/StripperCS2) — ⭐0 · C++ · ← `Source2ZE/StripperCS2` · A Metamod plugin that allows server operators to manage map lump data similarly to how Stripper:Sour
+- 🆕 [marklove5102/SKIF](https://github.com/marklove5102/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- 🆕 [Hengle/SKIF](https://github.com/Hengle/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- 🆕 [AnubyteCode/SKIF](https://github.com/AnubyteCode/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- 🆕 [alex47exe/SKIF](https://github.com/alex47exe/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- · [cathyjf-forks/SKIF](https://github.com/cathyjf-forks/SKIF) — ⭐0 · ? · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- 🆕 [juij-buy/SKIF](https://github.com/juij-buy/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- 🆕 [Nustat0/SKIF](https://github.com/Nustat0/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- · [Gktwo/SKIF](https://github.com/Gktwo/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- 🆕 [EndlesslyFlowering/SKIF](https://github.com/EndlesslyFlowering/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. It has massively outgrown its humble beginnings!
+- 🆕 [clayne/SKIF](https://github.com/clayne/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. Pretty to look at, but could really use a brain.
+- 🆕 [WallSoGB/SKIF](https://github.com/WallSoGB/SKIF) — ⭐0 · C++ · ← `SpecialKO/SKIF` · Special K Injection Frontend. Pretty to look at, but could really use a brain.
+- 🆕 [Yu-Haifeng/speedbreaker](https://github.com/Yu-Haifeng/speedbreaker) — ⭐0 · C++ · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- 🆕 [feelbadinc/speedbreaker](https://github.com/feelbadinc/speedbreaker) — ⭐0 · C++ · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- · [vorno-crole/speedbreaker](https://github.com/vorno-crole/speedbreaker) — ⭐0 · ? · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- · [Namiidev/speedbreaker](https://github.com/Namiidev/speedbreaker) — ⭐0 · ? · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- 🆕 [Simonxdd/speedbreaker](https://github.com/Simonxdd/speedbreaker) — ⭐0 · C++ · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- · [danielgpinheiro/speedbreaker](https://github.com/danielgpinheiro/speedbreaker) — ⭐0 · ? · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- 🆕 [krittinen/speedbreaker](https://github.com/krittinen/speedbreaker) — ⭐0 · C++ · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- 🆕 [AndhikaFW/speedbreaker](https://github.com/AndhikaFW/speedbreaker) — ⭐0 · C++ · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- 🆕 [Asofwar/speedbreaker-hle](https://github.com/Asofwar/speedbreaker-hle) — ⭐0 · C++ · ← `SpeedBreakerProject/speedbreaker` · SpeedBreaker fork with renderer optimizations for the Steam Deck at 5 W. Форк SpeedBreaker с оптимиз
+- 🆕 [love-gamer/speedbreaker](https://github.com/love-gamer/speedbreaker) — ⭐0 · C++ · ← `SpeedBreakerProject/speedbreaker` · Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a nat
+- 🆕 [onenonlygit/speedbreaker-one](https://github.com/onenonlygit/speedbreaker-one) — ⭐0 · C++ · ← `SpeedBreakerProject/speedbreaker` · Android Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005
+- · [michaelbartnett/Zig-ImGui](https://github.com/michaelbartnett/Zig-ImGui) — ⭐0 · ? · ← `SpexGuy/Zig-ImGui` · Zig bindings for ocornut/imgui, generated using cimgui/cimgui
+- 🆕 [mjmceleney/SpecialK](https://github.com/mjmceleney/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [JackyTEC/SpecialK](https://github.com/JackyTEC/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [MagisterX/SpecialK](https://github.com/MagisterX/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [bteitler/SpecialK](https://github.com/bteitler/SpecialK) — ⭐0 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [aidinzolghadr/SpecialK](https://github.com/aidinzolghadr/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [uvec3/SpecialKMod](https://github.com/uvec3/SpecialKMod) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · 
+- · [murmursh/SpecialK](https://github.com/murmursh/SpecialK) — ⭐0 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [wanderingme/SidecarK](https://github.com/wanderingme/SidecarK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · A companion runtime used to host supplemental application functionality in a separate process.
+- 🆕 [kisenaa/SpecialK](https://github.com/kisenaa/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [HarukaMa/SpecialK](https://github.com/HarukaMa/SpecialK) — ⭐0 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [marklove5102/SpecialK](https://github.com/marklove5102/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [notgitgit/SpecialK](https://github.com/notgitgit/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [miguelkmarques/SpecialK](https://github.com/miguelkmarques/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [disctty/SpecialK](https://github.com/disctty/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [huwie3d/SpecialK](https://github.com/huwie3d/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [AnubyteCode/SpecialK](https://github.com/AnubyteCode/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [A-Archives-and-Forks/SpecialK](https://github.com/A-Archives-and-Forks/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [Gpalm1/SpecialK-Gamemaker_Fix](https://github.com/Gpalm1/SpecialK-Gamemaker_Fix) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [Hengle/SpecialK](https://github.com/Hengle/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [171497767/SpecialK](https://github.com/171497767/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [deorth-kku/SpecialK](https://github.com/deorth-kku/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [VicoErv/SpecialK](https://github.com/VicoErv/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [Kethen/SpecialK](https://github.com/Kethen/SpecialK) — ⭐0 · ? · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [audaki/SpecialK](https://github.com/audaki/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [juij-buy/SpecialK](https://github.com/juij-buy/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [MapleHinata/SpecialK](https://github.com/MapleHinata/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [Sariohara/SpecialK-forks](https://github.com/Sariohara/SpecialK-forks) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [Lumy0726/SpecialK](https://github.com/Lumy0726/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [marat569/SpecialK](https://github.com/marat569/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [TempAccountNull/SpecialK](https://github.com/TempAccountNull/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- · [Gktwo/SpecialK-zh_cn](https://github.com/Gktwo/SpecialK-zh_cn) — ⭐0 · C++ · ← `SpecialKO/SpecialK` ·  Special K 本地中文化
+- 🆕 [Nustat0/SpecialK](https://github.com/Nustat0/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [stdexception/SpecialK](https://github.com/stdexception/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [Lost-Season/SpecialK](https://github.com/Lost-Season/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Lovingly referred to as the Swiss Army Knife of PC gaming, Special K does a bit of everything.
+- 🆕 [cathyjf-forks/SpecialK](https://github.com/cathyjf-forks/SpecialK) — ⭐0 · C++ · ← `SpecialKO/SpecialK` · Personal version of SpecialK.
+- · [SAM1430B/splitscreenme-protoInput](https://github.com/SAM1430B/splitscreenme-protoInput) — ⭐0 · ? · ← `SplitScreen-Me/splitscreenme-protoInput` · Proto Input enables split screen on PC games by hooking Windows functions and redirecting input from
+- · [PLU12/FiveM-Lore-Friendly-Pack](https://github.com/PLU12/FiveM-Lore-Friendly-Pack) — ⭐0 · Lua · ← `SpiritsCreations/FiveM-Lore-Friendly-Pack` · A library of Lore Friendly Car's you can fork or download for your FiveM Server!
+- · [l0rd0fs1n/FiveM-Lore-Friendly-Pack](https://github.com/l0rd0fs1n/FiveM-Lore-Friendly-Pack) — ⭐0 · Lua · ← `SpiritsCreations/FiveM-Lore-Friendly-Pack` · A library of Lore Friendly Car's you can fork or download for your FiveM Server!
+- · [AidenProjectDev/FiveM-Lore-Friendly-Pack](https://github.com/AidenProjectDev/FiveM-Lore-Friendly-Pack) — ⭐0 · Lua · ← `SpiritsCreations/FiveM-Lore-Friendly-Pack` · A library of Lore Friendly Car's you can fork or download for your FiveM Server!
+- · [SammyEnigma/ROP-COMPILER](https://github.com/SammyEnigma/ROP-COMPILER) — ⭐0 · ? · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- 🆕 [S3rrec/ROP-COMPILER](https://github.com/S3rrec/ROP-COMPILER) — ⭐0 · C++ · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- 🆕 [IMULMUL/ROP-COMPILER](https://github.com/IMULMUL/ROP-COMPILER) — ⭐0 · C++ · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- 🆕 [fengjixuchui/ROP-COMPILER](https://github.com/fengjixuchui/ROP-COMPILER) — ⭐0 · C++ · ← `Speedi13/ROP-COMPILER` · ROP based CSGO, BF3, BF4 cheat
+- 🆕 [iidamie/StArray.ModManager](https://github.com/iidamie/StArray.ModManager) — ⭐0 · C++ · ← `StArraySharp/StArray.ModManager` · A mod loader designed for Android Unity games compiled with il2cpp, supporting the creation of mods 
+- · [RiceCakes27/CobaltEssentialsInterface](https://github.com/RiceCakes27/CobaltEssentialsInterface) — ⭐0 · Lua · ← `StanleyDudek/CobaltEssentialsInterface` · A Dear ImGui based interface for BeamMP Servers running CobaltEssentials
+- · [O1LER/CobaltEssentialsInterface](https://github.com/O1LER/CobaltEssentialsInterface) — ⭐0 · Lua · ← `StanleyDudek/CobaltEssentialsInterface` · A Dear ImGui based interface for BeamMP Servers running CobaltEssentials
+- 🆕 [MrZhou-art/InstantNeuralMaterial](https://github.com/MrZhou-art/InstantNeuralMaterial) — ⭐0 · C++ · ← `Starry316/ComprehensiveNeuralMaterial` · 
+- 🆕 [SuolinZhang/InstantNeuralMaterial](https://github.com/SuolinZhang/InstantNeuralMaterial) — ⭐0 · C++ · ← `Starry316/ComprehensiveNeuralMaterial` · 
+- · [UniStuttgart-VISUS/porous_volume_renderer](https://github.com/UniStuttgart-VISUS/porous_volume_renderer) — ⭐0 · HTML · ← `SteScheller/my_volume_renderer` · Personal implementation of a volume renderer. For educational purposes...
+- · [HemaSadhasivan09/my_volume_renderer](https://github.com/HemaSadhasivan09/my_volume_renderer) — ⭐0 · C++ · ← `SteScheller/my_volume_renderer` · Personal implementation of a volume renderer. For educational purposes...
+- 🆕 [coolmule0/Release](https://github.com/coolmule0/Release) — ⭐0 · C++ · ← `SteerSuite/Release` · Release branch for the SteerSuite crowd simulation project.
+- 🆕 [Cybernide/Release](https://github.com/Cybernide/Release) — ⭐0 · C++ · ← `SteerSuite/Release` · Release branch for the SteerSuite crowd simulation project.
+- · [virtualesp/UEDumper](https://github.com/virtualesp/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [YJ-FAKER/UEDumper](https://github.com/YJ-FAKER/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [owengrego76/UEDumper](https://github.com/owengrego76/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [PersonForever/UEDumper](https://github.com/PersonForever/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [Hengle/UEDumper-2](https://github.com/Hengle/UEDumper-2) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [vitociancimino/UEDumper](https://github.com/vitociancimino/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [A-Archives-and-Forks/UEDumper](https://github.com/A-Archives-and-Forks/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [Lioncky/UEDumper](https://github.com/Lioncky/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [boom-cr3/UEDumper](https://github.com/boom-cr3/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- · [Suixinba666/UEDumper](https://github.com/Suixinba666/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [RayshenOmega/UEDumper](https://github.com/RayshenOmega/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [Mu-L/UEDumper](https://github.com/Mu-L/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [DearIcer/UEDumper](https://github.com/DearIcer/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [Xxmmy/UEDumper](https://github.com/Xxmmy/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- · [Hex0ffset/UEDumper](https://github.com/Hex0ffset/UEDumper) — ⭐0 · ? · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [asdlei99/UEDumper](https://github.com/asdlei99/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [longlongagobysky/UEDumper](https://github.com/longlongagobysky/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [igromanru/UEDumper](https://github.com/igromanru/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.3
+- 🆕 [DramaDesu/UEDumper](https://github.com/DramaDesu/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.2
+- 🆕 [Superoldman96/UEDumper](https://github.com/Superoldman96/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.2
+- 🆕 [Th3C0D3R/UEDumper](https://github.com/Th3C0D3R/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.2
+- · [yuanfeng-net/UEDumper](https://github.com/yuanfeng-net/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The most powerful Unreal Engine Dumper and Editor for UE 4.19 - 5.2
+- 🆕 [Zyan0x/UEDumper](https://github.com/Zyan0x/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- 🆕 [TempAccountNull/UEDumper](https://github.com/TempAccountNull/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- · [shonker/UEDumper-1](https://github.com/shonker/UEDumper-1) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- 🆕 [song234876/UEDumper](https://github.com/song234876/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- · [Niplix/UEDumper](https://github.com/Niplix/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- 🆕 [DaxxTrias/UEDumper](https://github.com/DaxxTrias/UEDumper) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- 🆕 [BinGuoa/UEDumper-1](https://github.com/BinGuoa/UEDumper-1) — ⭐0 · C++ · ← `Spuckwaffel/UEDumper` · The all in one Unreal Engine Dumper and editor for UE 4.19 - 5.2
+- 🆕 [marklove5102/ImGuiAppLayer](https://github.com/marklove5102/ImGuiAppLayer) — ⭐0 · C++ · ← `Stehfyn/imguiapp` · 
+- 🆕 [skoyhs/CG-Assignment-2025](https://github.com/skoyhs/CG-Assignment-2025) — ⭐0 · C++ · ← `Stehsaer/CG-Assignment-2025` · Code for SYSU Computer Graphics course assignment (Year 2025, Professor Zhou Fan)
+- 🆕 [QAWe-ikun/CG-Assignment-2025](https://github.com/QAWe-ikun/CG-Assignment-2025) — ⭐0 · C++ · ← `Stehsaer/CG-Assignment-2025` · Code for SYSU Computer Graphics course assignment (Year 2025, Professor Zhou Fan)
+- · [harisrao1/CA-Spring2019-Group1-AssingmentA](https://github.com/harisrao1/CA-Spring2019-Group1-AssingmentA) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [hukaidong/steersuite-rutgers](https://github.com/hukaidong/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-11-Rutgers/steersuite-rutgers](https://github.com/CG-F16-11-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [bcdcool/steersuite-rutgers](https://github.com/bcdcool/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [ls756/steersuite-rutgers](https://github.com/ls756/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [leoquzhi/steersuite-rutgers](https://github.com/leoquzhi/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [qiushiman/steersuite-rutgers](https://github.com/qiushiman/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-24-Rutgers/steersuite-rutgers](https://github.com/CG-F16-24-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [jvesely/steersuite-rutgers](https://github.com/jvesely/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-8-Rutgers/steersuite-rutgers](https://github.com/CG-F16-8-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [Hareesh-Ravi/steersuite-rutgers](https://github.com/Hareesh-Ravi/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-02-Rutgers/steersuite-rutgers](https://github.com/CG-F16-02-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-22-Rutgers/steersuite-rutgers](https://github.com/CG-F16-22-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-20-Rutgers/steersuite-rutgers-group20fork-](https://github.com/CG-F16-20-Rutgers/steersuite-rutgers-group20fork-) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-25-Rutgers/steersuite-rutgers](https://github.com/CG-F16-25-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-3-Rutgers/steersuite-rutgers](https://github.com/CG-F16-3-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-14-Rutgers/steersuite-rutgers](https://github.com/CG-F16-14-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-7-Rutgers/steersuite-rutgers](https://github.com/CG-F16-7-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-23-Rutgers/steersuite-rutgers](https://github.com/CG-F16-23-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- · [CG-F16-17-Rutgers/steersuite-rutgers](https://github.com/CG-F16-17-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-12-Rutgers/steersuite-rutgers](https://github.com/CG-F16-12-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [CG-F16-4-Rutgers/steersuite-rutgers](https://github.com/CG-F16-4-Rutgers/steersuite-rutgers) — ⭐0 · C++ · ← `SteerSuite/steersuite-rutgers` · 
+- 🆕 [keveleigh/sk_renderer](https://github.com/keveleigh/sk_renderer) — ⭐0 · C · ← `StereoKit/sk_renderer` · Vulkan renderer for StereoKit
+- 🆕 [Nakamir-Code/sk_renderer](https://github.com/Nakamir-Code/sk_renderer) — ⭐0 · C · ← `StereoKit/sk_renderer` · Vulkan renderer for StereoKit
+- 🆕 [mvvvv/sk_renderer](https://github.com/mvvvv/sk_renderer) — ⭐0 · C · ← `StereoKit/sk_renderer` · Vulkan renderer for StereoKit
+- · [Lukx19/sk_gpu](https://github.com/Lukx19/sk_gpu) — ⭐0 · ? · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- 🆕 [keveleigh/sk_gpu](https://github.com/keveleigh/sk_gpu) — ⭐0 · C++ · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- 🆕 [technobaboo/sk_gpu](https://github.com/technobaboo/sk_gpu) — ⭐0 · C++ · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- · [Schmarni-Dev/sk_gpu](https://github.com/Schmarni-Dev/sk_gpu) — ⭐0 · ? · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- 🆕 [mvvvv/sk_gpu](https://github.com/mvvvv/sk_gpu) — ⭐0 · C++ · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- 🆕 [austinbhale/sk_gpu](https://github.com/austinbhale/sk_gpu) — ⭐0 · C++ · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- 🆕 [moshimeow/sk_gpu](https://github.com/moshimeow/sk_gpu) — ⭐0 · C++ · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- · [Faolan-Rad/sk_gpu](https://github.com/Faolan-Rad/sk_gpu) — ⭐0 · ? · ← `StereoKit/sk_gpu` · Cross-platform single header graphics library for StereoKit, in progress. Works with OpenXR on Deskt
+- · [ESX-Collection/fivem-speedometer](https://github.com/ESX-Collection/fivem-speedometer) — ⭐0 · Lua · ← `StockholmCityRP/fivem-speedometer` · Good looking speedometer for FiveM (aka SexySpeedometer)
+- 🆕 [fx3kd/rotate-client](https://github.com/fx3kd/rotate-client) — ⭐0 · C++ · ← `StrafeIQ/Solstice` · 
+- · [RobertBeckebans/librecoop-rbdoom3bfg](https://github.com/RobertBeckebans/librecoop-rbdoom3bfg) — ⭐0 · ? · ← `Stradex/librecoop-rbdoom3bfg` · Librecooop for RBDoom3BFG
+- · [Flarky55/gmod-gpaint](https://github.com/Flarky55/gmod-gpaint) — ⭐0 · Lua · ← `StyledStrike/gmod-gpaint` · Create, save and load drawings in Garry's Mod
+- · [wrefgtzweve/gmod-squad-menu](https://github.com/wrefgtzweve/gmod-squad-menu) — ⭐0 · ? · ← `StyledStrike/gmod-squad-menu` · A simple squad/party creation addon for Garry's Mod.
+- · [Flarky55/gmod-squad-menu](https://github.com/Flarky55/gmod-squad-menu) — ⭐0 · Lua · ← `StyledStrike/gmod-squad-menu` · A simple squad/party creation addon for Garry's Mod.
+- 🆕 [AleksandrRd/sdrpp_new_rtlsdr_source](https://github.com/AleksandrRd/sdrpp_new_rtlsdr_source) — ⭐0 · C++ · ← `Sultan-papagani/sdrpp_new_rtlsdr_source` · a new rtl-sdr source for sdr++ with librtlsdr/librtlsdr and it implements the r820/t2 tuner hack and
+- 🆕 [Chopper1337/FrameworkCSGO](https://github.com/Chopper1337/FrameworkCSGO) — ⭐0 · C++ · ← `Sumandora/FrameworkCSGO` · A fully-featured training software for Counter Strike: Global Offensive, made for Linux
+- 🆕 [Jovvik/FrameworkExample](https://github.com/Jovvik/FrameworkExample) — ⭐0 · C++ · ← `Sumandora/FrameworkCSGO` · A, despite the name, fully-featured training software for Counter Strike: Global Offensive, made for
+- 🆕 [gtampdotcom/gta2n64](https://github.com/gtampdotcom/gta2n64) — ⭐0 · C · ← `Sunshinin11/GTA-2-N64-Recomp` · GTA2 port for N64 (libdragon + gta2_re decomp). Source code only - bring your own game data.
+- · [NiklasBiedka/icarus](https://github.com/NiklasBiedka/icarus) — ⭐0 · Dart · ← `SunkenInTime/icarus` · Valorant Strategy Creator
+- · [perfectjume/icarus](https://github.com/perfectjume/icarus) — ⭐0 · ? · ← `SunkenInTime/icarus` · Valorant Strategy Creator
+- · [njiedev/icarus](https://github.com/njiedev/icarus) — ⭐0 · ? · ← `SunkenInTime/icarus` · Valorant Strategy Creator
+- · [raulb1zkit/icarus-embed-bztracker](https://github.com/raulb1zkit/icarus-embed-bztracker) — ⭐0 · Dart · ← `SunkenInTime/icarus` · Valorant Strategy Creator
+- · [p3sto/icarus](https://github.com/p3sto/icarus) — ⭐0 · Dart · ← `SunkenInTime/icarus` · Valorant Strategy Creator
+- · [kyledo67/Icarus-Kyle](https://github.com/kyledo67/Icarus-Kyle) — ⭐0 · Dart · ← `SunkenInTime/icarus` · Valorant Strategy Creator
+- · [MitchellOliarny/icarus](https://github.com/MitchellOliarny/icarus) — ⭐0 · Dart · ← `SunkenInTime/icarus` · Valorant Strategy Creator
+- 🆕 [affonseca/SrgImGui](https://github.com/affonseca/SrgImGui) — ⭐0 · C++ · ← `SurgentStudios/SrgImGui` · This plugin extends the functionality of ImGui by providing automatic setup, full BP-only usage and 
+- · [stervaq/AiVision2](https://github.com/stervaq/AiVision2) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · 
+- · [L3Nan/sunone_aimbot_2](https://github.com/L3Nan/sunone_aimbot_2) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [thipori/sunone_aimbot_2](https://github.com/thipori/sunone_aimbot_2) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- 🆕 [dandezign/sunone_aimbot_2](https://github.com/dandezign/sunone_aimbot_2) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- 🆕 [lolk159753-bot/sunone_aimbot_2](https://github.com/lolk159753-bot/sunone_aimbot_2) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [YJ-FAKER/sunone_aimbot_cpp](https://github.com/YJ-FAKER/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- 🆕 [andy10991/sunone_aimbot_cpp](https://github.com/andy10991/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- 🆕 [F-Light/sunone_aimbot_cpp](https://github.com/F-Light/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [MaryginR/sunone_aimbot_cpp](https://github.com/MaryginR/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Sunone C++ fork: MIDI input, extended recoil controls, DirectML GPU capture/input and native Darknet
+- · [soapboss/sunone_aimbot_cpp](https://github.com/soapboss/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [LostSunset/sunone_aimbot_2](https://github.com/LostSunset/sunone_aimbot_2) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- 🆕 [iProfessorZ/sunone_aimbot_cpp](https://github.com/iProfessorZ/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- 🆕 [TheCrAge100/aimbot_cpp](https://github.com/TheCrAge100/aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [290Q1278hj/sunone_aimbot_cpp](https://github.com/290Q1278hj/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [Kai0KenX20/sunone_aimbot_cpp](https://github.com/Kai0KenX20/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [GetsugaTensh0/sunone_aimbot_cpp](https://github.com/GetsugaTensh0/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [virtualesp/sunone_aimbot_cpp](https://github.com/virtualesp/sunone_aimbot_cpp) — ⭐0 · C++ · ← `SunOner/sunone_aimbot_2` · Aim-bot based on AI for all FPS and TPS games
+- · [mikeytrw/Walnut](https://github.com/mikeytrw/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [RealDevJG/Walnut](https://github.com/RealDevJG/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [nurof3n/Walnut](https://github.com/nurof3n/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [Jaytheway/WalnutCMake](https://github.com/Jaytheway/WalnutCMake) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut with CMake and updated ImGui (CMake branch)
+- 🆕 [Zentifyyy/Walnut](https://github.com/Zentifyyy/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps. Now with titlebar customisa
+- · [LilElvis/OpenSoundboard](https://github.com/LilElvis/OpenSoundboard) — ⭐0 · ? · ← `StudioCherno/Walnut` · A simple soundboard made in Walnut and driven by FMOD.
+- · [Nikcher256/Walnut](https://github.com/Nikcher256/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [0xKitKoi/Walnut](https://github.com/0xKitKoi/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [LukaLominadze/Walnut](https://github.com/LukaLominadze/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [chaokong233/Walnut-Learning](https://github.com/chaokong233/Walnut-Learning) — ⭐0 · C++ · ← `StudioCherno/Walnut` · For Learning
+- · [JustABubble/Walnut](https://github.com/JustABubble/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [PatrickMiller728/Walnut](https://github.com/PatrickMiller728/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [kcamroccm/Walnut](https://github.com/kcamroccm/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [Mehdibenhadjkhelifa/Walnut](https://github.com/Mehdibenhadjkhelifa/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [makredzic/Walnut](https://github.com/makredzic/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [alex4nd3r666/Walnut](https://github.com/alex4nd3r666/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [ShoiLyaung/Walnut](https://github.com/ShoiLyaung/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [AndreZsurvivor/Walnut](https://github.com/AndreZsurvivor/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [chhutcheson/Pistachio](https://github.com/chhutcheson/Pistachio) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Pistachio is a fork of Walnut, modified to be cross platform and use the CMake build system.
+- · [Keebler750/WalnutBase](https://github.com/Keebler750/WalnutBase) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [efvincent/Walnut](https://github.com/efvincent/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [Xaris2006/Walnut](https://github.com/Xaris2006/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [lknknm/Walnut](https://github.com/lknknm/Walnut) — ⭐0 · C · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [Rouen007/ChernoRayTracing](https://github.com/Rouen007/ChernoRayTracing) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [GGItsSaga/StealthStream-V1.0](https://github.com/GGItsSaga/StealthStream-V1.0) — ⭐0 · C · ← `StudioCherno/Walnut` · An encryption/ decryption application created using two open-source libraries: Walnut and Libsodium.
+- · [johansolbakken/Walnut](https://github.com/johansolbakken/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [nofea/Walnut](https://github.com/nofea/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [almirfilho77/Walnut](https://github.com/almirfilho77/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [OkashiKami/Walnut](https://github.com/OkashiKami/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [learn-more/Walnut](https://github.com/learn-more/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [kpitikaris/Walnut](https://github.com/kpitikaris/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- · [Synismusist/Walnut](https://github.com/Synismusist/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [oskapok/SingleDiscordMusicBotApp](https://github.com/oskapok/SingleDiscordMusicBotApp) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Discord bot app based on Wallnut and DPP
+- · [taki640/Walnut](https://github.com/taki640/Walnut) — ⭐0 · ? · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [AakashR13/Walnut](https://github.com/AakashR13/Walnut) — ⭐0 · C++ · ← `StudioCherno/Walnut` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [ferly-chy/ImReflect](https://github.com/ferly-chy/ImReflect) — ⭐0 · C++ · ← `Sven-vh/ImReflect` · Reflection-based ImGui wrapper
+- 🆕 [dwjclark11/Vortek-Engine](https://github.com/dwjclark11/Vortek-Engine) — ⭐0 · C · ← `Synkgg/Vortek-Engine` · 
+- 🆕 [sergiolara92/PSXS5](https://github.com/sergiolara92/PSXS5) — ⭐0 · C · ← `SynoPiia/PSXS5` · PSXS5 (PlayStation X Super 5): a PlayStation 1 emulator running natively on jailbroken PS5, based on
+- 🆕 [Eskiell/PS5-emulator-ps1](https://github.com/Eskiell/PS5-emulator-ps1) — ⭐0 · C · ← `SynoPiia/PSXS5` · PSXS5 (PlayStation X Super 5): a PlayStation 1 emulator running natively on jailbroken PS5, based on
+- 🆕 [luangmaster/ZhenGuanDongRayTracing](https://github.com/luangmaster/ZhenGuanDongRayTracing) — ⭐0 · C++ · ← `Rouen007/ChernoRayTracing` · Walnut is a simple application framework for Vulkan and Dear ImGui apps
+- 🆕 [ayc111/DGP_2025](https://github.com/ayc111/DGP_2025) — ⭐0 · C++ · ← `T7imal/DGP_2025` · 
+- 🆕 [tysunseven/DGP_2025](https://github.com/tysunseven/DGP_2025) — ⭐0 · C++ · ← `T7imal/DGP_2025` · 
+- 🆕 [zjx987/DGP_2025](https://github.com/zjx987/DGP_2025) — ⭐0 · C++ · ← `T7imal/DGP_2025` · 
+- 🆕 [xccElephant/DGP_2025](https://github.com/xccElephant/DGP_2025) — ⭐0 · C++ · ← `T7imal/DGP_2025` · 
+- 🆕 [germemoe/DGP_2025](https://github.com/germemoe/DGP_2025) — ⭐0 · C++ · ← `T7imal/DGP_2025` · 
+- 🆕 [wtmath/DGP_2025](https://github.com/wtmath/DGP_2025) — ⭐0 · C++ · ← `T7imal/DGP_2025` · 
+- 🆕 [michalbobus/RDR-XBERecomp](https://github.com/michalbobus/RDR-XBERecomp) — ⭐0 · C++ · ← `TGP482/RDR-XBERecomp` · An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.
+- 🆕 [prisas/SCDA-XBERecomp](https://github.com/prisas/SCDA-XBERecomp) — ⭐0 · C++ · ← `TGP482/SCDA-XBERecomp` · An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.
+- 🆕 [frankyfife/SCDA-XBERecomp_ff](https://github.com/frankyfife/SCDA-XBERecomp_ff) — ⭐0 · C++ · ← `TGP482/SCDA-XBERecomp` · An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.
+- · [Gabarsolon/SCDA-XBERecomp](https://github.com/Gabarsolon/SCDA-XBERecomp) — ⭐0 · ? · ← `TGP482/SCDA-XBERecomp` · An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.
+- · [affectionlu/TF2](https://github.com/affectionlu/TF2) — ⭐0 · ? · ← `TF2-Engine/TF2` · An Open Source Deep Learning Inference Engine Based on FPGA
+- · [inaccel/TF2](https://github.com/inaccel/TF2) — ⭐0 · ? · ← `TF2-Engine/TF2` · An Open Source Deep Learning Inference Engine Based on FPGA
+- · [raonygamer/BLACK-XBERecomp](https://github.com/raonygamer/BLACK-XBERecomp) — ⭐0 · ? · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.
+- 🆕 [mahdip72/BLACK-XBERecomp](https://github.com/mahdip72/BLACK-XBERecomp) — ⭐0 · C++ · ← `TGP482/BLACK-XBERecomp` · An unofficial original Xbox version PC port of BLACK (2006) via static recompilation.
+- · [leahrogers04/New-Left-Atrium-Model-Rotor-Fork](https://github.com/leahrogers04/New-Left-Atrium-Model-Rotor-Fork) — ⭐0 · C · ← `TSUParticleModelingGroup/New-Left-Atrium-Model` · fork for running rotor experiments and sharing previous run files among the team members.
+- · [wongjanson/CS2_External](https://github.com/wongjanson/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- 🆕 [kennyS-69420/AimStarCS2](https://github.com/kennyS-69420/AimStarCS2) — ⭐0 · C++ · ← `TKazer/CS2_External` · External Cheat for CS2 (doing this for to update offsets then send pull requests upstream)
+- 🆕 [Ssj4justdale/AimStarCS2](https://github.com/Ssj4justdale/AimStarCS2) — ⭐0 · C++ · ← `TKazer/CS2_External` · External Cheat for CS2
+- 🆕 [dfdyz/AimStarCS2](https://github.com/dfdyz/AimStarCS2) — ⭐0 · C++ · ← `TKazer/CS2_External` · External Cheat for CS2
+- 🆕 [fengjixuchui/CS2_External](https://github.com/fengjixuchui/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- · [Nick-Vinesmoke/CS2_External](https://github.com/Nick-Vinesmoke/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- 🆕 [hnomkeng/CS2_External](https://github.com/hnomkeng/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- 🆕 [layanohateyou/CS2_External](https://github.com/layanohateyou/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external
+- 🆕 [karlito786/AimStarCS2](https://github.com/karlito786/AimStarCS2) — ⭐0 · C++ · ← `TKazer/CS2_External` · External Cheat for CS2
+- · [eamon-cai/CS2_External](https://github.com/eamon-cai/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- 🆕 [ClaudiuHBann/CS2_External](https://github.com/ClaudiuHBann/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- 🆕 [maoxian123/CS2_External](https://github.com/maoxian123/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- · [Gofrettin/TKazer_CS2_External](https://github.com/Gofrettin/TKazer_CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- 🆕 [neylove03/CS2_External](https://github.com/neylove03/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- 🆕 [jon4dev/CS2_External](https://github.com/jon4dev/CS2_External) — ⭐0 · C++ · ← `TKazer/CS2_External` · CS2 external cheat.
+- · [Escarabajoz/UnityModTemplate](https://github.com/Escarabajoz/UnityModTemplate) — ⭐0 · ? · ← `Taiga74164/UnityModTemplate` · 
+- 🆕 [fadymarvel981-ai/VMSpoofer](https://github.com/fadymarvel981-ai/VMSpoofer) — ⭐0 · C++ · ← `TaxMachine/VMSpoofer` · A tool to spoof your host machine to make malwares think its running in a virtualized environment.
+- 🆕 [iiAngel/BX3D-fork](https://github.com/iiAngel/BX3D-fork) — ⭐0 · C · ← `Team-X3D/BlitzX3D` · A fork of Blitz3D that adds DirectX9 and various other features for the sake of modernization.
+- 🆕 [byte-chan/BlitzX3D](https://github.com/byte-chan/BlitzX3D) — ⭐0 · C · ← `Team-X3D/BlitzX3D` · A fork of Blitz3D that adds DirectX9 and various other features for the sake of modernization.
+- 🆕 [Saalvage/BlitzX3D](https://github.com/Saalvage/BlitzX3D) — ⭐0 · C · ← `Team-X3D/BlitzX3D` · A fork of Blitz3D that adds DirectX9 and various other features for the sake of modernization.
+- 🆕 [MaxStar5/BlitzX3D](https://github.com/MaxStar5/BlitzX3D) — ⭐0 · C · ← `Team-X3D/BlitzX3D` · Blitz3D-TSS CB Source
+- 🆕 [blackletum/BlitzX3D](https://github.com/blackletum/BlitzX3D) — ⭐0 · C · ← `Team-X3D/BlitzX3D` · Blitz3D-TSS CB Source
+- 🆕 [roysuparna241/CloakV4](https://github.com/roysuparna241/CloakV4) — ⭐0 · C++ · ← `TeamAcedia/CloakV4` · Luanti's most advanced cheat client
+- 🆕 [daviramoncl/CloakV4](https://github.com/daviramoncl/CloakV4) — ⭐0 · C++ · ← `TeamAcedia/CloakV4` · Luanti's most advanced cheat client
+- 🆕 [user333dev/CloakV4](https://github.com/user333dev/CloakV4) — ⭐0 · C++ · ← `TeamAcedia/CloakV4` · Luanti's most advanced cheat client
+- · [SaiPanneerselvam/CloakV4](https://github.com/SaiPanneerselvam/CloakV4) — ⭐0 · ? · ← `TeamAcedia/CloakV4` · Luanti's most advanced cheat client
+- 🆕 [plus-22/CloakV4](https://github.com/plus-22/CloakV4) — ⭐0 · C++ · ← `TeamAcedia/CloakV4` · Luanti's most advanced cheat client
+- 🆕 [NecroArchive/Yakumo](https://github.com/NecroArchive/Yakumo) — ⭐0 · C++ · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- 🆕 [xiubanxian/Yakumo](https://github.com/xiubanxian/Yakumo) — ⭐0 · C++ · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- 🆕 [eldaxe/Yakumo](https://github.com/eldaxe/Yakumo) — ⭐0 · C++ · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- 🆕 [feliciaifu/Yakumo](https://github.com/feliciaifu/Yakumo) — ⭐0 · C++ · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- · [MrSolarGhost/Yakumo](https://github.com/MrSolarGhost/Yakumo) — ⭐0 · ? · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- · [Ufoex/Yakumo](https://github.com/Ufoex/Yakumo) — ⭐0 · ? · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- · [devdouglasonofre/Yakumo](https://github.com/devdouglasonofre/Yakumo) — ⭐0 · ? · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- 🆕 [PRomeotheus/MGAcid](https://github.com/PRomeotheus/MGAcid) — ⭐0 · C++ · ← `TeamGDB/Yakumo` · Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of
+- 🆕 [0x29B/anti-cheat-helper](https://github.com/0x29B/anti-cheat-helper) — ⭐0 · C++ · ← `Tectonicwave/anti-cheat-helper` · 
+- · [bettinakreft/ESP-HACK](https://github.com/bettinakreft/ESP-HACK) — ⭐0 · C++ · ← `Teapot174/ESP-HACK` · Open Source ESP32 Project for Pentesting.
+- 🆕 [Harsh2227kumar/ESP-HACK](https://github.com/Harsh2227kumar/ESP-HACK) — ⭐0 · C++ · ← `Teapot174/ESP-HACK` · Cool Firmware
+- · [Kurtisone/Trials-ReVolution-Collection](https://github.com/Kurtisone/Trials-ReVolution-Collection) — ⭐0 · ? · ← `TekRantGaming/Trials-ReVolution-Collection` · Trials HD, Trials Evolution and Trials Fusion on PC, recompiled from the Xbox 360 games, with their 
+- 🆕 [updeshxp/earthworm-jim-hd-recompiled](https://github.com/updeshxp/earthworm-jim-hd-recompiled) — ⭐0 · C++ · ← `TekRantGaming/earthworm-jim-hd-recompiled` · Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launche
+- 🆕 [NightFyre/Drinol](https://github.com/NightFyre/Drinol) — ⭐0 · C++ · ← `TempAccountNull/Drinol` · A modding tool for Halo MCC
+- · [kbug-sudo/BelthasarProject](https://github.com/kbug-sudo/BelthasarProject) — ⭐0 · ? · ← `TemplarServant/BelthasarProject` · Chrono Trigger (SNES) reimplemented as a native PC game in C, with optional widescreen and 60+ fps. 
+- 🆕 [robzilla10001/ChronoTrigger-NX](https://github.com/robzilla10001/ChronoTrigger-NX) — ⭐0 · C · ← `TemplarServant/BelthasarProject` · Chrono Trigger (SNES) reimplemented as a native Switch game in C.
+- 🆕 [marklove5102/TempleWare-External](https://github.com/marklove5102/TempleWare-External) — ⭐0 · C++ · ← `TempleDevelopment/TempleWare-External` · TempleWare-External is a free C++-based external for Counter-Strike 2.
+- 🆕 [Kronos21QC/TempleWare-External](https://github.com/Kronos21QC/TempleWare-External) — ⭐0 · C++ · ← `TempleDevelopment/TempleWare-External` · TempleWare-External is a open-source CS2 External Cheat written in C++.
+- 🆕 [MemoryXL/TempleWare-External](https://github.com/MemoryXL/TempleWare-External) — ⭐0 · C++ · ← `TempleDevelopment/TempleWare-External` · 
+- 🆕 [marklove5102/TempleWare-Legacy](https://github.com/marklove5102/TempleWare-Legacy) — ⭐0 · C · ← `TempleDevelopment/TempleWare-Public` · TempleWare Legacy is a free C++-based internal for Counter-Strike 2.
+- 🆕 [CogRL/TempleWare](https://github.com/CogRL/TempleWare) — ⭐0 · C · ← `TempleDevelopment/TempleWare-Public` · TempleWare is an internal cheat for CS2, developed in C++.
+- · [ogblkee/OpenCommunity](https://github.com/ogblkee/OpenCommunity) — ⭐0 · C++ · ← `TesseractLiberty/OpenCommunity` · A free Minecraft hacked injectable client (utility mod) for Badlion & Lunar
+- · [leoin2012/loli_profiler](https://github.com/leoin2012/loli_profiler) — ⭐0 · C++ · ← `Tencent/loli_profiler` · Memory instrumentation tool with CI and AI support for android app&game developers.
+- · [jukrb0x/loli_profiler](https://github.com/jukrb0x/loli_profiler) — ⭐0 · ? · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [hanbim520/loli_profiler](https://github.com/hanbim520/loli_profiler) — ⭐0 · C++ · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [zephyroal/loli_profiler](https://github.com/zephyroal/loli_profiler) — ⭐0 · C · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [czhh1/loli_profiler](https://github.com/czhh1/loli_profiler) — ⭐0 · C · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [rootzjq/loli_profiler](https://github.com/rootzjq/loli_profiler) — ⭐0 · C · ← `Tencent/loli_profiler` · Memory instrumentation tool for android app&game developers.
+- · [quinnym/cage-tool](https://github.com/quinnym/cage-tool) — ⭐0 · C++ · ← `TexelBox/cage-tool` · C++/OpenGL tool for cage-based deformation, including functionality for cage generation. Originally 
+- 🆕 [ThaKhinso/Raylib-flappyBird](https://github.com/ThaKhinso/Raylib-flappyBird) — ⭐0 · C++ · ← `Thakhinsoelin/Raylib-flappyBird` · trying raylib library
+- 🆕 [vamidi/DKR-R](https://github.com/vamidi/DKR-R) — ⭐0 · C++ · ← `ThatGuyMcd/DKR-R` · Diddy Kong Racing - Recompiled (By ThatGuyMcd) - Switch edition
+- 🆕 [n64hub/DKR-R-web](https://github.com/n64hub/DKR-R-web) — ⭐0 · C++ · ← `ThatGuyMcd/DKR-R` · AI-written fork: DKR-R (Diddy Kong Racing recompiled) built into a web page (WebGPU) through N64Reco
+- · [swhitt/DKR-R](https://github.com/swhitt/DKR-R) — ⭐0 · ? · ← `ThatGuyMcd/DKR-R` · Diddy Kong Racing - Recompiled (By ThatGuyMcd)
+- · [leite-matheus/DKR-R](https://github.com/leite-matheus/DKR-R) — ⭐0 · ? · ← `ThatGuyMcd/DKR-R` · Diddy Kong Racing - Recompiled (By ThatGuyMcd)
+- 🆕 [LucioXerus/DKR-R](https://github.com/LucioXerus/DKR-R) — ⭐0 · C++ · ← `ThatGuyMcd/DKR-R` · Diddy Kong Racing - Recompiled (By ThatGuyMcd)
+- 🆕 [aluzed/DKR-R-win95-voodoo](https://github.com/aluzed/DKR-R-win95-voodoo) — ⭐0 · C++ · ← `ThatGuyMcd/DKR-R` · Diddy Kong Racing - Recompiled (By ThatGuyMcd)
+- 🆕 [sarvex/Hazel1HourGame](https://github.com/sarvex/Hazel1HourGame) — ⭐0 · C++ · ← `TheCherno/Hazel1HourGame` · Flappy Bird clone made in a couple of hours for a video using a very primitive version of Hazel.
+- 🆕 [sarvex/OneHourParticleSystem](https://github.com/sarvex/OneHourParticleSystem) — ⭐0 · C++ · ← `TheCherno/OneHourParticleSystem` · Simple particle system made in one hour: https://youtu.be/GK0jHlv3e3w
+- 🆕 [EV3lindaboi/LunarViewer](https://github.com/EV3lindaboi/LunarViewer) — ⭐0 · C++ · ← `TheEnbyWitch/LunarViewer` · A model viewer for Quake 1 and Hexen 2
+- 🆕 [calzoneman/toost](https://github.com/calzoneman/toost) — ⭐0 · C++ · ← `TheGreatRambler/toost` · Level viewer for Super Mario Maker 2, based on  JiXiaomai's work
+- 🆕 [sjkim04/toost](https://github.com/sjkim04/toost) — ⭐0 · C++ · ← `TheGreatRambler/toost` · Level viewer for Super Mario Maker 2, based on  JiXiaomai's work
+- 🆕 [SilentsongEQ/8BitAnalysers](https://github.com/SilentsongEQ/8BitAnalysers) — ⭐0 · C++ · ← `TheGoodDoktor/8BitAnalysers` · 
+- · [BigWhizzy/8BitAnalysers](https://github.com/BigWhizzy/8BitAnalysers) — ⭐0 · ? · ← `TheGoodDoktor/8BitAnalysers` · 
+- 🆕 [wibblemonkey/8BitAnalysers](https://github.com/wibblemonkey/8BitAnalysers) — ⭐0 · C++ · ← `TheGoodDoktor/8BitAnalysers` · 
+- 🆕 [AndyCadley/8BitAnalysers](https://github.com/AndyCadley/8BitAnalysers) — ⭐0 · C++ · ← `TheGoodDoktor/8BitAnalysers` · 
+- 🆕 [alfishe/8BitAnalysers](https://github.com/alfishe/8BitAnalysers) — ⭐0 · C++ · ← `TheGoodDoktor/8BitAnalysers` · 
+- · [sithewok13-dev/TheForceEngine](https://github.com/sithewok13-dev/TheForceEngine) — ⭐0 · ? · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [liangxudongsun/TheForceEngine](https://github.com/liangxudongsun/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · 面向现代系统重建 Jedi Engine 的项目，支持 Dark Forces 及其模组。
+- 🆕 [000MDK/TheForceEngine](https://github.com/000MDK/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [juanvillacortac/TheForceEngine](https://github.com/juanvillacortac/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [emileb/TheForceEngine](https://github.com/emileb/TheForceEngine) — ⭐0 · ? · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [hamltoe/Dark-Forces-N64](https://github.com/hamltoe/Dark-Forces-N64) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [carlo-bramini/TheForceEngine](https://github.com/carlo-bramini/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [blackletum/TheForceEngine](https://github.com/blackletum/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [acpushbutton/TFE-1.22.420](https://github.com/acpushbutton/TFE-1.22.420) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [ValSeverin/TheForceEngine](https://github.com/ValSeverin/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [dedeibel/TheForceEngine](https://github.com/dedeibel/TheForceEngine) — ⭐0 · ? · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [ifeldshteyn/TheForceEngine](https://github.com/ifeldshteyn/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [jopadan/TheForceEngine](https://github.com/jopadan/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [MIvanchev/TheForceEngine](https://github.com/MIvanchev/TheForceEngine) — ⭐0 · ? · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [finger563/TheForceEngine](https://github.com/finger563/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [tayloroxelgren/TheForceEngine](https://github.com/tayloroxelgren/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [Kurtsley/TheForceEngine](https://github.com/Kurtsley/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [kevinfoley/TheForceEngine](https://github.com/kevinfoley/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [RC2225/TheForceEngine](https://github.com/RC2225/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [italodirenzo93/TheForceEngine](https://github.com/italodirenzo93/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [beholdnec/TheForceEngine](https://github.com/beholdnec/TheForceEngine) — ⭐0 · ? · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [Quake-Backup/TheForceEngine](https://github.com/Quake-Backup/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [Libertus-Lab/TheForceEngine](https://github.com/Libertus-Lab/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [jerethk/TheForceEngine](https://github.com/jerethk/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [eclenaeu/TheForceEngine](https://github.com/eclenaeu/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- 🆕 [FluffyQuack/TheForceEngine](https://github.com/FluffyQuack/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, Outlaws and the mods.
+- 🆕 [winterheart/TheForceEngine](https://github.com/winterheart/TheForceEngine) — ⭐0 · C++ · ← `TheForceEngine/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, Outlaws and the mods.
+- 🆕 [Xwilarg/TRAE-menu-hook](https://github.com/Xwilarg/TRAE-menu-hook) — ⭐0 · C++ · ← `TheIndra55/TRLAU-menu-hook` · Reverse engineering, menu and patches for Tomb Raider Anniversary, Legend and Underworld.
+- · [timnboys/fivem-burglary](https://github.com/timnboys/fivem-burglary) — ⭐0 · Lua · ← `TheIndra55/fivem-burglary` · A burglary script for FiveM which allows players to burglar houses and steal items.
+- · [tracid56/fivem-burglary](https://github.com/tracid56/fivem-burglary) — ⭐0 · Lua · ← `TheIndra55/fivem-burglary` · 
+- 🆕 [SplaatSites/Cranked](https://github.com/SplaatSites/Cranked) — ⭐0 · C++ · ← `TheLogicMaster/Cranked` · A WIP Playdate console emulator
+- · [parhelia512/Glory](https://github.com/parhelia512/Glory) — ⭐0 · C++ · ← `TheMadDodger/Glory` · Glory is a modular Game Engine currently in development.
+- · [GameDevery/Glory](https://github.com/GameDevery/Glory) — ⭐0 · C++ · ← `TheMadDodger/Glory` · Glory is a modular Game Engine currently in development.
+- · [Yuniac/Glory](https://github.com/Yuniac/Glory) — ⭐0 · C++ · ← `TheMadDodger/Glory` · Glory is a modular Game Engine currently in development.
+- 🆕 [leguteape/MixiD](https://github.com/leguteape/MixiD) — ⭐0 · C++ · ← `TheOnlyJoey/MixiD` · Unofficial Linux control panel for the Audient iD series interfaces
+- · [Hengle/Physics3D](https://github.com/Hengle/Physics3D) — ⭐0 · C++ · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- · [Linuxbunter1/Physics3D](https://github.com/Linuxbunter1/Physics3D) — ⭐0 · C++ · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- · [msnh2012/PHY_ENGINE_Physics3D](https://github.com/msnh2012/PHY_ENGINE_Physics3D) — ⭐0 · C++ · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- · [zanxueyan/Physics3D](https://github.com/zanxueyan/Physics3D) — ⭐0 · C++ · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- · [MajidAbdelilah/Physics3D](https://github.com/MajidAbdelilah/Physics3D) — ⭐0 · C++ · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- · [akiramujawar/Physics3D](https://github.com/akiramujawar/Physics3D) — ⭐0 · C++ · ← `ThePhysicsGuys/Physics3D` · A 3D physics engine
+- 🆕 [Teles1/DirectX9-Imgui-Hook](https://github.com/Teles1/DirectX9-Imgui-Hook) — ⭐0 · C++ · ← `TheRealMajner/DirectX9-Imgui-Hook` · Lunia Hook
+- 🆕 [mithorig/StellaSora-Tool](https://github.com/mithorig/StellaSora-Tool) — ⭐0 · C · ← `TheReVeaLz/StellaSora-Tool` · Stella Sora Cheat
+- 🆕 [cyrq/DayZ-Private-Source](https://github.com/cyrq/DayZ-Private-Source) — ⭐0 · C++ · ← `TheSonic/DayZ-Private-Source` · DayZ Server Controlcenter Server Source 
+- 🆕 [mfkiwl/Cross-Platform-Game-Engine](https://github.com/mfkiwl/Cross-Platform-Game-Engine) — ⭐0 · C++ · ← `ThomasJowett/AttercopEngine` · Cross-Platform Game Engine written in C++ that supports OpenGL.
+- 🆕 [FrogsInSpace/ThunderLoom](https://github.com/FrogsInSpace/ThunderLoom) — ⭐0 · C++ · ← `ThunderLoom/ThunderLoom` · A physically based shader for woven cloth
+- 🆕 [petermcevoy/ThunderLoom](https://github.com/petermcevoy/ThunderLoom) — ⭐0 · C++ · ← `ThunderLoom/ThunderLoom` · A physically based shader for woven cloth
+- 🆕 [rokn/ThunderLoom](https://github.com/rokn/ThunderLoom) — ⭐0 · C++ · ← `ThunderLoom/ThunderLoom` · A physically based shader for woven cloth
+- 🆕 [NTForked/ThunderLoom](https://github.com/NTForked/ThunderLoom) — ⭐0 · C++ · ← `ThunderLoom/ThunderLoom` · A physically based shader for woven cloth
+- · [TaemuruTempest/TigoAntiCheat](https://github.com/TaemuruTempest/TigoAntiCheat) — ⭐0 · Lua · ← `ThymonA/TigoAntiCheat` · This is an anti cheat made by Tigo for FiveM, this resource makes cheating on FiveM a lot harder.
+- 🆕 [youbetcha91/TCPCafe](https://github.com/youbetcha91/TCPCafe) — ⭐0 · C++ · ← `TimJKent/TCPCafe` · ImGUI based tool for testing TCP connections
+- 🆕 [trashbag88/Snowrunner-VR](https://github.com/trashbag88/Snowrunner-VR) — ⭐0 · C++ · ← `Timguin-87/Snowrunner-VR` · A VR mod for the game Snowrunner
+- · [filipeuva/IHHook](https://github.com/filipeuva/IHHook) — ⭐0 · ? · ← `TinManTex/IHHook` · 
+- · [HalfWayLambda/IHHook](https://github.com/HalfWayLambda/IHHook) — ⭐0 · ? · ← `TinManTex/IHHook` · 
+- · [Tensounder54/WoW-Talent-Tree-Manager](https://github.com/Tensounder54/WoW-Talent-Tree-Manager) — ⭐0 · C++ · ← `TobiasM95/WoW-Talent-Tree-Manager` · WoW Talent Tree Manager
+- 🆕 [Codinablack/Sprforge](https://github.com/Codinablack/Sprforge) — ⭐0 · C++ · ← `Tofame/SprForge` · A game asset editor made with ImGui for C++, that server the purpose of loading/compiling binary fil
+- 🆕 [wuyakuma/HIPRT-Path-Tracer](https://github.com/wuyakuma/HIPRT-Path-Tracer) — ⭐0 · C++ · ← `TomClabault/HIPRT-Path-Tracer` · Unbiased & physically-based GPU HIPRT (C++/HIP) interactive path tracing renderer
+- 🆕 [BlurryLight/HIPRT-Path-Tracer-learning](https://github.com/BlurryLight/HIPRT-Path-Tracer-learning) — ⭐0 · C++ · ← `TomClabault/HIPRT-Path-Tracer` · Unbiased & physically-based GPU HIPRT (C++/HIP) interactive path tracing renderer
+- 🆕 [tigrazone/HIPRT-Path-Tracer](https://github.com/tigrazone/HIPRT-Path-Tracer) — ⭐0 · C++ · ← `TomClabault/HIPRT-Path-Tracer` · Unbiased & physically-based GPU HIPRT (C++/HIP) interactive path tracing renderer
+- 🆕 [Enigmatisms/HIPRT-Path-Tracer](https://github.com/Enigmatisms/HIPRT-Path-Tracer) — ⭐0 · C++ · ← `TomClabault/HIPRT-Path-Tracer` · Unbiased & physically-based GPU HIPRT (C++/HIP) interactive path tracing rendering engine
+- 🆕 [sayakbiswas/HIPRT-Path-Tracer](https://github.com/sayakbiswas/HIPRT-Path-Tracer) — ⭐0 · C++ · ← `TomClabault/HIPRT-Path-Tracer` · A hobby unbiased & physically-based GPU HIPRT (C++/HIP) interactive path tracer
+- 🆕 [LucasGivord/HIPRT-Path-Tracer](https://github.com/LucasGivord/HIPRT-Path-Tracer) — ⭐0 · C++ · ← `TomClabault/HIPRT-Path-Tracer` · 
+- · [ngentood/Android-EGL-ImGui-Hook](https://github.com/ngentood/Android-EGL-ImGui-Hook) — ⭐0 · C · ← `Tomatosauce9/Android-EGL-ImGui-Hook` · ImGui 菜单示例 — 通过 Hook eglSwapBuffers 实现
+- 🆕 [PyricRL/oshot](https://github.com/PyricRL/oshot) — ⭐0 · C++ · ← `Toni500github/oshot` · Screenshot tool to extract text on the fly (OCR and Bar/QR codes)
+- 🆕 [BurntRanch/oshot](https://github.com/BurntRanch/oshot) — ⭐0 · C++ · ← `Toni500github/oshot` · Screenshot tool to extract text on the fly (OCR and Bar/QR codes)
+- · [MsVlogs/Red-Rabbit](https://github.com/MsVlogs/Red-Rabbit) — ⭐0 · ? · ← `TotallyNotAHaxxer/Red-Rabbit` · The Red Rabbit project is just what a hacker needs for everyday automation. Red Rabbit unlike most f
+- 🆕 [lesha198a/TouchEngine-Windows](https://github.com/lesha198a/TouchEngine-Windows) — ⭐0 · C · ← `TouchDesigner/TouchEngine-Windows` · TouchEngine provides an API to load and render TouchDesigner components.
+- 🆕 [mxwendler/TouchEngine-Windows](https://github.com/mxwendler/TouchEngine-Windows) — ⭐0 · C · ← `TouchDesigner/TouchEngine-Windows` · TouchEngine provides an API to load and render TouchDesigner components.
+- 🆕 [kediyoke/SeaOfChoros](https://github.com/kediyoke/SeaOfChoros) — ⭐0 · C++ · ← `ToxSylph/SeaOfChoros` · Sea Of Thieves Utility
+- · [shonker/SeaOfChoros](https://github.com/shonker/SeaOfChoros) — ⭐0 · C++ · ← `ToxSylph/SeaOfChoros` · Sea Of Thieves Utility
+- 🆕 [Fartumasti/SeaOfChoros](https://github.com/Fartumasti/SeaOfChoros) — ⭐0 · C++ · ← `ToxSylph/SeaOfChoros` · Sea Of Thieves Utility
+- 🆕 [DjVolume/SeaOfChoros](https://github.com/DjVolume/SeaOfChoros) — ⭐0 · C++ · ← `ToxSylph/SeaOfChoros` · Sea Of Thieves Utility
+- 🆕 [YamiNixa/ReLight](https://github.com/YamiNixa/ReLight) — ⭐0 · C++ · ← `TrumanGIT/ReLight` · Runtime NiPointLight generating lighting framework for Skyrim SE/AE/VR. Provides JSON-driven configu
+- 🆕 [izzybinbizzy/ReLight](https://github.com/izzybinbizzy/ReLight) — ⭐0 · C++ · ← `TrumanGIT/ReLight` · Runtime NiPointLight generating lighting framework for Skyrim SE/AE/VR. Provides JSON-driven configu
+- 🆕 [zhuabaobao123/ReLight-Localization](https://github.com/zhuabaobao123/ReLight-Localization) — ⭐0 · C++ · ← `TrumanGIT/ReLight` · Multi-language localization for ReLight (zh-CN/en/ru/ja/ko/fr/de/es). Original mod by TrumanGIT on N
+- 🆕 [xxpetrozxx/YimLuaAPI](https://github.com/xxpetrozxx/YimLuaAPI) — ⭐0 · C++ · ← `TupoyeMenu/YimLuaAPI` · My biggest paste: Standalone YimMenu Lua API.
+- 🆕 [xesdoog/YimLuaAPI](https://github.com/xesdoog/YimLuaAPI) — ⭐0 · C++ · ← `TupoyeMenu/YimLuaAPI` · My biggest paste: Standalone YimMenu Lua API.
+- 🆕 [hcv242/ms2000r-emu](https://github.com/hcv242/ms2000r-emu) — ⭐0 · C++ · ← `Tuth/ms2000r-emu` · KORG MS2000R hardware emulator (H8S/2350 + DSP56362): standalone and VST3. Bring your own firmware.
+- 🆕 [SloBloLabs/ms2000r-emu](https://github.com/SloBloLabs/ms2000r-emu) — ⭐0 · C++ · ← `Tuth/ms2000r-emu` · KORG MS2000R hardware emulator (H8S/2350 + DSP56362): standalone and VST3. Bring your own firmware.
+- 🆕 [Juesto/TwinkieX](https://github.com/Juesto/TwinkieX) — ⭐0 · C++ · ← `TwinkieTweaks/TwinkieX` · TM1.0, TMS, TMSX, TMO, ESWC, and TMCN forks of Twinkie.
+- · [ethan-xd/TwinkieForever](https://github.com/ethan-xd/TwinkieForever) — ⭐0 · ? · ← `TwinkieTweaks/TwinkieForever` · Fork of Twinkie for TrackMania Forever.
+- 🆕 [alpers-git/imgui-transfer-function-ext](https://github.com/alpers-git/imgui-transfer-function-ext) — ⭐0 · C++ · ← `Twinklebear/imgui-transfer-function` · A transfer function widget implemented using ImGui
+- 🆕 [apetcho/topo-vol](https://github.com/apetcho/topo-vol) — ⭐0 · C++ · ← `Twinklebear/topo-vol` · Topology Guided Volume Exploration
+- 🆕 [stefanatwork/ChameleonRT](https://github.com/stefanatwork/ChameleonRT) — ⭐0 · C++ · ← `Twinklebear/ChameleonRT` · An example path tracer that runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan/Metal/OSP
+- 🆕 [pbrubaker/ChameleonRT](https://github.com/pbrubaker/ChameleonRT) — ⭐0 · C++ · ← `Twinklebear/ChameleonRT` · An example path tracer that runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan/Metal/OSP
+- 🆕 [asdlei99/ChameleonRT](https://github.com/asdlei99/ChameleonRT) — ⭐0 · C++ · ← `Twinklebear/ChameleonRT` · An example path tracer that runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan/Metal/OSP
+- 🆕 [TheVaffel/ChameleonRT](https://github.com/TheVaffel/ChameleonRT) — ⭐0 · C++ · ← `Twinklebear/ChameleonRT` · An example path tracer which runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan/OSPRay)
+- 🆕 [gmadsciencelab/ChameleonRT](https://github.com/gmadsciencelab/ChameleonRT) — ⭐0 · C++ · ← `Twinklebear/ChameleonRT` · An example path tracer which runs on multiple ray tracing backends (Embree/DXR/OptiX/Vulkan)
+- · [sjcmdev/ImGuiNotify](https://github.com/sjcmdev/ImGuiNotify) — ⭐0 · ? · ← `TyomaVader/ImGuiNotify` · A (very) simple notification wrapper for Dear ImGui
+- 🆕 [ofxyz/ImGuiNotify](https://github.com/ofxyz/ImGuiNotify) — ⭐0 · C++ · ← `TyomaVader/ImGuiNotify` · A (very) simple notification wrapper for Dear ImGui
+- 🆕 [amir110/ImGuiNotify](https://github.com/amir110/ImGuiNotify) — ⭐0 · C++ · ← `TyomaVader/ImGuiNotify` · A (very) simple notification wrapper for Dear ImGui
+- · [luzuo01/USTC_CG_24_WangZhi](https://github.com/luzuo01/USTC_CG_24_WangZhi) — ⭐0 · C++ · ← `USTC-CG/USTC_CG_24` · Homework repo for the course "Computer Graphics" in the 2024 spring @USTC
+- · [Char-1232323/USTC_CG_24](https://github.com/Char-1232323/USTC_CG_24) — ⭐0 · C++ · ← `USTC-CG/USTC_CG_24` · Homework repo for the course "Computer Graphics" in the 2024 spring @USTC
+- 🆕 [LiJinHao999/USTC_CG_24_JH](https://github.com/LiJinHao999/USTC_CG_24_JH) — ⭐0 · C++ · ← `USTC-CG/USTC_CG_24` · Homework repo for the course "Computer Graphics" in the 2024 spring @USTC，study with my friend
+- 🆕 [WangRui1235/USTC_CG_24](https://github.com/WangRui1235/USTC_CG_24) — ⭐0 · C++ · ← `USTC-CG/USTC_CG_24` · Homework repo for the course "Computer Graphics" in the 2024 spring @USTC
+- 🆕 [sophia-ustc/USTC_CG_24](https://github.com/sophia-ustc/USTC_CG_24) — ⭐0 · C++ · ← `USTC-CG/USTC_CG_24` · Homework repo for the course "Computer Graphics" in the 2024 spring @USTC
+- 🆕 [sumaojj/USTC_CG_24](https://github.com/sumaojj/USTC_CG_24) — ⭐0 · C++ · ← `USTC-CG/USTC_CG_24` · Homework repo for the course "Computer Graphics" in the 2024 spring @USTC
+- · [Archer-du/ComputerGraphicsEx-Lab](https://github.com/Archer-du/ComputerGraphicsEx-Lab) — ⭐0 · C++ · ← `USTC-CG/USTC_CG_24` · Homework repo for the course "Computer Graphics" in the 2024 spring @USTC
+- 🆕 [TheVaticanCameos/USTC_CG_24_yxz](https://github.com/TheVaticanCameos/USTC_CG_24_yxz) — ⭐0 · C++ · ← `USTC-CG/USTC_CG_24` · Yxz's Homework repo for the course "Computer Graphics" in the 2024 spring @USTC.
+- 🆕 [tjandy/Utopia](https://github.com/tjandy/Utopia) — ⭐0 · C++ · ← `Ubpa/Utopia` · Utopia Game Engine 无境游戏引擎
+- 🆕 [Hengle/DustEngine](https://github.com/Hengle/DustEngine) — ⭐0 · C++ · ← `Ubpa/Utopia` · Dust Engine
+- · [lucienlmy/UltimateMenu](https://github.com/lucienlmy/UltimateMenu) — ⭐0 · Lua · ← `UltimateMenu/UltimateMenu` · A powerful menu script featuring advanced recovery options, money tools, a Heist Editor, and much mo
+- · [marcwelsch/INSTINCT](https://github.com/marcwelsch/INSTINCT) — ⭐0 · ? · ← `UniStuttgart-INS/INSTINCT` · INS Toolkit for Integrated Navigation Concepts and Training
+- · [FinnL2001/INSTINCT](https://github.com/FinnL2001/INSTINCT) — ⭐0 · ? · ← `UniStuttgart-INS/INSTINCT` · INS Toolkit for Integrated Navigation Concepts and Training
+- · [rolandlintz/INSTINCT](https://github.com/rolandlintz/INSTINCT) — ⭐0 · C++ · ← `UniStuttgart-INS/INSTINCT` · INS Toolkit for Integrated Navigation Concepts and Training
+- 🆕 [st175987/INSTINCT](https://github.com/st175987/INSTINCT) — ⭐0 · C++ · ← `UniStuttgart-INS/INSTINCT` · INS Toolkit for Integrated Navigation Concepts and Training
+- 🆕 [mfkiwl/INSTINCT](https://github.com/mfkiwl/INSTINCT) — ⭐0 · C++ · ← `UniStuttgart-INS/INSTINCT` · INS Toolkit for Integrated Navigation Concepts and Training
+- 🆕 [frinknet/imvue](https://github.com/frinknet/imvue) — ⭐0 · C++ · ← `Unix4ever/imvue` · Declarative reactive ImGui bindings inspired by Vue.js
+- 🆕 [gunCannoli/RE-UE4SS](https://github.com/gunCannoli/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [realalden27/RE-UE4SS](https://github.com/realalden27/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [glitchbunny0/RE-UE4SS](https://github.com/glitchbunny0/RE-UE4SS) — ⭐0 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [monroth/RE-UE4SS-Witchit](https://github.com/monroth/RE-UE4SS-Witchit) — ⭐0 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [KJAyano/RE-UE4SS](https://github.com/KJAyano/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [Tromador/RE-UE4SS](https://github.com/Tromador/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [Zoinzibar/RE-UE4SS](https://github.com/Zoinzibar/RE-UE4SS) — ⭐0 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [pd3-modding/RE-UE4SS-PD3](https://github.com/pd3-modding/RE-UE4SS-PD3) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [dweomer/RE-UE4SS](https://github.com/dweomer/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [yequ172672/RE-UE4SS-test](https://github.com/yequ172672/RE-UE4SS-test) — ⭐0 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [UE4SS-RE/MartinsFork](https://github.com/UE4SS-RE/MartinsFork) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [italicninja/RE-UE4SS](https://github.com/italicninja/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [yitiaoyu1337/RE-UE4SS](https://github.com/yitiaoyu1337/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [quietarcade/RE-UE4SS](https://github.com/quietarcade/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [MrPoblin/RE-UE4SS-SMT5V](https://github.com/MrPoblin/RE-UE4SS-SMT5V) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [M1p0/RE-UE4SS](https://github.com/M1p0/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [Shad0wrend/RE-UE4SS](https://github.com/Shad0wrend/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [wealdly/RE-UE4SS](https://github.com/wealdly/RE-UE4SS) — ⭐0 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [tuningstyling/RE-UE4SS](https://github.com/tuningstyling/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [evan-yuanyi/RE-UE4SS](https://github.com/evan-yuanyi/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [ap0ught/RE-UE4SS](https://github.com/ap0ught/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [tajemniktv/RE-UE4SS](https://github.com/tajemniktv/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [marklove5102/RE-UE4SS](https://github.com/marklove5102/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [chaubie/RE-UE4SS](https://github.com/chaubie/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [joeyhodge/RE-UE4SS](https://github.com/joeyhodge/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [chaoduzj/RE-UE4SS](https://github.com/chaoduzj/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [wildcherry2/RE-UE4SS](https://github.com/wildcherry2/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [Octolimar/RE-UE4SS](https://github.com/Octolimar/RE-UE4SS) — ⭐0 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [feketeimre/RE-UE4SS](https://github.com/feketeimre/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [Xiao-Mie/RE-UE4SS](https://github.com/Xiao-Mie/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [MahiroBox/RE-UE4SS](https://github.com/MahiroBox/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [Zedilurk/RE-UE4SS](https://github.com/Zedilurk/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [5un7zu/RE-UE4SS](https://github.com/5un7zu/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [ASEAN-Motor-Club/RE-UE4SS](https://github.com/ASEAN-Motor-Club/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- · [lazorr410/RE-UE4SS](https://github.com/lazorr410/RE-UE4SS) — ⭐0 · ? · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [agersant/RE-UE4SS](https://github.com/agersant/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [AzureXuanVerse/RE-UE4SS](https://github.com/AzureXuanVerse/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [HryshcIlya/RE-UE4SS](https://github.com/HryshcIlya/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [mattdavida/RE-UE4SS](https://github.com/mattdavida/RE-UE4SS) — ⭐0 · C++ · ← `UE4SS-RE/RE-UE4SS` · Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for
+- 🆕 [Luxary-Arxer/Red_Engine_V.2](https://github.com/Luxary-Arxer/Red_Engine_V.2) — ⭐0 · C++ · ← `Urii98/SheeeshEngine` · GameEngine made by two students
+- · [Hacienda69/Real-Engine-5](https://github.com/Hacienda69/Real-Engine-5) — ⭐0 · C++ · ← `Urii98/SheeeshEngine` · De la mano del aclamado estudio "Aprobé Motores", formado por los brillantes desarrolladores Marc Es
+- 🆕 [Llucaieaie/NanoEngine](https://github.com/Llucaieaie/NanoEngine) — ⭐0 · C++ · ← `Urii98/SheeeshEngine` · Repository forked from SheeeshEngine after version 0.1
+- 🆕 [moebiussurfing/MathBasedCoverFlow](https://github.com/moebiussurfing/MathBasedCoverFlow) — ⭐0 · C++ · ← `Ushio/MathBasedCoverFlow` · 
+- 🆕 [williamjjlee/CSGOSimple](https://github.com/williamjjlee/CSGOSimple) — ⭐0 · C++ · ← `User1514/CSGOSimple` · A simple, but extensive, base for CS:GO internal hacks
+- 🆕 [online-9/CSGOSimple](https://github.com/online-9/CSGOSimple) — ⭐0 · C++ · ← `User1514/CSGOSimple` · A simple, but extensive, base for CS:GO internal hacks
+- 🆕 [Dalekamistoso/MSXFileForge](https://github.com/Dalekamistoso/MSXFileForge) — ⭐0 · C++ · ← `VC-Anvil/MSXFileForge` · Native MSX file/disk editor (C++/ImGui): FAT12 read+write, BASIC (de)tokenizer, ROM mapper detection
+- · [sexorcist00/GAdmin](https://github.com/sexorcist00/GAdmin) — ⭐0 · ? · ← `Vadim-Kamalov/GAdmin` · 
+- · [defaultzone/GAdmin-1.7.9-LTS](https://github.com/defaultzone/GAdmin-1.7.9-LTS) — ⭐0 · Lua · ← `Vadim-Kamalov/GAdmin` · 
+- 🆕 [krvx5533/Multivoid](https://github.com/krvx5533/Multivoid) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [FadeTNT1/Multivoid-0.10.0](https://github.com/FadeTNT1/Multivoid-0.10.0) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- · [Guardian023/Multivoid](https://github.com/Guardian023/Multivoid) — ⭐0 · ? · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [PreDawnHydra/MultivoidPatch_UNOFFICIAL](https://github.com/PreDawnHydra/MultivoidPatch_UNOFFICIAL) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- · [malardi/Multivoid](https://github.com/malardi/Multivoid) — ⭐0 · ? · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [skishel/Multivoid](https://github.com/skishel/Multivoid) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [Rattticus/Multivoid](https://github.com/Rattticus/Multivoid) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [tarasenkoroman9090-sketch/Multivoid](https://github.com/tarasenkoroman9090-sketch/Multivoid) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [mizabmdgg/Multivoid](https://github.com/mizabmdgg/Multivoid) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [marklanchaster-cmyk/Multivoid](https://github.com/marklanchaster-cmyk/Multivoid) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- · [Marlore/temp-mail-generator](https://github.com/Marlore/temp-mail-generator) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · 
+- 🆕 [Nexeonenn/Multivoid](https://github.com/Nexeonenn/Multivoid) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a UE4SS mod for UE4.27 that syncs the game between a 
+- 🆕 [SeaTurtleManOG/Multivoid-Experimental](https://github.com/SeaTurtleManOG/Multivoid-Experimental) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Staging fork of VOTV-MP/Multivoid: main is exact upstream; draft, not gameplay-verified proposals ar
+- 🆕 [huoyan1231/Multivoid](https://github.com/huoyan1231/Multivoid) — ⭐0 · C++ · ← `VOTV-MP/Multivoid` · Multiplayer co-op mod for Voices of the Void — a standalone C++ DLL layered on UE4.27 that syncs ful
+- 🆕 [PurityROM/platform_external_quake](https://github.com/PurityROM/platform_external_quake) — ⭐0 · C++ · ← `VanirAOSP/external_quake` · 
+- · [swagdotsh/Vault-Engine](https://github.com/swagdotsh/Vault-Engine) — ⭐0 · C++ · ← `Vault-Software-Team/OldAgain-Vault-Engine` · 2D & 3D Game Engine
+- · [rabbitfishy/game-hack](https://github.com/rabbitfishy/game-hack) — ⭐0 · C++ · ← `VeryElusive/game-hack` · Hack for the game Counter-Strike-Global-Offensive (2023).
+- 🆕 [nicoell-threedy/UnrealImGui](https://github.com/nicoell-threedy/UnrealImGui) — ⭐0 · C++ · ← `VesCodes/ImGui` · ImGui plugin for Unreal Engine
+- · [phigley/VesCodesImGui](https://github.com/phigley/VesCodesImGui) — ⭐0 · ? · ← `VesCodes/ImGui` · ImGui plugin for Unreal Engine
+- 🆕 [matteomeli/UEImGui](https://github.com/matteomeli/UEImGui) — ⭐0 · C++ · ← `VesCodes/ImGui` · ImGui plugin for Unreal Engine
+- 🆕 [TheThreeThousands/UEImGuiPlugin](https://github.com/TheThreeThousands/UEImGuiPlugin) — ⭐0 · C++ · ← `VesCodes/ImGui` · ImGui plugin for Unreal Engine
+- · [lut0pia/VesCodes-ImGui](https://github.com/lut0pia/VesCodes-ImGui) — ⭐0 · ? · ← `VesCodes/ImGui` · ImGui plugin for Unreal Engine
+- · [jgh-/nvidia-video-codec-sdk](https://github.com/jgh-/nvidia-video-codec-sdk) — ⭐0 · Rust · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [lapoule-dev/nvidia-video-codec-sdk](https://github.com/lapoule-dev/nvidia-video-codec-sdk) — ⭐0 · ? · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [kixelated/nvidia-video-codec-sdk](https://github.com/kixelated/nvidia-video-codec-sdk) — ⭐0 · ? · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [golubaca/nvidia-video-codec-sdk](https://github.com/golubaca/nvidia-video-codec-sdk) — ⭐0 · ? · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [lamco-admin/nvidia-video-codec-sdk](https://github.com/lamco-admin/nvidia-video-codec-sdk) — ⭐0 · Rust · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [Sanzentyo/nvidia-video-codec-sdk](https://github.com/Sanzentyo/nvidia-video-codec-sdk) — ⭐0 · Rust · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [NguyenLe1605/nvidia-video-codec-sdk](https://github.com/NguyenLe1605/nvidia-video-codec-sdk) — ⭐0 · Rust · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [molysgaard/nvidia-video-codec-sdk](https://github.com/molysgaard/nvidia-video-codec-sdk) — ⭐0 · ? · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [yuv418/nvidia-video-codec-sdk](https://github.com/yuv418/nvidia-video-codec-sdk) — ⭐0 · ? · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [VideowindoW/nvidia-video-codec-sdk](https://github.com/VideowindoW/nvidia-video-codec-sdk) — ⭐0 · ? · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [FallingSnow/nvidia-video-codec-sdk](https://github.com/FallingSnow/nvidia-video-codec-sdk) — ⭐0 · Rust · ← `ViliamVadocz/nvidia-video-codec-sdk` · Rust bindings for NVIDIA Video Codec SDK
+- · [Wouter17/nvidia-video-codec-sdk-rs](https://github.com/Wouter17/nvidia-video-codec-sdk-rs) — ⭐0 · Rust · ← `ViliamVadocz/nvidia-video-codec-sdk` · 
+- 🆕 [BitterG/PhasmoCheatV-Recode](https://github.com/BitterG/PhasmoCheatV-Recode) — ⭐0 · C++ · ← `ViniLog789/PhasmoCheatV-Recode` · A universal cheat on the game Phasmophobia the name PhasmoCheatV. This version is recoded.
+- 🆕 [LC-8848/PhasmoCheatV-Recode](https://github.com/LC-8848/PhasmoCheatV-Recode) — ⭐0 · C++ · ← `ViniLog789/PhasmoCheatV-Recode` · A universal cheat on the game Phasmophobia the name PhasmoCheatV.
+- · [michalbobus/gow-native-pc](https://github.com/michalbobus/gow-native-pc) — ⭐0 · Python · ← `Vnnc1/gow-native-pc` · Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ w
+- · [pakilhas/gow-native-pc](https://github.com/pakilhas/gow-native-pc) — ⭐0 · ? · ← `Vnnc1/gow-native-pc` · Native Windows PC port of God of War (PS2), built by statically recompiling MIPS R5900 code to C++ w
+- · [mitch030504/MK8-online](https://github.com/mitch030504/MK8-online) — ⭐0 · ? · ← `Vnnc1/MK8-online` · 
+- · [Tokaroy/MK8-online](https://github.com/Tokaroy/MK8-online) — ⭐0 · Python · ← `Vnnc1/MK8-online` · 
+- · [ngocnhiem/Solis](https://github.com/ngocnhiem/Solis) — ⭐0 · C++ · ← `Vovan675/Solis` · C++ engine with a bindless RHI (Vulkan, Direct3D 12), frame graph, deferred PBR, HLSL, ray tracing, 
+- 🆕 [johnnynunez/LuisaCompute](https://github.com/johnnynunez/LuisaCompute) — ⭐0 · C++ · ← `ACMLCZH/LuisaCompute` · High-Performance Rendering Framework on Stream Architectures
+- · [skbn/TheForceEngine](https://github.com/skbn/TheForceEngine) — ⭐0 · ? · ← `BSzili/TheForceEngine` · Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws.
+- · [SneekeeStache/WatchersOfTheVoid](https://github.com/SneekeeStache/WatchersOfTheVoid) — ⭐0 · ? · ← `ElvardFIC/WatchersOfTheVoid` · trying something for linux
+- 🆕 [randomcodegen/NBloodAP](https://github.com/randomcodegen/NBloodAP) — ⭐0 · C++ · ← `LLCoolDave/NBloodAP` · Archipelago support for build engine games for NBlood
+- 🆕 [Kim19003/ecm-R](https://github.com/Kim19003/ecm-R) — ⭐0 · C++ · ← `RCompanyX/ecm-R` · ECM-R is a custom song loader for Need for Speed: Underground 2, based on the original ECM project b
+- 🆕 [DeathWrench/ecm-R](https://github.com/DeathWrench/ecm-R) — ⭐0 · C++ · ← `RCompanyX/ecm-R` · ECM-R is a custom song loader for Need for Speed: Underground 2, based on the original ECM project b
+- · [maggo007/Raygun](https://github.com/maggo007/Raygun) — ⭐0 · ? · ← `W4RH4WK/Raygun` · Simple Game Engine Focusing on NVIDIA Vulkan Ray Tracing
+- 🆕 [Wasted-Audio/wstd-mseq](https://github.com/Wasted-Audio/wstd-mseq) — ⭐0 · C++ · ← `Wasted-Audio/wstd-eq` · Simple nasty mid-side EQ plugin.
+- · [AnClark/wstd-eq](https://github.com/AnClark/wstd-eq) — ⭐0 · ? · ← `Wasted-Audio/wstd-eq` · Simple nasty EQ plugin (with AnClark's build system)
+- 🆕 [Phantoms123/wxl-core](https://github.com/Phantoms123/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [Fabagun/wxl-core](https://github.com/Fabagun/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- · [birdseyryan-ship-it/wxl-core](https://github.com/birdseyryan-ship-it/wxl-core) — ⭐0 · ? · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [One0/wxl-core](https://github.com/One0/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [lucafoscili/wxl-core](https://github.com/lucafoscili/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [Stefan2102/wxl-core](https://github.com/Stefan2102/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [freadblangks/wxl-core](https://github.com/freadblangks/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [Atraxian123/wxl-core](https://github.com/Atraxian123/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · Fork for study and personal testing. A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [AbyssalRealm/wxl-core](https://github.com/AbyssalRealm/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [MarkCech7/wxl-core](https://github.com/MarkCech7/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [Furioz420/wxl-core](https://github.com/Furioz420/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [Morfium-G/wxl-core](https://github.com/Morfium-G/wxl-core) — ⭐0 · C++ · ← `WarcraftXL/core` · A modding framework for the World of Warcraft 3.3.5a client.
+- 🆕 [drakemax107/WarHookMaxPlus](https://github.com/drakemax107/WarHookMaxPlus) — ⭐0 · C++ · ← `WeeklyClock/WarHook` · Some DLC for certain Thunder War game 
+- 🆕 [ruabbit/WarHook](https://github.com/ruabbit/WarHook) — ⭐0 · C++ · ← `WeeklyClock/WarHook` · Some DLC for certain Thunder War game
+- 🆕 [marklove5102/Fenestra](https://github.com/marklove5102/Fenestra) — ⭐0 · C++ · ← `WerWolv/Fenestra` · 🫧 An ImGui-based UI system to defenestrate all others
+- · [Tmrcdsk/MRPNN](https://github.com/Tmrcdsk/MRPNN) — ⭐0 · Cuda · ← `What-a-stupid-username/MRPNN` · A Neural Volumetric Renderer
+- · [sim00000n/MRPNN](https://github.com/sim00000n/MRPNN) — ⭐0 · Cuda · ← `What-a-stupid-username/MRPNN` · A Neural Volumetric Renderer
+- · [KealG/MRPNN](https://github.com/KealG/MRPNN) — ⭐0 · Cuda · ← `What-a-stupid-username/MRPNN` · A neural Volumetric Renderer
+- 🆕 [miquelgiru/NekoEngine](https://github.com/miquelgiru/NekoEngine) — ⭐0 · C++ · ← `WickedNekomata/NekoEngine` · A 3D game engine currently in development.
+- · [minorai/UnrealImGui](https://github.com/minorai/UnrealImGui) — ⭐0 · ? · ← `WiggleWizard/UnrealImGui` · Unreal plug-in that integrates Dear ImGui framework into Unreal Engine. Comes with the kitchen sink.
+- 🆕 [JordanSchlick/UnrealImGui](https://github.com/JordanSchlick/UnrealImGui) — ⭐0 · C++ · ← `WiggleWizard/UnrealImGui` · Unreal plug-in that integrates Dear ImGui framework into Unreal Engine. Comes with the kitchen sink.
+- 🆕 [douglaslassance/UnrealImGui](https://github.com/douglaslassance/UnrealImGui) — ⭐0 · C++ · ← `WiggleWizard/UnrealImGui` · 
+- 🆕 [taggedzi/warzone2100](https://github.com/taggedzi/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Siegfried89/Warzone2100-modernized](https://github.com/Siegfried89/Warzone2100-modernized) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [josephdriver/warzone-2100-web](https://github.com/josephdriver/warzone-2100-web) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Tks2k4/warzone2100](https://github.com/Tks2k4/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [liangxudongsun/warzone2100](https://github.com/liangxudongsun/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · 提供剧情战役、遭遇战与在线多人模式的免费开源三维即时战略游戏。
+- 🆕 [chennon/warzone2100](https://github.com/chennon/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [xinyule/warzone2100](https://github.com/xinyule/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [acts-1631/warzone2100](https://github.com/acts-1631/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [caymazcihan/warzone2100](https://github.com/caymazcihan/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [DefamationStation/warzone2100-v2](https://github.com/DefamationStation/warzone2100-v2) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Corythebeast7/warzone2100](https://github.com/Corythebeast7/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [amanmehra3/warzone2100](https://github.com/amanmehra3/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [FranciscoWallison/warzone2100](https://github.com/FranciscoWallison/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [orange-dot/warzone2100](https://github.com/orange-dot/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Raptor959/warzone2100-R](https://github.com/Raptor959/warzone2100-R) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Changes by Raptor
+- · [sschuessler/instagram-profile-downloader](https://github.com/sschuessler/instagram-profile-downloader) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Aradziem/warzone2100_n_b_but_not_n_nrg](https://github.com/Aradziem/warzone2100_n_b_but_not_n_nrg) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Cultered/warzone2100](https://github.com/Cultered/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [coolcat1711/warzone2100](https://github.com/coolcat1711/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [Jude0629/warzone2100](https://github.com/Jude0629/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Killerkuh/warzone2100](https://github.com/Killerkuh/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [aubergineagain/warzone2100](https://github.com/aubergineagain/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [mccoystevens78-web/warzone2100](https://github.com/mccoystevens78-web/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [awesomedog7/warzone2100](https://github.com/awesomedog7/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [Spookycoding420/warzone2100](https://github.com/Spookycoding420/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [RoadDogsAndTruckerHats/warzone2100](https://github.com/RoadDogsAndTruckerHats/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [blackcodefan/warzone2100](https://github.com/blackcodefan/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Cleptomanis/warzone2100](https://github.com/Cleptomanis/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [MrMoonKr/warzone2100](https://github.com/MrMoonKr/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [RedmodSK/warzone2100](https://github.com/RedmodSK/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [KenYam-Phoenixx/warzone2100](https://github.com/KenYam-Phoenixx/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [TheOverlord95/warzone2100](https://github.com/TheOverlord95/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [OsUpCLR/warzone2100](https://github.com/OsUpCLR/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [DrBenson/warzone2100](https://github.com/DrBenson/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [3ek/wz](https://github.com/3ek/wz) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [1269339743/warzone2100](https://github.com/1269339743/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Passw/Warzone2100-warzone2100](https://github.com/Passw/Warzone2100-warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [seprab/warzone2100](https://github.com/seprab/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [aco4/warzone2100](https://github.com/aco4/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Arithyce/Warzone2100_Dev](https://github.com/Arithyce/Warzone2100_Dev) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Repository for my own development of Warzone 2100.
+- · [CupnPlateGames/warzone2100-contrib](https://github.com/CupnPlateGames/warzone2100-contrib) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Contributions to Warzone2100
+- 🆕 [UnbreakableMJ/warzone2100](https://github.com/UnbreakableMJ/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [ManManson/warzone2100](https://github.com/ManManson/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [danil179/warzone2100](https://github.com/danil179/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [heirecka/warzone2100](https://github.com/heirecka/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [korman/warzone2100](https://github.com/korman/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [insthync-space/warzone2100](https://github.com/insthync-space/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [dkargin/warzone2100](https://github.com/dkargin/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Beanslinger2/warzone2100](https://github.com/Beanslinger2/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Monsterovich/warzone2100](https://github.com/Monsterovich/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [GiantEnemyCrabKing/warzone2100](https://github.com/GiantEnemyCrabKing/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · The Crab abides.
+- 🆕 [feiyunwill/warzone2100](https://github.com/feiyunwill/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Zispah/warzone2100](https://github.com/Zispah/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Evolution01/warzone2100](https://github.com/Evolution01/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [coreBugZJ/warzone2100](https://github.com/coreBugZJ/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [IgnitedIce/warzone2100](https://github.com/IgnitedIce/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [jwhite510/warzone2100](https://github.com/jwhite510/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [okias/warzone2100](https://github.com/okias/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [chainlito/warzone2100](https://github.com/chainlito/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [shakahl/warzone2100](https://github.com/shakahl/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [CoinArcade/warzone2100](https://github.com/CoinArcade/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [Evulant/warzone2100](https://github.com/Evulant/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [leograba/warzone2100](https://github.com/leograba/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [mt3d/warzone2100](https://github.com/mt3d/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [DARwins1/warzone2100](https://github.com/DARwins1/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [lucianopeixoto/warzone2100](https://github.com/lucianopeixoto/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [lnothard/warzone2100-improved](https://github.com/lnothard/warzone2100-improved) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- 🆕 [kd-collective/warzone2100](https://github.com/kd-collective/warzone2100) — ⭐0 · C++ · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [AbcLmn18/warzone2100](https://github.com/AbcLmn18/warzone2100) — ⭐0 · ? · ← `Warzone2100/warzone2100` · Command the forces of The Project in a battle to rebuild the world after mankind has been nearly des
+- · [pscherz/MemSed](https://github.com/pscherz/MemSed) — ⭐0 · Rust · ← `WillyJL/MemSed` · 🔍 MEMory Search and EDit for Linux, inspired by Cheat Engine
+- 🆕 [sound-system/ImHex](https://github.com/sound-system/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- 🆕 [YoungsikMoon/ImHex](https://github.com/YoungsikMoon/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · [코드 품질·보안 점검·역공학] 바이너리를 16진수로 편집하고 패턴 언어로 파일 구조를 해석·시각화하는 도구
+- 🆕 [yimi072/ImHex](https://github.com/yimi072/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- 🆕 [aimszhc/ImHex](https://github.com/aimszhc/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [Guo-astro/imhex](https://github.com/Guo-astro/imhex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [neohob/ImHex](https://github.com/neohob/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [julienhmmt-forks/fork-ImHex](https://github.com/julienhmmt-forks/fork-ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [yckl/ImHex](https://github.com/yckl/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [cla7aye15I4nd/opensource-WerWolv__ImHex](https://github.com/cla7aye15I4nd/opensource-WerWolv__ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [adeyholar/ImHex](https://github.com/adeyholar/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [dragonstracker/ImHex](https://github.com/dragonstracker/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [scottanderson/ImHex](https://github.com/scottanderson/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [ddmitv/ImHex](https://github.com/ddmitv/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [tianrking/ImHex](https://github.com/tianrking/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [connor-cihula/ImHex](https://github.com/connor-cihula/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [ChronoBit/ImHex](https://github.com/ChronoBit/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [lizy168/ImHex](https://github.com/lizy168/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [jiishiin/ImHex](https://github.com/jiishiin/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [anupamme/ImHex](https://github.com/anupamme/ImHex) — ⭐0 · ? · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [yermakoffivan/ImHex](https://github.com/yermakoffivan/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [lndpj/ImHex](https://github.com/lndpj/ImHex) — ⭐0 · C++ · ← `WerWolv/ImHex` · 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at
+- · [pa-0/EzSlideTimer](https://github.com/pa-0/EzSlideTimer) — ⭐0 · C++ · ← `Winterreisender/EzSlideTimer` · A simple Windows timer, displayed in the upper left corner of the screen, can be used for PPT timing
+- · [justwe12/MonsterWar](https://github.com/justwe12/MonsterWar) — ⭐0 · ? · ← `WispSnow/MonsterWar` · A tower defense game developed in C++ with SDL3, entt, imgui, glm, nlohmann-json and Tiled.
+- 🆕 [miaomiao1992/sdl-ecs-MonsterWar](https://github.com/miaomiao1992/sdl-ecs-MonsterWar) — ⭐0 · C++ · ← `WispSnow/MonsterWar` · A tower defense game developed in C++ with SDL3, entt, imgui, glm, nlohmann-json and Tiled.
+- 🆕 [parhelia512/MonsterWar](https://github.com/parhelia512/MonsterWar) — ⭐0 · C++ · ← `WispSnow/MonsterWar` · A tower defense game developed in C++ with SDL3, entt, imgui, glm, nlohmann-json and Tiled.
+- · [libretro-fork/parallel-ps4](https://github.com/libretro-fork/parallel-ps4) — ⭐0 · C++ · ← `WizzardSK/shadps4-libretro` · shadPS4 libretro core
+- · [EliasFever/SourceMVMArchive](https://github.com/EliasFever/SourceMVMArchive) — ⭐0 · C++ · ← `Wockstajit/SourceMVM` · SOURCE:MVM 
+- · [blackletum/tf-launch-base-src](https://github.com/blackletum/tf-launch-base-src) — ⭐0 · C++ · ← `WonderlandWar/tf-launch-base-src` · A recreation of TF2's launch era that doesn't have leaked code
+- 🆕 [cocos2d-awesome/cocos2d-x.imgui-editor](https://github.com/cocos2d-awesome/cocos2d-x.imgui-editor) — ⭐0 · C++ · ← `WuJiayiSH/cocos2d-x-imgui-editor` · 
+- · [jkpet/DW2-MacOS](https://github.com/jkpet/DW2-MacOS) — ⭐0 · C · ← `Wyrelade/DW2-PC` · MacOS port of Digimon World 2 (PS1) adapted from Wyrelade/DW2-PC. Needs your own disc image.
+- · [jimkeir-laminar/XLua](https://github.com/jimkeir-laminar/XLua) — ⭐0 · C · ← `X-Plane/XLua` · Ultra-Minimal Lua Plugin for X-Plane
+- · [KSI65/XLua](https://github.com/KSI65/XLua) — ⭐0 · C · ← `X-Plane/XLua` · Ultra-Minimal Lua Plugin for X-Plane
+- · [ian-m-carr/XLua](https://github.com/ian-m-carr/XLua) — ⭐0 · ? · ← `X-Plane/XLua` · Ultra-Minimal Lua Plugin for X-Plane
+- · [aeroc7/XLua](https://github.com/aeroc7/XLua) — ⭐0 · C · ← `X-Plane/XLua` · Ultra-Minimal Lua Plugin for X-Plane
+- · [unicbm/CS2-Bot-Vision](https://github.com/unicbm/CS2-Bot-Vision) — ⭐0 · ? · ← `XBribo/CS2-Bot-Vision` · BotVision is a Metamod:Source plugin for Counter-Strike 2 that fixes bot line-of-sight through smoke
+- · [xiaoyueyoqwq/CS2-Bot-Controller](https://github.com/xiaoyueyoqwq/CS2-Bot-Controller) — ⭐0 · C++ · ← `XBribo/CS2-Bot-Controller` · CS2-Bot-Controller(CS2-Bot-Mimic2) is a Metamod:Source plugin for Counter-Strike 2 that takes contro
+- · [unicbm/CS2-Bot-Controller](https://github.com/unicbm/CS2-Bot-Controller) — ⭐0 · ? · ← `XBribo/CS2-Bot-Controller` · CS2-Bot-Controller(CS2-Bot-Mimic2) is a Metamod:Source plugin for Counter-Strike 2 that takes contro
+- 🆕 [wj5403293/ImGui-Doc](https://github.com/wj5403293/ImGui-Doc) — ⭐0 · C++ · ← `XXGUI/ImGui-Doc` · ImGui参数，函数说明文档
+- · [richobeast/Trinity](https://github.com/richobeast/Trinity) — ⭐0 · ? · ← `XeTrinityz/Trinity` · An internal mod menu for Crimson Desert (DirectX 12).
+- 🆕 [rgomez31UAQ/NameZero-Cardputer_Firmware](https://github.com/rgomez31UAQ/NameZero-Cardputer_Firmware) — ⭐0 · C · ← `Xelbor/NameZero` · NameZero es un firmware para dispositivos familiares ESP32
+- · [EricoEC/ghostty-blackhole-macOS](https://github.com/EricoEC/ghostty-blackhole-macOS) — ⭐0 · C++ · ← `XboxNahida/ghostty-blackhole-main` · 适用于macOS环境的黑洞屏保
+- · [jasscical/ghostty-blackhole-main](https://github.com/jasscical/ghostty-blackhole-main) — ⭐0 · ? · ← `XboxNahida/ghostty-blackhole-main` · 适用于Windows环境的黑洞屏保
+- · [Alekhoff/filter_spirit](https://github.com/Alekhoff/filter_spirit) — ⭐0 · C++ · ← `Xeverous/filter_spirit` · Advanced item filter generator for Path of Exile that uses it's own DSL and online item price APIs
+- · [Sukrisus/Xelo-Client](https://github.com/Sukrisus/Xelo-Client) — ⭐0 · Java · ← `Xelo-Client/Xelo-Client` · Open source Minecraft Bedrock Android Client 
+- 🆕 [Canjia-Huang/OCCT-ImGui](https://github.com/Canjia-Huang/OCCT-ImGui) — ⭐0 · C++ · ← `Xiaoyanglib/OCCT-ImGui` · A lightweight CAD viewer and library built on OpenCASCADE and Dear ImGui — import STEP, IGES and BRE
+- · [Apricity-17/csapp](https://github.com/Apricity-17/csapp) — ⭐0 · ? · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [Loken-Lau/csapp](https://github.com/Loken-Lau/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [tingwei628/csapp](https://github.com/tingwei628/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [alasmoon/csapp](https://github.com/alasmoon/csapp) — ⭐0 · ? · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [EricGao-cn/csapp](https://github.com/EricGao-cn/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [TomekWei/csapp](https://github.com/TomekWei/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [zzorich/csapp](https://github.com/zzorich/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [Raccoon-a/csapp](https://github.com/Raccoon-a/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [Beat0n/csapp](https://github.com/Beat0n/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [watercore2001/csapp](https://github.com/watercore2001/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [farfromstrict/csapp](https://github.com/farfromstrict/csapp) — ⭐0 · ? · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [134ARG/csapp](https://github.com/134ARG/csapp) — ⭐0 · C · ← `XieGuochao/csapp` · The docker source and materials for CS:APP labs
+- · [Loturias/LuaSTG-x-TUO](https://github.com/Loturias/LuaSTG-x-TUO) — ⭐0 · C++ · ← `Xrysnow/LuaSTG-x` · LuaSTG-x is a multi-platform game engine.
+- · [lakitu12/LuaSTG-x](https://github.com/lakitu12/LuaSTG-x) — ⭐0 · C++ · ← `Xrysnow/LuaSTG-x` · LuaSTG-x is a multi-platform game engine.
+- · [zinoLath/LuaSTG-z](https://github.com/zinoLath/LuaSTG-z) — ⭐0 · C++ · ← `Xrysnow/LuaSTG-x` · LuaSTG-z is a fork of LuaSTG-x
+- · [Jint-lzxy/LuaSTG-x](https://github.com/Jint-lzxy/LuaSTG-x) — ⭐0 · C++ · ← `Xrysnow/LuaSTG-x` · LuaSTG-x is a multi-platform game engine.
+- · [Demonese/LuaSTG-x](https://github.com/Demonese/LuaSTG-x) — ⭐0 · C++ · ← `Xrysnow/LuaSTG-x` · LuaSTG-x is a multi-platform game engine.
+- · [Karl5766/LuaSTG-x_BHElib](https://github.com/Karl5766/LuaSTG-x_BHElib) — ⭐0 · Lua · ← `Xrysnow/LuaSTG-x` · LuaSTG-x is a multi-platform game engine.
+- · [KamCioGIT/GS-DroneSystem](https://github.com/KamCioGIT/GS-DroneSystem) — ⭐0 · Lua · ← `XyraL/XS-Drone` · GS-DroneSystem is a fully deployable police drone system for QBox / QB-Core servers. Includes physic
+- · [shonker/Destiny.ut](https://github.com/shonker/Destiny.ut) — ⭐0 · C++ · ← `YMY1666527646/Destiny.ut` · Simple external hack for Counter-Strike: Global Offensive, written in modern C++. Rendering and GUI 
+- · [x64architecture/CSGO-Dumper](https://github.com/x64architecture/CSGO-Dumper) — ⭐0 · C++ · ← `Y3t1y3t/CSGO-Dumper` · 
+- · [teknogeek/CSGO-Dumper](https://github.com/teknogeek/CSGO-Dumper) — ⭐0 · C++ · ← `Y3t1y3t/CSGO-Dumper` · 
+- · [KeyAuth-Archive/ImmunityCheat-Loader-remake](https://github.com/KeyAuth-Archive/ImmunityCheat-Loader-remake) — ⭐0 · C++ · ← `YMY1666527646/ImmunityCheat-Loader-remake` · This is one of the first ever "projects" i made with ImGui so iam sorry if its not that good c:  thi
+- · [CyberSys/warcraft-cs](https://github.com/CyberSys/warcraft-cs) — ⭐0 · C++ · ← `YazgulDev/warcraft-cs` · Warcraft CS: source-only Counter-Strike 1.6 mashup for Warcraft III 1.26a
+- · [michalbobus/TheSimpsonsGameRecomp](https://github.com/michalbobus/TheSimpsonsGameRecomp) — ⭐0 · C++ · ← `YesterMester/TheSimpsonsGameRecomp` · A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recompi
+- · [Gabry179/TheSimpsonsGameRecomp](https://github.com/Gabry179/TheSimpsonsGameRecomp) — ⭐0 · C++ · ← `YesterMester/TheSimpsonsGameRecomp` · A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recompi
+- 🆕 [declan234e/HorseMenu](https://github.com/declan234e/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [J442K/HorseDickMenu](https://github.com/J442K/HorseDickMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [kylinIKUN1314/HorseMenu](https://github.com/kylinIKUN1314/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [XxRagulxX/HorseMenu](https://github.com/XxRagulxX/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- · [SergeantSerk/HorseMenu](https://github.com/SergeantSerk/HorseMenu) — ⭐0 · ? · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- · [raexs/HorseMenu](https://github.com/raexs/HorseMenu) — ⭐0 · ? · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [xhcherry/HorseMenu](https://github.com/xhcherry/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [tuyilmaz/HorseMenu](https://github.com/tuyilmaz/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · HorseMenu, a beta-stage mod menu for Red Dead Redemption 2 and Red Dead Online, inspired by YimMenu,
+- 🆕 [rkwapisz/HorseMenu](https://github.com/rkwapisz/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · PRE-ALPHA Shaping up, star trek aint got nothing on this
+- · [peeepy/HorseMenu](https://github.com/peeepy/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · PRE-ALPHA Shaping up, star trek aint got nothing on this
+- 🆕 [ausboss/HorseMenu](https://github.com/ausboss/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · PRE-ALPHA Shaping up, star trek aint got nothing on this
+- 🆕 [AAA-ALR/HorseMenu](https://github.com/AAA-ALR/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · PRE-ALPHA Shaping up, star trek aint got nothing on this
+- 🆕 [MarkEcza/HorseMenu](https://github.com/MarkEcza/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · PRE-ALPHA You could try it, but there aint much rn...
+- 🆕 [maybegreat48/HorseMenu](https://github.com/maybegreat48/HorseMenu) — ⭐0 · C++ · ← `YimMenu/HorseMenu` · PRE-ALPHA don't even try to use it...
+- · [Sane21/Yougine](https://github.com/Sane21/Yougine) — ⭐0 · C++ · ← `YougineGame/Yougine` · ゲームエンジン開発プロジェクト
+- · [AO2324-00/Yougine](https://github.com/AO2324-00/Yougine) — ⭐0 · C++ · ← `YougineGame/Yougine` · ゲームエンジン開発プロジェクト
+- · [9000000/yourssh](https://github.com/9000000/yourssh) — ⭐0 · Dart · ← `YoursshLabs/yourssh` · A professional, open-source SSH client for macOS, Windows, and Linux built with Flutter. Designed fo
+- 🆕 [CN6WJ/YimMenuV2](https://github.com/CN6WJ/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [BR3MY4RCK/YimMenuV2](https://github.com/BR3MY4RCK/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [EvanRunnerDev/YimMenuV2](https://github.com/EvanRunnerDev/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [rkwapisz/YimMenuV2](https://github.com/rkwapisz/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [MxHassan195/YimMenuV2-M](https://github.com/MxHassan195/YimMenuV2-M) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [xxpetrozxx/YimMenuV2](https://github.com/xxpetrozxx/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [SatanMerde/YimMenuV2](https://github.com/SatanMerde/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- · [breezerd/YimMenuV2](https://github.com/breezerd/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Maar2121/YimMenuV2](https://github.com/Maar2121/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Nxbular/NxMenu](https://github.com/Nxbular/NxMenu) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [dusekkar22/YimMenuV2-Alt](https://github.com/dusekkar22/YimMenuV2-Alt) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [UnkEcho/YimMenuV2](https://github.com/UnkEcho/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Trbex/YimMenuV2](https://github.com/Trbex/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [matveyel/YimMenuV2](https://github.com/matveyel/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [cattobean/YimMenuV2](https://github.com/cattobean/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [laffs1/YimMenuV2](https://github.com/laffs1/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [ren-priv/YimMenuV2](https://github.com/ren-priv/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- · [KingLouis0420/YimMenuV2-pub](https://github.com/KingLouis0420/YimMenuV2-pub) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [oreganolaborant/YimMenuV2](https://github.com/oreganolaborant/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [abcdxxs/YimMenuV2](https://github.com/abcdxxs/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [cyuanyuan520/YimMenuV2](https://github.com/cyuanyuan520/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- · [bryanzanr/spoon](https://github.com/bryanzanr/spoon) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · 
+- 🆕 [TommyLam120/YimMenuV2](https://github.com/TommyLam120/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [congtan97/YimMenuV2](https://github.com/congtan97/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [99Anvar99/YimMenuV2](https://github.com/99Anvar99/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Misakakkk/YimMenuV2](https://github.com/Misakakkk/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced 汉化版&实验性功能，仅个人使用
+- 🆕 [Respawn-ID/YimMenuV2](https://github.com/Respawn-ID/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [valkirser/NgaMenu](https://github.com/valkirser/NgaMenu) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced 1.72
+- 🆕 [Myr4ik/YimMenuV2](https://github.com/Myr4ik/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- · [Xiseous/YimMenuV2](https://github.com/Xiseous/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Yassir-Ze/YimMenuV2](https://github.com/Yassir-Ze/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- 🆕 [Troplo/YimMenuV2](https://github.com/Troplo/YimMenuV2) — ⭐0 · C++ · ← `YimMenu/YimMenuV2` · Experimental menu for GTA 5: Enhanced
+- · [vinylxdev/openhouse](https://github.com/vinylxdev/openhouse) — ⭐0 · C++ · ← `YusufOzmen01/openhouse` · An open source, reverse engineered and improved SteamVR lighthouse driver with support for both 1.0 
+- · [Stefan7573/openhouse](https://github.com/Stefan7573/openhouse) — ⭐0 · ? · ← `YusufOzmen01/openhouse` · An open source, reverse engineered and improved SteamVR lighthouse driver with support for both 1.0 
+- · [rohitsangwan01/openhouse](https://github.com/rohitsangwan01/openhouse) — ⭐0 · C++ · ← `YusufOzmen01/openhouse` · An open source reverse engineered lighthouse driver and HTC Vive 1.0 basestation firmware that impro
+- · [ComfyChloe/openhouse](https://github.com/ComfyChloe/openhouse) — ⭐0 · ? · ← `YusufOzmen01/openhouse` · An open source reverse engineered lighthouse driver and HTC Vive 1.0 basestation firmware that impro
+- · [SayukiDev/openhouse](https://github.com/SayukiDev/openhouse) — ⭐0 · C++ · ← `YusufOzmen01/openhouse` · An open source reverse engineered lighthouse driver and HTC Vive 1.0 basestation firmware that impro
+- · [narvelneko/openhouse](https://github.com/narvelneko/openhouse) — ⭐0 · C++ · ← `YusufOzmen01/openhouse` · An open source reverse engineered lighthouse driver and HTC Vive 1.0 basestation firmware that impro
+- · [j-thy/openhouse](https://github.com/j-thy/openhouse) — ⭐0 · C++ · ← `YusufOzmen01/openhouse` · An open source reverse engineered lighthouse driver and HTC Vive 1.0 basestation firmware that impro
+- · [madsing98/DCC](https://github.com/madsing98/DCC) — ⭐0 · C++ · ← `ZIMO-Elektronik/DCC` · DCC protocol for controlling digital model railways
+- · [bayerstefan76/zimo-dcc](https://github.com/bayerstefan76/zimo-dcc) — ⭐0 · C++ · ← `ZIMO-Elektronik/DCC` · DCC protocol for controlling digital model railways
+- · [nmradcc/DCC](https://github.com/nmradcc/DCC) — ⭐0 · C++ · ← `ZIMO-Elektronik/DCC` · DCC protocol for controlling digital model railways
+- · [mschnbeck/DCC](https://github.com/mschnbeck/DCC) — ⭐0 · C++ · ← `ZIMO-Elektronik/DCC` · DCC protocol for controlling digital model railways
+- 🆕 [AceXa11/Overwatch-2-TOPE-EXTERNAL-CHEAT](https://github.com/AceXa11/Overwatch-2-TOPE-EXTERNAL-CHEAT) — ⭐0 · C++ · ← `ZEROWyt/Overwatch-2-TOPE-EXTERNAL-CHEAT` · leaked by me, have fun
+- · [shonker/Overwatch-2-TOPE-EXTERNAL-CHEAT](https://github.com/shonker/Overwatch-2-TOPE-EXTERNAL-CHEAT) — ⭐0 · C++ · ← `ZEROWyt/Overwatch-2-TOPE-EXTERNAL-CHEAT` · leaked by me, have fun
+- 🆕 [lolka1333/Pipsi-HSR](https://github.com/lolka1333/Pipsi-HSR) — ⭐0 · C++ · ← `Z4ee/Pipsi-HSR` · Simple game hack for Honkai: Star Rail with GUI
+- · [duckx580-pixel/GTIntercherAndroid](https://github.com/duckx580-pixel/GTIntercherAndroid) — ⭐0 · ? · ← `ZTzTopia/GTIntercherAndroid` · 📱 GTIntercherAndroid is a combination of two sources that i created, GTInternalAndroid and GTLaunche
+- · [AMLanas/GTIntercherAndroid](https://github.com/AMLanas/GTIntercherAndroid) — ⭐0 · ? · ← `ZTzTopia/GTIntercherAndroid` · GTInternalAndroid + GTLauncherAndroid ?
+- · [Sarlixmp4/GTInternalAndroid](https://github.com/Sarlixmp4/GTInternalAndroid) — ⭐0 · ? · ← `ZTzTopia/GTInternalAndroid` · ⚙️ Growtopia mod menu with ImGUI.
+- · [idleLovely/ow2externalupdate](https://github.com/idleLovely/ow2externalupdate) — ⭐0 · C · ← `Zaelious/ow2externalupdate` · Use VMP or you'll be banned.
+- · [SoxnGER/ow2externalupdate](https://github.com/SoxnGER/ow2externalupdate) — ⭐0 · C · ← `Zaelious/ow2externalupdate` · Use VMP or you'll be banned.
+- 🆕 [wose/IrrIMGUI](https://github.com/wose/IrrIMGUI) — ⭐0 · C++ · ← `ZahlGraf/IrrIMGUI` · Irrlicht Binding for IMGUI
+- · [starredjaco/ZathuraDbg](https://github.com/starredjaco/ZathuraDbg) — ⭐0 · C++ · ← `ZathuraDbg/ZathuraDbg` · [hub-preserve source-id=797219725] An emulation based tool for learning and debugging assembly.
+- · [0xSec1/ZathuraDbg](https://github.com/0xSec1/ZathuraDbg) — ⭐0 · C++ · ← `ZathuraDbg/ZathuraDbg` · An emulation based tool for learning and debugging assembly.
+- · [marklove5102/ZathuraDbg](https://github.com/marklove5102/ZathuraDbg) — ⭐0 · C++ · ← `ZathuraDbg/ZathuraDbg` · An emulation based tool for learning and debugging assembly.
+- · [FabioLolix/ZathuraDbg](https://github.com/FabioLolix/ZathuraDbg) — ⭐0 · C++ · ← `ZathuraDbg/ZathuraDbg` · An emulation based tool for learning and debugging assembly.
+- · [CrackerCat/ZathuraDbg](https://github.com/CrackerCat/ZathuraDbg) — ⭐0 · C++ · ← `ZathuraDbg/ZathuraDbg` · An emulation based tool for learning and debugging assembly.
+- · [LaGTeK/ZenNotes](https://github.com/LaGTeK/ZenNotes) — ⭐0 · C · ← `ZenarchistCode/ZenNotes` · DayZ SA Mod: ZenNotes Source Code
+- · [DevScarabyte/ZenNotes](https://github.com/DevScarabyte/ZenNotes) — ⭐0 · C · ← `ZenarchistCode/ZenNotes` · DayZ SA Mod: ZenNotes Source Code
+- · [Ryguy0777/RedCore](https://github.com/Ryguy0777/RedCore) — ⭐0 · C++ · ← `Zenith-Team/RedCore` · The modern NSMBU custom code API.
+- · [Domthewiz/RedCore](https://github.com/Domthewiz/RedCore) — ⭐0 · ? · ← `Zenith-Team/RedCore` · The modern NSMBU custom code API.
+- · [darkkuato/VLC](https://github.com/darkkuato/VLC) — ⭐0 · C · ← `ZiZc3/VLC` · VLC for PS5.
+- · [PatRick1917/blitzkrieg](https://github.com/PatRick1917/blitzkrieg) — ⭐0 · C++ · ← `ZhulinskiiDanil/blitzkrieg` · (Hopefully) removes startpos button UI elements in Level Info. I have no clue what I am doing I'm so
+- 🆕 [asdlei99/UEImgui](https://github.com/asdlei99/UEImgui) — ⭐0 · C++ · ← `ZhuRong-HomoStation/UEImgui` · Use imgui in unreal for customize editor 
+- · [GabrielZrilic/GalaxySrc](https://github.com/GabrielZrilic/GalaxySrc) — ⭐0 · C++ · ← `Zombieschannel/GalaxySrc` · Source code of a small cross platform image editor called Galaxy.
+- · [lmaple0/FalcomBGMInfo](https://github.com/lmaple0/FalcomBGMInfo) — ⭐0 · C++ · ← `Zorkats/FalcomBGMInfo` · A mod that backports the BGM Information functionality from newer PH3 Ports back into older Falcom g
+- · [airon-main/G-Diffuser](https://github.com/airon-main/G-Diffuser) — ⭐0 · C · ← `Zorkats/G-Diffuser` · Unofficial PC Port of F-Zero X based on the decompilation of inspectredc.
+- · [pietraldo/CUDA-CSG-Tree-Raycasting](https://github.com/pietraldo/CUDA-CSG-Tree-Raycasting) — ⭐0 · ? · ← `Zumi002/CUDA-CSG-Tree-Raycasting` · CSG Tree Raycaster is a Constructive Solid Geometry (CSG) Raycaster implemented in CUDA.
+- · [aahotspot/aachanel.github.io](https://github.com/aahotspot/aachanel.github.io) — ⭐0 · JavaScript · ← `aachanel/aachanel.github.io` · 
+- 🆕 [RyanDefost/SFML-ImGui_StartPoint](https://github.com/RyanDefost/SFML-ImGui_StartPoint) — ⭐0 · C++ · ← `aaronvark/SFML-ImGui_StartPoint` · Empty starting point for SFML-ImGui, setup to avoid some issues with existing repos found elsewhere.
+- · [Bennydergoat3/cs2-dumper](https://github.com/Bennydergoat3/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [tussle1/cs2](https://github.com/tussle1/cs2) — ⭐0 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [paulinho775/cs2-dumper](https://github.com/paulinho775/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [kingDevGit/dumper](https://github.com/kingDevGit/dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · CS2 Offset Dumper
+- · [whitehai11/cs2-dumper](https://github.com/whitehai11/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Kirill1230-droid/cs2-dumper](https://github.com/Kirill1230-droid/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Bennydergoat/cs2-dumper](https://github.com/Bennydergoat/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [ZirczWare/a2x-dumper-lib](https://github.com/ZirczWare/a2x-dumper-lib) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [nerotomato/cs2-dumper](https://github.com/nerotomato/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Grovvik/cs2-dumper](https://github.com/Grovvik/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [M4h45amu7x/cs2-dumper](https://github.com/M4h45amu7x/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [emanuel1788/TESTING](https://github.com/emanuel1788/TESTING) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [maksimeevcuk-arch/cs2-dumper](https://github.com/maksimeevcuk-arch/cs2-dumper) — ⭐0 · Jupyter Notebook · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [ChanhNguyen0608/cs2-dumper](https://github.com/ChanhNguyen0608/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [dwongdev/cs2-dumper](https://github.com/dwongdev/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [ivtim/cs2-dumper](https://github.com/ivtim/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [iRySproject/cs2-dumper](https://github.com/iRySproject/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [DerafshAtur/cs2-dumper](https://github.com/DerafshAtur/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Martil1o/cs2-dumper](https://github.com/Martil1o/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [YJ-FAKER/cs2-dumper](https://github.com/YJ-FAKER/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [supertrio17/cs2-a2x-dumper](https://github.com/supertrio17/cs2-a2x-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [GLadiator279/cs2-dumper](https://github.com/GLadiator279/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [KhariOrg/cs2-dumper](https://github.com/KhariOrg/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [LoveDoLove-Forked-Projects/cs2-dumper](https://github.com/LoveDoLove-Forked-Projects/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [RageCarry/cs2-dumper](https://github.com/RageCarry/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [queasy881/cs2-dumper](https://github.com/queasy881/cs2-dumper) — ⭐0 · ? · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Superoldman96/cs2-dumper](https://github.com/Superoldman96/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Ivannnnnnnnnnnn/cs2-dumper](https://github.com/Ivannnnnnnnnnnn/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [sachinbh95/cs2-dumper](https://github.com/sachinbh95/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [GhostReaper8/cs2-dumper](https://github.com/GhostReaper8/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [brutalitywin097-debug/cs2tospikcim](https://github.com/brutalitywin097-debug/cs2tospikcim) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [antalnn/cs2-dumper](https://github.com/antalnn/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [totoro9696/cs2-dumper](https://github.com/totoro9696/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [PPOOORTT/cs2-dumper](https://github.com/PPOOORTT/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [birthdates/cs2-dumper](https://github.com/birthdates/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Byte3Tree/cs2-dumper](https://github.com/Byte3Tree/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [vayulqq/cs2-dumper](https://github.com/vayulqq/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Xibuwo/cs2-dumper](https://github.com/Xibuwo/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [SqueakySquirrrrel/cs2-dumper](https://github.com/SqueakySquirrrrel/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [vablings/cs2-dumper](https://github.com/vablings/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [KushKoyote/cs2-dumper](https://github.com/KushKoyote/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Lilith2/cs2-dumper](https://github.com/Lilith2/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [isMADAO/cs2-dumper](https://github.com/isMADAO/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [aamitn/cs2-dumper](https://github.com/aamitn/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [LesVan87/cs2-dumper](https://github.com/LesVan87/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [Zangooei/cs2-dumper](https://github.com/Zangooei/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [naaaaomi/cs2-dumper](https://github.com/naaaaomi/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [miikaoskari/cs2-dumper](https://github.com/miikaoskari/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [IkanaideCYKAZ/cs2-dumper](https://github.com/IkanaideCYKAZ/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [MrClue/cs2-dumper](https://github.com/MrClue/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [leobalbo/cs2-dumper](https://github.com/leobalbo/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [cacamelio/cs2-dumper](https://github.com/cacamelio/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [JannesBonk/cs2-dumper](https://github.com/JannesBonk/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [prabhatkrmishra/cs2-dumper](https://github.com/prabhatkrmishra/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [mikoreal/cs2-dumper-devtools](https://github.com/mikoreal/cs2-dumper-devtools) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper + Project Dev Tools
+- · [ImInTheICU/cs2-dumper](https://github.com/ImInTheICU/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- · [ocbi/cs2-dumper](https://github.com/ocbi/cs2-dumper) — ⭐0 · Rust · ← `a2x/cs2-dumper` · Counter-Strike: 2 Offset Dumper
+- 🆕 [wj5403293/AndroidImGui-UE](https://github.com/wj5403293/AndroidImGui-UE) — ⭐0 · C++ · ← `abrck/AndroidImGui-UE` · 安卓内部ImGui实现
+- · [NISHANT-GUPTA1/purldb](https://github.com/NISHANT-GUPTA1/purldb) — ⭐0 · ? · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [knowprasad/purldb](https://github.com/knowprasad/purldb) — ⭐0 · ? · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [Samk1710/purldb](https://github.com/Samk1710/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [MuhammadBilal64/purldb](https://github.com/MuhammadBilal64/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [Srushtii2626/purldb](https://github.com/Srushtii2626/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [drawliin/purldb](https://github.com/drawliin/purldb) — ⭐0 · ? · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [mohityadav8/purldb](https://github.com/mohityadav8/purldb) — ⭐0 · ? · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [Mahaboobunnisa123/purldb](https://github.com/Mahaboobunnisa123/purldb) — ⭐0 · ? · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [kaokab33/purldb](https://github.com/kaokab33/purldb) — ⭐0 · ? · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [Adityakk9031/purldb](https://github.com/Adityakk9031/purldb) — ⭐0 · ? · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [Monal-Reddy/purldb](https://github.com/Monal-Reddy/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [ospoco/purldb](https://github.com/ospoco/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and deploy a database of software packages metadata, origin, dependencies, and licen
+- · [rejzzzz/purldb](https://github.com/rejzzzz/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [alok1304/purldb](https://github.com/alok1304/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [404-geek/purldb](https://github.com/404-geek/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [keshav-space/purldb](https://github.com/keshav-space/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [Sahajj/purldb](https://github.com/Sahajj/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [ziadhany/purldb](https://github.com/ziadhany/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [swastkk/purldb](https://github.com/swastkk/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [35C4n0r/purldb](https://github.com/35C4n0r/purldb) — ⭐0 · HTML · ← `aboutcode-org/purldb` · Tools to create and expose a database of purls (Package URLs). This project is sponsored by NLnet pr
+- · [AquariumTest/CS2-External](https://github.com/AquariumTest/CS2-External) — ⭐0 · C++ · ← `aci1337/CS2-External` · A simple external, made in C++ for CS2
+- 🆕 [pkxpp/Physics2D-TestBed-SFML](https://github.com/pkxpp/Physics2D-TestBed-SFML) — ⭐0 · C++ · ← `acrlw/Physics2D-TestBed-SFML` · The Testbed of Physics2D, based on SFML and ImGui
+- · [FigmentBoy/Universal-OpenGL-2-Kiero-Hook](https://github.com/FigmentBoy/Universal-OpenGL-2-Kiero-Hook) — ⭐0 · ? · ← `adafcaefc/Universal-OpenGL-2-Kiero-Hook` · 
+- · [tiansongyu/Universal-OpenGL-2-Kiero-Hook](https://github.com/tiansongyu/Universal-OpenGL-2-Kiero-Hook) — ⭐0 · C++ · ← `adafcaefc/Universal-OpenGL-2-Kiero-Hook` · 
+- · [shonker/Cube-World-Reversing](https://github.com/shonker/Cube-World-Reversing) — ⭐0 · C++ · ← `adamhlt/Cube-World-Reversing` · Cube World Reversing & Cheat (x64) - Include IDA file and unpacked game
+- · [shonker/ASLR-Disabler](https://github.com/shonker/ASLR-Disabler) — ⭐0 · C++ · ← `adamhlt/ASLR-Disabler` · ASLR Disabler (x86 / x64) - Little utility for disabling the ASLR on PE files
+- · [Gofrettin/ASLR-Disabler](https://github.com/Gofrettin/ASLR-Disabler) — ⭐0 · C++ · ← `adamhlt/ASLR-Disabler` · ASLR Disabler (x86 / x64) - Little utility for disabling the ASLR on PE files
+- 🆕 [Erzis900/D3D9-Hook-ImGui](https://github.com/Erzis900/D3D9-Hook-ImGui) — ⭐0 · C++ · ← `adamhlt/D3D9-Hook-ImGui` · D3D9 Hook with ImGui integration (x86 / x64) - Make D3D9 internal menu with ImGui (Resize & Fullscre
+- 🆕 [proflylab/D3D9-Hook-ImGui](https://github.com/proflylab/D3D9-Hook-ImGui) — ⭐0 · C++ · ← `adamhlt/D3D9-Hook-ImGui` · D3D9 Hook with ImGui integration (x86 / x64) - Make DirectX 9 internal menu with ImGui
+- · [shonker/D3D9-Hook-ImGui](https://github.com/shonker/D3D9-Hook-ImGui) — ⭐0 · C++ · ← `adamhlt/D3D9-Hook-ImGui` · D3D9 Hook with ImGui integration (x86 / x64) - Make DirectX 9 internal menu with ImGui
+- 🆕 [Zhodisov/D3D9-Hook-ImGui](https://github.com/Zhodisov/D3D9-Hook-ImGui) — ⭐0 · C++ · ← `adamhlt/D3D9-Hook-ImGui` · D3D9 Hook with ImGui integration (x86 / x64) - Make DirectX 9 internal menu with ImGui
+- · [wzwz5200/D3D9-Hook-ImGui](https://github.com/wzwz5200/D3D9-Hook-ImGui) — ⭐0 · ? · ← `adamhlt/D3D9-Hook-ImGui` · D3D9 Hook with ImGui integration (x86 / x64)
+- 🆕 [KGAFT/ImGui-Standalone-cmake](https://github.com/KGAFT/ImGui-Standalone-cmake) — ⭐0 · C++ · ← `adamhlt/ImGui-Standalone` · D3D11 ImGui External (x86 / x64) - EXE / DLL ImGui External Menu with cmake build system
+- · [shonker/ImGui-Standalone](https://github.com/shonker/ImGui-Standalone) — ⭐0 · C++ · ← `adamhlt/ImGui-Standalone` · D3D11 ImGui External (x86 / x64) - EXE / DLL ImGui External Menu
+- · [Gofrettin/ImGui-Standalone](https://github.com/Gofrettin/ImGui-Standalone) — ⭐0 · C++ · ← `adamhlt/ImGui-Standalone` · D3D11 ImGui External (x86 / x64) - EXE / DLL ImGui External Menu
+- · [adenilsonElias/ficsit-companion](https://github.com/adenilsonElias/ficsit-companion) — ⭐0 · ? · ← `adepierre/ficsit-companion` · Node-based production planner for the game Satisfactory
+- · [Borimino/ficsit-companion](https://github.com/Borimino/ficsit-companion) — ⭐0 · C++ · ← `adepierre/ficsit-companion` · Node-based production planner for the game Satisfactory
+- · [Senryoku/ficsit-companion](https://github.com/Senryoku/ficsit-companion) — ⭐0 · C++ · ← `adepierre/ficsit-companion` · Node-based production planner for the game Satisfactory
+- · [devosray/ficsit-companion](https://github.com/devosray/ficsit-companion) — ⭐0 · C++ · ← `adepierre/ficsit-companion` · Node-based production planner for the game Satisfactory
+- · [4180122/entropy](https://github.com/4180122/entropy) — ⭐0 · C++ · ← `adlerdh/entropy` · A cross-platform tool for interactively visualizing, co-registering, segmenting, and annotating 3D m
+- · [loyraydi/advancedfx](https://github.com/loyraydi/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [EASEND/advancedfx](https://github.com/EASEND/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [jhohen217/advancedfx](https://github.com/jhohen217/advancedfx) — ⭐0 · ? · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [rechedev9/advancedfx](https://github.com/rechedev9/advancedfx) — ⭐0 · ? · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [penjiu/advancedfx](https://github.com/penjiu/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [JuliusJacobsohn/advancedfx](https://github.com/JuliusJacobsohn/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [wuXinnnn/advancedfx](https://github.com/wuXinnnn/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [marklove5102/advancedfx](https://github.com/marklove5102/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [mccadecortez/advancedfx](https://github.com/mccadecortez/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [wgez/advancedfx](https://github.com/wgez/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [Markxy/advancedfx](https://github.com/Markxy/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [ChetdeJong/advancedfx](https://github.com/ChetdeJong/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [Nyano1337/advancedfx](https://github.com/Nyano1337/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [ficcialfaint/advancedfx](https://github.com/ficcialfaint/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [DuKeM-CSGO/advancedfx](https://github.com/DuKeM-CSGO/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · own version of HLAE. Manage its codes.
+- · [mallgrab/advancedfx](https://github.com/mallgrab/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [h9o/advancedfx](https://github.com/h9o/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [dtugend/advancedfx](https://github.com/dtugend/advancedfx) — ⭐0 · C++ · ← `advancedfx/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich Source (mainly CS:GO) engine based movie makin
+- · [datosg/OnAir](https://github.com/datosg/OnAir) — ⭐0 · C++ · ← `adswill/OnAir` · Free, open-source SDR receiver for macOS, Windows, Linux and Android, with 330+ modes: digital TV (D
+- · [BG2GGF/OnAir](https://github.com/BG2GGF/OnAir) — ⭐0 · ? · ← `adswill/OnAir` · Free, open-source SDR receiver for macOS, Windows, Linux and Android, with 330+ modes: digital TV (D
+- · [Streetblock/OnAir](https://github.com/Streetblock/OnAir) — ⭐0 · C++ · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- · [Felbs/OnAir](https://github.com/Felbs/OnAir) — ⭐0 · C++ · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- · [marekbujko/OnAir](https://github.com/marekbujko/OnAir) — ⭐0 · C++ · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- · [bellx2/OnAir](https://github.com/bellx2/OnAir) — ⭐0 · ? · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- · [Curium-3391/OnAir](https://github.com/Curium-3391/OnAir) — ⭐0 · C++ · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- · [peterdewitte/OnAir](https://github.com/peterdewitte/OnAir) — ⭐0 · C++ · ← `adswill/OnAir` · Free SDR receiver for macOS, Windows and Linux: digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T,
+- · [SWFplayer/sven_internal](https://github.com/SWFplayer/sven_internal) — ⭐0 · ? · ← `Noxturnix/sven_internal` · Internal cheat/mod for Sven Co-op
+- · [M1styuki/advancedfx-killfeed-build](https://github.com/M1styuki/advancedfx-killfeed-build) — ⭐0 · C++ · ← `WangChuDi/advancedfx` · Build WangChuDi advancedfx with independent mirv_deathmsg killfeed filtering and lifetime controls.
+- · [sensor0x0/advancedfx](https://github.com/sensor0x0/advancedfx) — ⭐0 · ? · ← `WangChuDi/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [Co1Swet/advancedfxSave](https://github.com/Co1Swet/advancedfxSave) — ⭐0 · ? · ← `WangChuDi/advancedfx` · Half-Life Advanced Effects (HLAE) is a tool to enrich content creation mainly for the Counter-Strike
+- · [fsimgeer/NeoDoa](https://github.com/fsimgeer/NeoDoa) — ⭐0 · C++ · ← `aeris170/NeoDoa` · A simplistic and easy to use 2D game engine for quick game development in C, C++ or C#
+- · [JettMonstersGoBoom/minicube64](https://github.com/JettMonstersGoBoom/minicube64) — ⭐0 · C · ← `aeriform-io/minicube64` · 6502 fantasy console experiment / toy
