@@ -1388,8 +1388,8 @@ def main():
             idx[0] += 1
             done[fn] = info["status"]
             # v2.1: periyodik state kaydi — sandbox kill'e dayanikli
-            # (maksimum kayip 250 repo; ayni repo cift taranmaz)
-            if idx[0] % 250 == 0:
+            # (maksimum kayip 100 repo; ayni repo cift taranmaz)
+            if idx[0] % 100 == 0:
                 try:
                     save_state_atomic(st, STATE_F)
                 except Exception:
