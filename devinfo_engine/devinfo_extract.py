@@ -43,7 +43,7 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 
 ROOT = "/home/z/my-project/scripts"
-INFOS_DIR = "/home/z/my-project/infos"
+INFOS_DIR = "/home/z/my-project/GlobalInfos"   # v3: shards repoda yasasın
 STATE_F = f"{ROOT}/devinfo_state.json"
 CORPUS_F = f"{ROOT}/harvest_state.json"
 TOKEN = (open(f"{ROOT}/.ghtoken").read().strip()
@@ -55,6 +55,30 @@ MAX_TARBALL = 45 * 1024 * 1024   # daha buyuk repo: API agaciyla dosya sec
 MAX_FILE = 400 * 1024       # dosya basina analiz usti
 MAX_FILES = 32              # repo basina en fazla dosya (v2: bilesen + baslik)
 LINE_CAP = 64               # kod parcasi ust siniri (satir)
+
+# ------------------------------------------------------------------ #
+#  v3.0 — i4MGUILoader DERINLIK STANDARDI (kullanici emri 2026-12-03):
+#  korpus repolari DA i4MGUI referansi gibi cikarilacak:
+#   * tema/buton/font/sidebar dosyalari TAM KAYNAK kaydi (full_code)
+#   * tema/buton/font/sidebar fonksiyonlari TAM GOVDE (400 satir)
+#   * yanlis pozitif tema fonksiyonlari (stb/lexer/Win32) ELENIR
+# ------------------------------------------------------------------ #
+DEEP_CAP = 400              # tema/buton/font/sidebar fonksiyon govde siniri (satir)
+FULL_FILE_CAP = 65536       # theme_file full_code karakter siniri
+MAX_THEME_FILES = 16        # repo basina tam kaynak dosya kaydi
+THEME_FILES_BUDGET = 512 * 1024   # repo basina toplam full_code butcesi (char)
+
+# yanlis pozitif tema fonksiyon filtresi: stb kutuphanesi, lexer, Win32 stili,
+# dosya-tarayici 'style' fonksiyonlari — govdesi ImGui stil kaniti tasimayanlar
+FN_JUNK = re.compile(
+    r'^(stb|imstb|igg|_)|Tokenize|Lexer|SetFileStyle|FillFileStyle|'
+    r'FileStyle|read_styles|write_styles|read_fill|write_fill|read_line|'
+    r'write_line|WindowStyles|window_styles|convert_style|CVar|'
+    r'Skinning|py_init|__', re.I)
+THEME_CODE_EVIDENCE = re.compile(
+    r'Colors\[|PushStyleColor|PopStyleColor|ImGuiCol_|StyleColors[DLCA]|'
+    r'GetStyle\(\)|SetStyleVar|StyleVar_|FrameRounding|WindowRounding|'
+    r'GrabRounding|ImFont|AddFont')
 
 # ------------------------------------------------------------------ #
 #  TUM IMGUI API YUZEYI (1.70 - 1.93) — bilinen evren
@@ -265,6 +289,20 @@ R_ANIM_HELPER = re.compile(
 R_FONT_EFFECT = re.compile(
     r'(?m)^[ \t]*(?:inline\s+|static\s+)?(?:void|ImVec2)\s+((?:Render|Draw|Paint)\w*Text\w*)\s*\(')
 R_FONT_NS = re.compile(r'namespace\s+(Fonts?|FontThemes?|Typography)\s*\{')
+# v3 — SIDEBAR/RING/TOPBAR BILESENLERI: isimli mimari fonksiyonlar
+# (i4MGUI: RenderSidebar, DrawSmoothAstralRing, DrawTopBar, DetailPanel...)
+R_SIDEBAR_FN = re.compile(
+    r'(?m)^[ \t]*(?:inline\s+|static\s+|virtual\s+)?(?:void|bool|float|int|ImU32|ImVec2|ImVec4)\s+'
+    r'(\w*(?:[Ss]idebar|[Tt]op[Bb]ar|[Tt]itle[Bb]ar|[Nn]av[Bb]ar|[Nn]av[Ii]tem|'
+    r'[Dd]etail[Pp]anel|[Rr]ing|[Aa]vatar|[Gg]ame[Cc]ard|[Gg]roup[Ll]ist|'
+    r'[Ll]ogo|[Ww]atermark|[Pp]rofile[Cc]ard|[Nn]otification[Bb]ar)\w*)\s*\(')
+# v3 — TEMA DOSYASI ISIM DESENI (i4MGUI dosya adlari):
+# MenuTheme.cpp, ButtonTheme.cpp, yazitipleri.cpp, Sidebar.cpp, theme1/ ...
+R_THEME_FILE_NAME = re.compile(
+    r'(theme|skin|custombutton|buttontheme|yazi|fonttheme|fonteffect|'
+    r'sidebar|topbar|titlebar|navbar|detailpanel|avatar|gamecard|grouplist|'
+    r'gamelist|contentrenderer|logo|particle|partikul|stargate|nebula|'
+    r'galaxy|rune|starfield|sparkle|effect|animation|anim\b|menu)', re.I)
 # bilesen siniflari: class/struct X { ... Draw()/Render() metodu ... }
 R_COMPONENT = re.compile(
     r'(?m)^[ \t]*(?:class|struct)\s+(\w+)\s*(?::\s*[^{]+)?\{')
@@ -606,36 +644,49 @@ def analyze_text(text, path, is_lua=False):
                               "file": path, "code": code})
         if len(theme_systems) >= 8:
             break
-    # tema yonetici fonksiyonlari (SetTheme/CycleTheme/ApplyStyle) + kod
+    # tema yonetici fonksiyonlari (SetTheme/CycleTheme/ApplyStyle) + TAM GOVDE
+    # v3 — YANLIS POZITIF ELENIR: stb/lexer/Win32 'style' fonksiyonlari girmez;
+    # Theme tasiyan yoneticiler kanitsiz kabul (SetTheme sadece enum cevirir),
+    # Style/Skin/Palette isimleri govde kaniti (Colors[/PushStyleColor/...) ister
     for m in R_THEME_FN.finditer(text):
         fn = m.group(1)
         if fn in ("StyleColorsDark", "StyleColorsLight", "StyleColorsClassic",
                   "StyleColorsAuto") or len(fn) < 6:
             continue
+        if FN_JUNK.search(fn):
+            continue
         if any(ts.get("enum") == fn or fn in ts.get("themes", [])
                for ts in theme_systems):
             continue
-        code = _clean(capture_func(text, m.start(), 36))
+        code = _clean(capture_func(text, m.start(), DEEP_CAP))   # v3: tam govde
         if len(code) > 60:
-            theme_systems.append({"function": fn, "file": path, "code": code})
-        if len(theme_systems) >= 12:
+            if re.search(r'[Tt]heme', fn) or THEME_CODE_EVIDENCE.search(code):
+                theme_systems.append({"function": fn, "file": path, "code": code})
+        if len(theme_systems) >= 16:
             break
     if theme_systems:
         info["theme_systems"] = theme_systems
 
     # --- ISIMLI BUTON TEMALARI: DragonButton/CyberButton/NeonGlowButton ---
+    # v3 — TAM GOVDE (DEEP_CAP) + animasyonlu/durgun isareti
     button_themes = []
     seen_btn = set()
     for m in R_BTN_THEME.finditer(text):
         fn = m.group(1)
         if fn in ("Button", "ImGuiButton", "MenuButton") or len(fn) < 6:
             continue
+        if FN_JUNK.search(fn):
+            continue
         if fn in seen_btn:
             continue
         seen_btn.add(fn)
-        code = _clean(capture_func(text, m.start(), 40))
-        button_themes.append({"name": fn, "file": path, "code": code})
-        if len(button_themes) >= 14:
+        code = _clean(capture_func(text, m.start(), DEEP_CAP))
+        animated = bool(re.search(
+            r'\blerp|GetTime\s*\(|\banim|Anim\w*\s*\+|fade|Fade|'
+            r'sin\s*\(|\btime\s*\*|elapsed|Damp', code))
+        button_themes.append({"name": fn, "file": path, "code": code,
+                              "animated": animated})
+        if len(button_themes) >= 16:
             break
     if button_themes:
         info["button_themes"] = button_themes
@@ -646,12 +697,14 @@ def analyze_text(text, path, is_lua=False):
         fn = m.group(1)
         if len(fn) < 4 or fn.startswith("ImGui"):
             continue
-        code = _clean(capture_func(text, m.start(), 40))
+        if FN_JUNK.search(fn):
+            continue
+        code = _clean(capture_func(text, m.start(), DEEP_CAP))   # v3: tam govde
         # imza satiri + govde — widget'in tam kopyalanabilir kolu
         sig_line = text[m.start():text.find('\n', m.start())][:200]
         custom_widgets.append({"name": fn, "signature": _clean(sig_line),
                                "file": path, "code": code})
-        if len(custom_widgets) >= 14:
+        if len(custom_widgets) >= 16:
             break
     if custom_widgets:
         info["custom_widgets"] = custom_widgets
@@ -731,12 +784,15 @@ def analyze_text(text, path, is_lua=False):
         info["anim_states"] = anim_states
 
     # --- FONT EFEKTLERI: RenderMysticRuneText + Fonts namespace -----------
+    # v3 — TAM GOVDE (DEEP_CAP): animasyonlu font efektlerinin tam kolu
     font_effects = []
     for m in R_FONT_EFFECT.finditer(text):
         fn = m.group(1)
-        code = _clean(capture_func(text, m.start(), 36))
+        if FN_JUNK.search(fn):
+            continue
+        code = _clean(capture_func(text, m.start(), DEEP_CAP))
         font_effects.append({"name": fn, "file": path, "code": code})
-        if len(font_effects) >= 8:
+        if len(font_effects) >= 10:
             break
     for m in R_FONT_NS.finditer(text):
         block = capture_stmt(text, m.start(), 16)
@@ -749,6 +805,70 @@ def analyze_text(text, path, is_lua=False):
             break
     if font_effects:
         info["font_effects"] = font_effects
+
+    # --- v3 SIDEBAR/RING/TOPBAR BILESENLERI (i4MGUI deseni) -----------------
+    # RenderSidebar/DrawTopBar/DrawSmoothAstralRing/DetailPanel — TAM GOVDE
+    sidebar_components = []
+    seen_sb = set()
+    for m in R_SIDEBAR_FN.finditer(text):
+        fn = m.group(1)
+        if len(fn) < 6 or fn in seen_sb or FN_JUNK.search(fn):
+            continue
+        seen_sb.add(fn)
+        code = _clean(capture_func(text, m.start(), DEEP_CAP))
+        animated = bool(re.search(
+            r'\blerp|GetTime\s*\(|\banim|Anim\w*\s*[+*]|fade|Fade|'
+            r'sin\s*\(|Damp|slide|Slide|offset\s*\*', code))
+        sig_line = text[m.start():text.find('\n', m.start())][:200]
+        sidebar_components.append({"name": fn, "signature": _clean(sig_line),
+                                   "file": path, "code": code,
+                                   "animated": animated})
+        if len(sidebar_components) >= 12:
+            break
+    if sidebar_components:
+        info["sidebar_components"] = sidebar_components
+
+    # --- v3 THEME FILE TAM KAYNAK KAYDI (i4MGUI standardi) --------------------
+    # dosya ismi + icerik zenginligi -> full_code kaydi (tam kaynak)
+    _base = path.rsplit('/', 1)[-1].rsplit('\\', 1)[-1]
+    n_colors = text.count('Colors[')
+    n_push = text.count('PushStyleColor')
+    n_btn_theme = len(seen_btn)
+    n_sb_comp = len(seen_sb)
+    n_font_eff = len([f for f in font_effects if f.get("name")])
+    n_enum = len([t for t in theme_systems if "enum" in t])
+    name_hit = bool(R_THEME_FILE_NAME.search(_base))
+    n_theme_fns = len([t for t in theme_systems if "function" in t])
+    richness = (0
+                + (4 if name_hit else 0)
+                + (2 if n_theme_fns >= 2 else 1 if n_theme_fns else 0)
+                + (3 if n_colors >= 4 else 1 if n_colors else 0)
+                + (3 if n_push >= 4 else 0)
+                + (4 if n_enum else 0)
+                + (3 if n_btn_theme >= 2 else 1 if n_btn_theme else 0)
+                + (4 if n_sb_comp >= 3 else 3 if n_sb_comp else 0)
+                + (2 if n_font_eff >= 2 else 0)
+                + (1 if 'ImDrawList' in text else 0))
+    if richness >= 6:
+        full_code = text if len(text) <= FULL_FILE_CAP else (
+            text[:FULL_FILE_CAP] + "\n/* ...kisaildi... */")
+        if n_sb_comp and (n_sb_comp >= max(n_btn_theme, 1)):
+            cat = "sidebar_components"
+        elif n_btn_theme >= 1:
+            cat = "button_themes"
+        elif n_font_eff >= 2:
+            cat = "font_effects"
+        elif n_enum or n_colors >= 4 or n_push >= 4 or re.search(r'theme', _base, re.I):
+            cat = "theme_systems"
+        elif name_hit:
+            cat = "menu_variants"
+        else:
+            cat = "custom_widgets"
+        info["theme_file"] = {
+            "file": path, "n_lines": text.count('\n') + 1,
+            "n_chars": n, "richness": richness, "category": cat,
+            "full_code": _clean(full_code),
+        }
 
     # --- form yapisi ---------------------------------------------------------
     w = widgets or {}
@@ -960,7 +1080,8 @@ def fetch_repo(full, timeout=28):
            finfo.get("custom_objects") or finfo.get("event_handlers") or \
            finfo.get("theme_systems") or finfo.get("button_themes") or \
            finfo.get("custom_widgets") or finfo.get("components") or \
-           finfo.get("anim_states") or finfo.get("font_effects"):
+           finfo.get("anim_states") or finfo.get("font_effects") or \
+           finfo.get("sidebar_components") or finfo.get("theme_file"):
             base["analyzed_files"].append(finfo)
     if not base["analyzed_files"]:
         base["status"] = "no_imgui"
@@ -980,7 +1101,9 @@ def compact(info):
                "license": [], "custom_objects": [],
                # v2.0 — i4MGUILoader deseni
                "theme_systems": [], "button_themes": [], "custom_widgets": [],
-               "components": [], "anim_states": [], "font_effects": []}
+               "components": [], "anim_states": [], "font_effects": [],
+               # v3.0 — i4MGUI DERINLIK STANDARDI
+               "sidebar_components": [], "theme_files": []}
         form = {"windows": 0, "child_windows": 0, "tab_bars": 0, "tab_items": 0,
                 "popups": 0, "menus": 0, "tables": 0, "listboxes": 0}
         for finfo in info["analyzed_files"]:
@@ -995,8 +1118,12 @@ def compact(info):
             for k in ("event_handlers", "anim_easing", "animated_objects",
                       "custom_objects", "theme_systems", "button_themes",
                       "custom_widgets", "components", "anim_states",
-                      "font_effects"):
+                      "font_effects", "sidebar_components"):
                 agg[k] += finfo.get(k) or []
+            # v3 — theme_file TAM KAYNAK kaydi
+            tf = finfo.get("theme_file")
+            if tf:
+                agg["theme_files"].append(tf)
             d = finfo.get("anim_drivers")
             if d:
                 prev = agg["anim_drivers"][0] if agg["anim_drivers"] else None
@@ -1033,17 +1160,59 @@ def compact(info):
         agg["anim_easing"] = agg["anim_easing"][:8]
         agg["animated_objects"] = agg["animated_objects"][:4]
         agg["custom_objects"] = agg["custom_objects"][:6]
-        # v2.0 kirpmalar — ENUM ONCELIKLI (isimli temalar asla ezilmez)
+        # v2.0/v3 kirpmalar — ENUM ONCELIKLI (isimli temalar asla ezilmez)
         if agg["theme_systems"]:
             enums = [t for t in agg["theme_systems"] if "enum" in t]
             funcs = [t for t in agg["theme_systems"] if "enum" not in t]
-            agg["theme_systems"] = (enums[:8] + funcs[:4])[:10]
-        # buton temalari isme gore tekillestir
+            agg["theme_systems"] = (enums[:10] + funcs[:8])[:16]
+        # buton temalari isme gore tekillestir — TAM GOVDE, animasyonlu once
         if agg["button_themes"]:
             seen_bt = {}
             for bt in agg["button_themes"]:
-                seen_bt.setdefault(bt["name"], bt)
-            agg["button_themes"] = list(seen_bt.values())[:10]
+                prev = seen_bt.get(bt["name"])
+                if prev is None or len(bt.get("code", "")) > len(prev.get("code", "")):
+                    seen_bt[bt["name"]] = bt
+            bts = list(seen_bt.values())
+            bts.sort(key=lambda b: (not b.get("animated", False),
+                                    -len(b.get("code", ""))))
+            agg["button_themes"] = bts[:12]
+        # v3 — sidebar/ring/topbar bilesenleri: isme gore tekillestir,
+        # animasyonlu ve en zengin govde once
+        if agg["sidebar_components"]:
+            seen_sb = {}
+            for sc in agg["sidebar_components"]:
+                prev = seen_sb.get(sc["name"])
+                if prev is None or len(sc.get("code", "")) > len(prev.get("code", "")):
+                    seen_sb[sc["name"]] = sc
+            sbs = list(seen_sb.values())
+            sbs.sort(key=lambda s: (not s.get("animated", False),
+                                    -len(s.get("code", ""))))
+            agg["sidebar_components"] = sbs[:12]
+        # v3 — THEME FILES: zenginlige gore sirala, butce icinde TAM KAYNAK
+        if agg["theme_files"]:
+            # v3.1 — repunun KENDI dosyalari vendor (3rd_party/imgui/addons)
+            # dosyalarindan once gelir: once vendor olmayan, sonra zenginlik
+            def _tf_rank(t):
+                vend = 1 if VENDOR_SKIP.search(t.get("file", "")) else 0
+                # 'sidebar|theme|button|yazi|font' adli dosyalar en ustte
+                own = 0 if re.search(
+                    r'sidebar|theme|button|yazi|font|skin|topbar|navbar|'
+                    r'ring|avatar|menu', (t.get("file") or "").rsplit('/', 1)[-1], re.I) else 1
+                return (own, vend, -t.get("richness", 0))
+            tfs = sorted(agg["theme_files"], key=_tf_rank)[:MAX_THEME_FILES]
+            budget = THEME_FILES_BUDGET
+            keep = []
+            for tf in tfs:
+                fc = tf.get("full_code", "")
+                if len(fc) > FULL_FILE_CAP:
+                    fc = fc[:FULL_FILE_CAP] + "\n/* ...kisaildi... */"
+                if budget - len(fc) < 0 and keep:
+                    continue
+                tf2 = dict(tf)
+                tf2["full_code"] = fc
+                keep.append(tf2)
+                budget -= len(fc)
+            agg["theme_files"] = keep
         # bilesenler: isme gore tekillestir + MIMARI bilesen oncelikli
         # (Sidebar/MenuThemes/HybridButton gibi katman adlari Style'den once gelir)
         if agg["components"]:
@@ -1077,7 +1246,7 @@ def compact(info):
                     return 0        # bilesen widget'i (nav/ring/avatar/search...)
                 return 1
             cws.sort(key=lambda c: (_wrank(c), -len(c.get("code", ""))))
-            agg["custom_widgets"] = cws[:14]
+            agg["custom_widgets"] = cws[:16]
         # animasyon durumlari: navSelectAnims/hoverAnim gibi ADI anim tasiyanlar
         # ve DIZI olanlar once (generic alpha/glow'dan onde)
         if agg["anim_states"]:
@@ -1099,7 +1268,15 @@ def compact(info):
                 return r
             avs.sort(key=lambda a: (_arank(a)))
             agg["anim_states"] = avs[:16]
-        agg["font_effects"] = agg["font_effects"][:6]
+        # v3 — font efektleri isme gore tekillestir (uzun govde kazanir)
+        if agg["font_effects"]:
+            seen_fe = {}
+            for fe in agg["font_effects"]:
+                nm = fe.get("name") or fe.get("namespace") or "?"
+                prev = seen_fe.get(nm)
+                if prev is None or len(fe.get("code", "")) > len(prev.get("code", "")):
+                    seen_fe[nm] = fe
+            agg["font_effects"] = list(seen_fe.values())[:8]
         if agg["theme"]:
             agg["theme"]["palette"] = agg["theme"]["palette"][:24]
             agg["theme"]["push_style"] = agg["theme"]["push_style"][:16]
@@ -1288,6 +1465,124 @@ def main():
         print(f"RESCAN DURUM: bu tur {stat['ok']} ok / {stat['err']} atlandi | "
               f"imgui'li {stat['imgui']} | toplam bitti {len(done)} | "
               f"v2_shard={st['shard']}#{st['shard_n']}", flush=True)
+        return
+
+    # ---- v3.0 DEEP: i4MGUI standardi — korpus TAM KAYNAK ile yeniden ----
+    # kullanici emri (2026-12-03): "i4mguiloader'deki gibi cikart" — her repo
+    # icin tema/buton/font/sidebar dosyalarinin TAM KAYNAGI + tam govde kodu
+    if mode == "v3deep":
+        import glob as _g
+        st_path = f"{ROOT}/devinfo_state_v3.json"
+        st = (json.load(open(st_path)) if os.path.exists(st_path)
+              else {"done": {}, "shard": 0, "shard_n": 0, "ok": 0,
+                    "with_imgui": 0})
+        done = st["done"]
+        corpus = json.load(open(CORPUS_F))["repos"]
+        recs = {}
+        for pat in (f"{INFOS_DIR}/shards_v2/v2_shard_*.jsonl.gz",
+                    f"{INFOS_DIR}/shards/shard_*.jsonl.gz",
+                    f"{INFOS_DIR}/v2_shard_*.jsonl.gz",
+                    f"{INFOS_DIR}/shard_*.jsonl.gz"):
+            for p in sorted(_g.glob(pat)):
+                with gzip.open(p, "rt", encoding="utf-8", errors="replace") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        try:
+                            r = json.loads(line)
+                        except Exception:
+                            continue
+                        repo = r.get("repo") or ""
+                        if repo and not repo.startswith("LOCAL/"):
+                            recs[repo] = r.get("info") or {}
+
+        def _tier(repo):
+            info = recs.get(repo) or {}
+            m = corpus.get(repo) or {}
+            stars = m.get("stars") or 0
+            if info.get("theme_systems") or info.get("button_themes") \
+               or info.get("font_effects"):
+                t = 0
+            elif any(COMPONENT_WORDS.search((w.get("name") or ""))
+                     for w in info.get("custom_widgets") or []):
+                t = 1
+            elif (info.get("anim_states") or info.get("anim_drivers")
+                  or info.get("animated_objects")):
+                t = 2
+            elif info.get("hook"):
+                t = 3
+            elif repo in recs:
+                t = 4
+            else:
+                t = 5
+            return (t, -stars)
+
+        targets = sorted(recs.keys(), key=_tier)
+        targets += [fn for fn in corpus if fn not in recs]
+        todo = [fn for fn in targets if fn not in done]
+        writer = ShardWriter(st, prefix="v3_shard_")
+        print(f"DEVINFO[v3deep]: hedef={len(targets)} | islenecek={len(todo)} | "
+              f"biten={len(done)} | sure={budget:.0f}s | isci={workers}",
+              flush=True)
+        stat = {"ok": 0, "err": 0, "imgui": 0, "theme_files": 0,
+                "deep_repos": 0}
+        lock = threading.Lock()
+        idx = [0]
+        fails = st.setdefault("fails", {})
+
+        def work3(fn):
+            if time.time() > deadline:
+                return
+            try:
+                info = fetch_repo(fn)
+            except Exception:
+                info = {"repo": fn, "status": "panic"}
+            with lock:
+                if idx[0] % 100 == 0:
+                    print(f"  [{idx[0]}] {fn} -> {info['status']}", flush=True)
+                idx[0] += 1
+                done[fn] = info["status"]
+                if idx[0] % 100 == 0:
+                    try:
+                        save_state_atomic(st, st_path)
+                    except Exception:
+                        pass
+                if info["status"] == "ok":
+                    stat["ok"] += 1
+                    fails.pop(fn, None)
+                    if info.get("analyzed_files"):
+                        stat["imgui"] += 1
+                        rec = compact(info)
+                        ntf = len((rec.get("info") or {}).get("theme_files") or [])
+                        if ntf:
+                            stat["theme_files"] += ntf
+                            stat["deep_repos"] += 1
+                        writer.write(rec)
+                    st["ok"] = st.get("ok", 0) + 1
+                    if info.get("analyzed_files"):
+                        st["with_imgui"] = st.get("with_imgui", 0) + 1
+                elif info["status"] in ("rate", "net_error", "panic"):
+                    stat["err"] += 1
+                    done.pop(fn)
+                    fails[fn] = fails.get(fn, 0) + 1
+                    if fails[fn] >= 3:
+                        done[fn] = info["status"] + "_dead"
+                        fails.pop(fn, None)
+                else:
+                    stat["err"] += 1
+
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            CH = max(workers * 4, 24)
+            for i0 in range(0, len(todo), CH):
+                if time.time() > deadline:
+                    break
+                list(ex.map(work3, todo[i0:i0 + CH]))
+        save_state_atomic(st, st_path)
+        print(f"V3DEEP DURUM: bu tur {stat['ok']} ok / {stat['err']} atlandi | "
+              f"imgui'li {stat['imgui']} | theme_file'li repo {stat['deep_repos']} "
+              f"({stat['theme_files']} tam kaynak dosya) | toplam bitti "
+              f"{len(done)} | v3_shard={st['shard']}#{st['shard_n']}", flush=True)
         return
 
     # v2.1 FORKX: fork madeninden gelen yeni repolar (fork_corpus.json)

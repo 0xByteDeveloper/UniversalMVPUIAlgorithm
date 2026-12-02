@@ -7,10 +7,13 @@ S=/home/z/my-project/scripts
 
 case "${1:-run}" in
   run)
-    cd "$S" && python3 devinfo_extract.py "${2:-545}" 12 2>&1 | tail -3
+    cd /home/z/my-project/devinfo_engine && python3 devinfo_extract.py "${2:-545}" 12 2>&1 | tail -3
+    ;;
+  deep)
+    cd /home/z/my-project/devinfo_engine && python3 devinfo_extract.py "${2:-545}" 12 v3deep 2>&1 | tail -4
     ;;
   publish)
-    cd "$S" && python3 devinfo_build_global.py 2>&1 | tail -1
-    bash "$S/devinfo_push.sh" 2>&1 | tail -4
+    cd /home/z/my-project/devinfo_engine && python3 devinfo_build_global.py 2>&1 | tail -1
+    bash /home/z/my-project/devinfo_engine/devinfo_push.sh 2>&1 | tail -4
     ;;
 esac
