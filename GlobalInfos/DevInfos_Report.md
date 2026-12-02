@@ -1,6 +1,6 @@
 # DEV INFO — GlobalInfos Raporu (v3.0)
 
-**Analiz edilen repo: 50,006** · v3 derin çıkarımlı: 8,069 · GlobalInfos.json: 4462 KB
+**Analiz edilen repo: 50,006** · v3 derin çıkarımlı: 8,639 · GlobalInfos.json: 4498 KB
 
 > v3.0 — i4MGUILoader derinlik standardı: her repo artık referans
 > proje gibi çıkarılıyor — tema/buton/font/sidebar dosyalarının
@@ -11,65 +11,65 @@
 
 | Ölçüm | v2 (eski, i4MGUI dışı) | v3 (yeni standart) |
 |---|---|---|
-| TAM KAYNAK (full_code) sahibi repo | 0 / 42,583 | 1,826 |
+| TAM KAYNAK (full_code) sahibi repo | 0 / 42,583 | 2,175 |
 | kod parçası ortanca uzunluk | 313 char | TAM GOVDE (400 satıra kadar) |
 | kod parçası p95 | 1781 char | tam dosya 65.536 char'a kadar |
 | theme_systems yanlış pozitif | %63.9 (stb/lexer junk) | kanıt zorunlu (govde ImGui stil kodu) |
 | isimli fantazi tema (galaxy/nebula/rune/stargate) | galaxy 0, nebula 0, stargate 0, starfield 0, rune 4, neon 14 | tam kaynak arşivinde aranır |
-| animasyonlu buton işareti | yok | 92 kayıt |
+| animasyonlu buton işareti | yok | 94 kayıt |
 
-TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
+TAM KAYNAK arşivi: **3,944 dosya / 135.0 MB** kaynak kod — v3 shard'larında.
 
-- **sidebar_components**: 1,378 dosya, 41.1 MB tam kaynak
-- **theme_systems**: 1,036 dosya, 33.0 MB tam kaynak
-- **button_themes**: 748 dosya, 32.9 MB tam kaynak
+- **sidebar_components**: 1,730 dosya, 54.4 MB tam kaynak
+- **theme_systems**: 1,229 dosya, 37.4 MB tam kaynak
+- **button_themes**: 878 dosya, 40.3 MB tam kaynak
 - **font_effects**: 82 dosya, 2.2 MB tam kaynak
-- **menu_variants**: 24 dosya, 0.7 MB tam kaynak
+- **menu_variants**: 25 dosya, 0.8 MB tam kaynak
 
 ## Widget olasılık evreni (ilk 40)
 
 | Widget | Kullanım | Repo | Olasılık |
 |---|---:|---:|---:|
 | `Text` | 1,474,958 | 35,315 | 9.71% |
-| `GetIO` | 1,277,917 | 40,913 | 8.42% |
-| `Button` | 763,848 | 34,490 | 5.03% |
-| `Checkbox` | 749,435 | 30,767 | 4.94% |
-| `SameLine` | 702,840 | 32,648 | 4.63% |
-| `End` | 640,034 | 38,609 | 4.22% |
+| `GetIO` | 1,277,963 | 40,913 | 8.42% |
+| `Button` | 763,807 | 34,490 | 5.03% |
+| `Checkbox` | 749,423 | 30,766 | 4.94% |
+| `SameLine` | 702,853 | 32,648 | 4.63% |
+| `End` | 640,034 | 38,609 | 4.21% |
 | `Begin` | 631,860 | 38,861 | 4.16% |
 | `ShowDemoWindow` | 529,088 | 20,641 | 3.48% |
-| `SliderFloat` | 358,365 | 27,840 | 2.36% |
-| `Render` | 329,918 | 37,812 | 2.17% |
-| `NewFrame` | 308,898 | 37,579 | 2.03% |
+| `SliderFloat` | 358,366 | 27,840 | 2.36% |
+| `Render` | 329,919 | 37,812 | 2.17% |
+| `NewFrame` | 308,899 | 37,579 | 2.03% |
 | `CreateContext` | 295,120 | 35,733 | 1.94% |
-| `GetDrawData` | 292,289 | 36,562 | 1.92% |
-| `PushFont` | 287,506 | 22,794 | 1.89% |
+| `GetDrawData` | 292,290 | 36,562 | 1.92% |
+| `PushFont` | 287,507 | 22,794 | 1.89% |
 | `DestroyContext` | 278,028 | 30,890 | 1.83% |
 | `ColorEdit3` | 276,025 | 20,723 | 1.82% |
 | `StyleColorsDark` | 272,855 | 27,199 | 1.80% |
-| `GetStyle` | 200,626 | 28,250 | 1.32% |
+| `GetStyle` | 200,645 | 28,250 | 1.32% |
 | `StyleColorsLight` | 171,823 | 13,034 | 1.13% |
-| `PushStyleColor` | 160,090 | 14,244 | 1.05% |
-| `IsKeyPressed` | 130,249 | 19,180 | 0.86% |
-| `Separator` | 121,359 | 15,671 | 0.80% |
+| `PushStyleColor` | 160,066 | 14,244 | 1.05% |
+| `IsKeyPressed` | 130,278 | 19,180 | 0.86% |
+| `Separator` | 121,353 | 15,671 | 0.80% |
 | `IsItemHovered` | 103,618 | 12,132 | 0.68% |
-| `PopStyleColor` | 96,746 | 13,905 | 0.64% |
+| `PopStyleColor` | 96,742 | 13,905 | 0.64% |
 | `StyleColorsClassic` | 92,946 | 15,643 | 0.61% |
-| `PushStyleVar` | 92,830 | 13,520 | 0.61% |
-| `Spacing` | 92,570 | 8,332 | 0.61% |
-| `TextUnformatted` | 91,054 | 10,414 | 0.60% |
-| `MenuItem` | 90,555 | 7,682 | 0.60% |
-| `PushID` | 89,790 | 11,939 | 0.59% |
-| `PopID` | 87,144 | 11,727 | 0.57% |
-| `TextColored` | 83,964 | 7,419 | 0.55% |
-| `GetWindowDrawList` | 83,109 | 12,770 | 0.55% |
-| `CalcTextSize` | 79,612 | 11,697 | 0.52% |
-| `GetColorU32` | 71,156 | 7,935 | 0.47% |
-| `SetNextWindowSize` | 69,478 | 18,306 | 0.46% |
-| `GetContentRegionAvail` | 69,053 | 10,347 | 0.45% |
+| `PushStyleVar` | 92,846 | 13,520 | 0.61% |
+| `Spacing` | 92,576 | 8,332 | 0.61% |
+| `TextUnformatted` | 91,056 | 10,414 | 0.60% |
+| `MenuItem` | 90,611 | 7,682 | 0.60% |
+| `PushID` | 89,797 | 11,939 | 0.59% |
+| `PopID` | 87,151 | 11,727 | 0.57% |
+| `TextColored` | 83,978 | 7,419 | 0.55% |
+| `GetWindowDrawList` | 83,138 | 12,770 | 0.55% |
+| `CalcTextSize` | 79,625 | 11,697 | 0.52% |
+| `GetColorU32` | 71,154 | 7,933 | 0.47% |
+| `SetNextWindowSize` | 69,480 | 18,306 | 0.46% |
+| `GetContentRegionAvail` | 69,083 | 10,347 | 0.45% |
 | `GetPlatformIO` | 68,335 | 7,175 | 0.45% |
-| `SetTooltip` | 66,029 | 5,835 | 0.43% |
-| `BeginChild` | 65,669 | 12,642 | 0.43% |
+| `SetTooltip` | 66,060 | 5,835 | 0.44% |
+| `BeginChild` | 65,674 | 12,642 | 0.43% |
 
 ## Form tipi dağılımı
 
@@ -144,7 +144,7 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 - `ease_damping` ×34
 - `EaseOutBack` ×32
 
-- Sürücü istatistikleri: {'lerp': 15516, 'time': 26353, 'pulse': 1511, 'val_anim': 392}
+- Sürücü istatistikleri: {'lerp': 15548, 'time': 26359, 'pulse': 1511, 'val_anim': 392}
 
 ## İsimli tema sistemleri (i4 deseni — nebula/rune/galaxy...)
 
@@ -178,16 +178,16 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 | `Light` | 127 | var |
 | `PushTweakedTheme` | 107 | var |
 | `py_init_module_imgui_command_palette` | 107 | var |
-| `UnionPalette` | 106 | var |
-| `BlendPalettes` | 106 | var |
 | `SetupDefaultImGuiStyle` | 106 | var |
 | `convert_style_col` | 104 | var |
-| `updateWindowStyles` | 91 | var |
+| `updateWindowStyles` | 90 | var |
 | `applyTheme` | 87 | var |
 | `applyDarkTheme` | 85 | var |
 | `applyLightTheme` | 84 | var |
 | `applyDreamcastTheme` | 83 | var |
 | `demo_themes` | 83 | var |
+| `UnionPalette` | 82 | var |
+| `BlendPalettes` | 82 | var |
 | `applyHighContrastTheme` | 81 | var |
 | `IsBorderlessStyle` | 80 | var |
 
@@ -213,8 +213,8 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 - `InvisibleButton` ×98
 - `Button3` ×93
 - `TabItemButton` ×90
-- `CVarRadioButton` ×68
 - `PrimaryButton` ×67 **[ANİME]**
+- `CVarRadioButton` ×62
 - `TabButton` ×52
 - `color_button` ×51 **[ANİME]**
 - `iconButton` ×48 **[ANİME]**
@@ -236,46 +236,46 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 
 ## Sidebar / ring / topbar bileşen evreni (v3)
 
-- `DrawString` ×156
+- `SDLTest_DrawString` ×163
+- `DrawString` ×160
+- `InputString` ×146
 - `SetString` ×138
-- `InputString` ×138
-- `SDLTest_DrawString` ×133
-- `ModernMenuSidebarEntry` ×129
-- `InsertSidebarSearch` ×129
-- `RemoveSidebarSearch` ×128
+- `ModernMenuSidebarEntry` ×132
+- `InsertSidebarSearch` ×132
+- `RemoveSidebarSearch` ×131
 - `SetWString` ×82
+- `RingAccessElimination` ×76
 - `DrawAvatarPlaceholder` ×75
-- `AddSidebarEntry` ×68
-- `RingAccessElimination` ×67
+- `AddSidebarEntry` ×73
+- `Draw_BigString` ×62
+- `Draw_ColoredString3` ×62
 - `String` ×60
-- `ApplyFilteringOnFileList` ×59
+- `ApplyFilteringOnFileList` ×60
+- `Draw_SAlt_String` ×60
+- `Draw_ColoredString` ×60
 - `Randomizer_DrawKeyRing` ×56
+- `Draw_Alt_String` ×54
+- `IsMouseHoveringRect` ×53
+- `Draw_SString` ×53
+- `IsWindowAppearing` ×52
 - `is_avatar` ×50
 - `init_strings` ×50
 - `draw_bionics_titlebar` ×49
 - `show_mutations_titlebar` ×49
+- `parseStringOption` ×49
+- `Draw_SColoredStringBasic` ×49
+- `Draw_String` ×48
+- `SCR_GetClockStringWidth` ×47
+- `print_string` ×45
 - `ToString` ×45
+- `Draw_SColoredAlphaString` ×45
+- `ReplaceString` ×43
+- `IsHoveringWindow` ×43
 - `validateHexString` ×43
-- `ReplaceString` ×42
-- `IsHoveringWindow` ×42
-- `Draw_String` ×41
+- `Draw_SColoredStringAligned` ×43
+- `Draw_SStringAligned` ×43
 - `BalanceLayoutSprings` ×40
 - `AddLayoutSpring` ×40
-- `HasAnyNonZeroSpring` ×40
-- `test_string_cast_vector` ×37
-- `test_string_cast_matrix` ×37
-- `print_string` ×36
-- `set_string` ×34
-- `Draw_String_3D` ×34
-- `KeyRing_RotateToSlot` ×33
-- `SplitString` ×32
-- `WriteString` ×32
-- `RenderWatermark` ×31
-- `replace_substring` ×31
-- `DrawSidebar` ×31 **[ANİME]**
-- `string` ×31
-- `test_string_cast_quaternion` ×30
-- `Avatar` ×29
 
 ## Custom widget evreni (ImDrawList ile çizen fonksiyonlar)
 
@@ -408,15 +408,15 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 
 ## Font efekti evreni
 
-- `RenderText` ×588
-- `DrawText` ×476
+- `RenderText` ×567
+- `DrawText` ×474
 - `DrawStrokeText` ×211
 - `RenderTextWrapped` ×151
 - `RenderListTextWrapped` ×147
-- `DrawTextWithOutline` ×140
 - `RenderLinkTextWrapped` ×126
+- `DrawTextWithOutline` ×116
 - `DrawTexture` ×102
-- `Draw_TextureMode_f` ×98
+- `Draw_TextureMode_f` ×97
 - `Draw_TextBox` ×87
 - `DrawNewText` ×86
 - `Draw_2dAlphaTexture` ×68
@@ -427,7 +427,7 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 - `RenderTextOverlay` ×53
 - `DrawText2` ×51
 - `DrawText1` ×51
-- `DrawTextAt` ×48
+- `RenderTextRight` ×48
 
 ## Backend / hook / lisans matrisi
 
@@ -452,9 +452,9 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 | hook | `SwapChain` ×14367 |
 | hook | `WS_EX_LAYERED` ×2179 |
 | hook | `IDirect3DDevice9` ×2177 |
-| hook | `WS_EX_TRANSPARENT` ×1768 |
+| hook | `WS_EX_TRANSPARENT` ×1767 |
 | hook | `swapChain` ×1493 |
-| hook | `MH_CreateHook` ×909 |
+| hook | `MH_CreateHook` ×910 |
 | lisans/loader | `hwid` ×219 |
 | lisans/loader | `KeyAuth` ×186 |
 | lisans/loader | `HWID` ×147 |
@@ -471,25 +471,25 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 - `PushItemWidth` ×46659 (9103 repo)
 - `NextColumn` ×38741 (4384 repo)
 - `PopItemWidth` ×36405 (8449 repo)
-- `SetCursorPosX` ×32902 (6983 repo)
-- `GetCurrentWindow` ×26599 (6394 repo)
+- `SetCursorPosX` ×32906 (6983 repo)
+- `GetCurrentWindow` ×26597 (6394 repo)
 - `Spring` ×21561 (606 repo)
 - `NewLine` ×21210 (4164 repo)
 - `GetMouseCursor` ×20965 (17663 repo)
-- `GetFrameHeight` ×19407 (5200 repo)
+- `GetFrameHeight` ×19416 (5200 repo)
 - `ShowTestWindow` ×18099 (1786 repo)
-- `SetCursorPosY` ×17917 (5217 repo)
+- `SetCursorPosY` ×17920 (5217 repo)
 - `MainSliderFloat` ×17785 (23 repo)
-- `GetTextLineHeight` ×17223 (4880 repo)
-- `AlignTextToFramePadding` ×16735 (3698 repo)
+- `GetTextLineHeight` ×17226 (4880 repo)
+- `AlignTextToFramePadding` ×16737 (3698 repo)
 - `GetOverlayDrawList` ×12221 (729 repo)
-- `SetMouseCursor` ×12028 (3812 repo)
+- `SetMouseCursor` ×12021 (3812 repo)
 - `GetTextLineHeightWithSpacing` ×11445 (4668 repo)
 - `CaptureMouseFromApp` ×10627 (1871 repo)
 - `ItemSize` ×9527 (2965 repo)
 - `ItemAdd` ×8532 (2925 repo)
 - `ButtonBehavior` ×8020 (2440 repo)
-- `GetScrollY` ×7370 (3649 repo)
+- `GetScrollY` ×7372 (3649 repo)
 - `SetNextFrameWantCaptureMouse` ×7258 (1365 repo)
 - `GetFrameHeightWithSpacing` ×6994 (3211 repo)
 - `TreePush` ×6828 (1207 repo)
@@ -501,9 +501,9 @@ TAM KAYNAK arşivi: **3,268 dosya / 109.9 MB** kaynak kod — v3 shard'larında.
 - `MemFree` ×5271 (1611 repo)
 - `TreeNodeV` ×5164 (805 repo)
 - `TreeNodeExV` ×5120 (780 repo)
-- `FindRenderedTextEnd` ×4706 (1451 repo)
+- `FindRenderedTextEnd` ×4710 (1453 repo)
 - `GetScrollX` ×4679 (1918 repo)
-- `GetScrollMaxY` ×4572 (2820 repo)
+- `GetScrollMaxY` ×4574 (2820 repo)
 - `FindWindowByName` ×4498 (2467 repo)
 - `ComboBox` ×4330 (25 repo)
 - `DockBuilderDockWindow` ×4313 (1035 repo)
